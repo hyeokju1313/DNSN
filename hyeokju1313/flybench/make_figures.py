@@ -1,6 +1,6 @@
 """발표·공유용 그림 → reports/figures/*.png
 
-입력은 comp_report.py, error_analysis.py, calibration.py가 만든 CSV다. 다시 그리려면 세 스크립트를 먼저 돌린다.
+입력은 comp_report.py, error_analysis.py, calibrate.py, opt_report.py가 만든 CSV다. 다시 그리려면 네 스크립트를 먼저 돌린다.
 색은 모델에 고정한다: ② GRU 파랑, ③ 커넥톰 주황, ④ 재배선 청록, ①·①ᵇ(기준) 회색.
 
 실행: ../../.venv/bin/python make_figures.py
@@ -199,6 +199,25 @@ def fig_cost():
     save(fig, "fig6_cost_vessel.png")
 
 
+def fig_lr_ceiling():
+    d = pd.read_csv(REP / "opt_experiments.csv")
+    arms = ["기존", "실험 2: 학습률 3e-3 추가"]
+    names = {"②": "② GRU", "③": "③ 커넥톰", "④": "④ 재배선"}
+    fig, axes = plt.subplots(1, 2, figsize=(10, 4.6))
+    for ax, (col, title, fmt) in zip(axes, (("micro-F1", "micro-F1 (대회 지표)", "{:.3f}"), ("최적 epoch 학습 손실", "최적 epoch 학습 손실 (낮을수록 잘 맞춤)", "{:.3f}"))):
+        for key in ("②", "③", "④"):
+            ys = [float(d[(d["조건"] == a) & (d["모델"] == names[key])][col].iloc[0]) for a in arms]
+            line(ax, [0, 1], ys, key, fmt=fmt)
+        ax.set_xticks([0, 1], ["기존 후보\n(1e-3, 3e-4, 1e-4)", "3e-3 추가"])
+        ax.set_xlim(-0.3, 1.4)
+        ax.set_title(title, color=INK)
+    axes[1].legend(loc="center left", fontsize=9)
+    header(fig, "학습률 후보 상한을 넓히자 커넥톰이 더 학습되고, k1500에서 GRU와 차이가 유의하지 않게 됐다",
+           "어선 k1500 시드 3개 평균. 3e-3을 고른 run: ② 4/15, ③ 11/15, ④ 9/15. ③ micro-F1 +0.0055(95% 구간 0 미포함). 3e-3 추가 뒤 ② → ③ 차이 −0.0040(구간 0 포함).")
+    fig.tight_layout(rect=(0, 0, 1, 0.86))
+    save(fig, "fig7_lr_ceiling.png")
+
+
 def main():
     fig_recovery()
     fig_underfit()
@@ -206,6 +225,7 @@ def main():
     fig_algae_bias()
     fig_calibration()
     fig_cost()
+    fig_lr_ceiling()
 
 
 if __name__ == "__main__":

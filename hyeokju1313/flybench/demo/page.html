@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>어선 조업형태 분류 시연 - 초파리 커넥톰 vs GRU vs 대회 제출 모델</title>
+<style>
+.viz-root{color-scheme:light;--surface-1:#fcfcfb;--surface-2:#f3f2ef;--text-primary:#0b0b0b;--text-secondary:#52514e;--grid:#e4e3df;
+ --m1:#8a8984;--m2:#2a78d6;--m3:#eb6834;--ok:#0a7d32;--bad:#b3261e}
+@media (prefers-color-scheme:dark){.viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#242423;--text-primary:#f0efec;--text-secondary:#c3c2b7;--grid:#3a3a37;
+ --m1:#9a998f;--m2:#3987e5;--m3:#d95926;--ok:#5cc97e;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif}
+.viz-root{background:var(--surface-1);color:var(--text-primary);min-height:100vh;padding:24px 32px 48px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--text-secondary);font-size:14px;margin:0 0 16px;line-height:1.5}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.stat{background:var(--surface-2);border-radius:8px;padding:10px 14px;min-width:170px}
+.stat .k{font-size:12px;color:var(--text-secondary);display:flex;align-items:center;gap:6px}
+.stat .v{font-size:22px;font-weight:700;margin-top:2px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.controls{display:flex;flex-direction:column;gap:10px;margin-bottom:20px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button,input{font:inherit;font-size:14px}
+button{border:1px solid var(--grid);background:var(--surface-2);color:var(--text-primary);border-radius:6px;padding:6px 10px;cursor:pointer}
+button:hover{border-color:var(--text-secondary)}
+button.on{border-color:var(--text-primary);font-weight:600}
+input{border:1px solid var(--grid);background:var(--surface-1);color:var(--text-primary);border-radius:6px;padding:6px 10px;width:140px}
+.chip{font-size:13px}
+.head{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;margin:8px 0 10px}
+.head .id{font-size:20px;font-weight:700}
+.head .meta{color:var(--text-secondary);font-size:14px}
+.notes{margin:0 0 14px;padding:0;list-style:none}
+.notes li{background:var(--surface-2);border-left:3px solid var(--text-secondary);padding:8px 12px;margin-bottom:6px;font-size:14px;border-radius:0 6px 6px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-bottom:20px}
+.card{background:var(--surface-2);border-radius:10px;padding:14px 16px}
+.card h3{margin:0 0 4px;font-size:15px;display:flex;align-items:center;gap:8px}
+.card .line{font-size:13px;color:var(--text-secondary);margin-bottom:10px}
+.badge{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+.badge.ok{color:var(--ok)}.badge.bad{color:var(--bad)}
+.bar{display:grid;grid-template-columns:110px 1fr 46px;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.bar .name.pred{font-weight:700}
+.bar .track{height:12px;background:var(--surface-1);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;border-radius:0 4px 4px 0}
+.bar .val{text-align:right;color:var(--text-secondary);font-variant-numeric:tabular-nums}
+.tag{font-size:11px;color:var(--text-secondary);border:1px solid var(--grid);border-radius:4px;padding:0 4px;margin-left:4px}
+.inputs{display:grid;grid-template-columns:minmax(300px,1fr) minmax(300px,1fr);gap:14px}
+.panel{background:var(--surface-2);border-radius:10px;padding:14px 16px}
+.panel h4{margin:0 0 2px;font-size:14px}.panel p{margin:0 0 8px;font-size:12px;color:var(--text-secondary)}
+svg text{fill:var(--text-secondary);font-size:10px}
+.err{color:var(--bad)}
+footer{margin-top:28px;font-size:12px;color:var(--text-secondary);line-height:1.6}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<h1>어선 조업형태 분류 시연</h1>
+<p class="sub">선박을 고르면 세 모델이 그 선박의 업종(연안복합, 자망, 통발, 채낚기연승낚시)을 예측합니다. 시연 선박은 모두 fold 0으로, ②와 ③은 이 선박들을 학습에 쓰지 않았습니다.<br>
+① 대회 제출 모델은 미리 계산한 fold 밖 예측이고, ② 같은 크기 GRU와 ③ 커넥톰(뉴런 1,500개)은 요청할 때마다 CPU에서 바로 추론합니다.</p>
+<div class="stats" id="stats"></div>
+<div class="controls">
+ <div class="row" id="presets"></div>
+ <div class="row" id="chips"></div>
+ <div class="row"><input id="vid" placeholder="선박 ID" inputmode="numeric"><button id="go">예측</button><button id="rand">무작위 선박</button><span id="msg" class="err"></span></div>
+</div>
+<div id="out"></div>
+<footer>선박 단위 확률은 일별 확률의 log 평균으로 합쳤습니다(본 실험 집계와 같은 방식). 입력은 본 실험과 같은 시험 표본(선박당 최대 20일)입니다.
+결과 요약과 오류 분석은 RESULTS.md와 flybench/reports/에 있습니다.</footer>
+</div>
+<script>
+const COLORS = {"①":"var(--m1)","②":"var(--m2)","③":"var(--m3)"};
+let META = null;
+const $ = s => document.querySelector(s);
+const pct = x => (100*x).toFixed(0) + "%";
+async function j(u){const r = await fetch(u); const d = await r.json(); if(!r.ok) throw new Error(d.error || r.status); return d;}
+function stats(){
+  const labels = {"①":"① 대회 제출 모델","②":"② 같은 크기 GRU","③":"③ 커넥톰"};
+  $("#stats").innerHTML = Object.entries(META.acc).map(([k,v]) =>
+    '<div class="stat"><div class="k"><span class="dot" style="background:'+COLORS[k]+'"></span>'+labels[k]+' 정확도</div><div class="v">'+pct(v)+'</div></div>').join("")
+    + '<div class="stat"><div class="k">시연 선박</div><div class="v">'+META.n_vessels.toLocaleString()+'척</div></div>';
+}
+function presets(){
+  $("#presets").innerHTML = META.presets.map((p,i) => '<button data-i="'+i+'">'+p.label+' <span class="tag">'+p.count+'척</span></button>').join("");
+  $("#presets").querySelectorAll("button").forEach(b => b.onclick = () => {
+    $("#presets").querySelectorAll("button").forEach(x => x.classList.remove("on")); b.classList.add("on");
+    const p = META.presets[+b.dataset.i];
+    $("#chips").innerHTML = p.vessels.map(v => '<button class="chip" data-v="'+v.id+'">'+v.id+' ('+v.truth+')</button>').join("");
+    $("#chips").querySelectorAll("button").forEach(c => c.onclick = () => show(+c.dataset.v));
+    if(p.vessels.length) show(p.vessels[0].id);
+  });
+}
+function card(m, r){
+  const time = m.ms === null ? "미리 계산한 예측" : "추론 " + m.ms.toFixed(1) + " ms (CPU)";
+  const bars = META.classes.map((c,k) => {
+    const p = m.probs[k];
+    return '<div class="bar" title="'+m.label+' · '+c+': '+(100*p).toFixed(1)+'%"><div class="name'+(k===m.pred?' pred':'')+'">'+c
+      +(k===r.truth?'<span class="tag">정답</span>':'')+'</div><div class="track"><div class="fill" style="width:'+(100*p).toFixed(1)+'%;background:'+COLORS[m.key]+'"></div></div><div class="val">'+pct(p)+'</div></div>';
+  }).join("");
+  return '<div class="card"><h3><span class="dot" style="background:'+COLORS[m.key]+'"></span>'+m.label
+    +' <span class="badge '+(m.correct?'ok':'bad')+'">'+(m.correct?'✓ 맞음':'✗ 틀림')+'</span></h3>'
+    +'<div class="line">예측: <b>'+META.classes[m.pred]+'</b> · '+time+'</div>'+bars+'</div>';
+}
+function trackSVG(pts, nd){
+  const W = 460, H = 300, P = 28;
+  if(!pts.length) return '<p>경위도 기록이 없습니다.</p>';
+  const lon = pts.map(p => p[0]), lat = pts.map(p => p[1]);
+  const lat0 = (Math.min(...lat)+Math.max(...lat))/2, kx = Math.cos(lat0*Math.PI/180);
+  let x0 = Math.min(...lon)*kx, x1 = Math.max(...lon)*kx, y0 = Math.min(...lat), y1 = Math.max(...lat);
+  const span = Math.max(x1-x0, y1-y0, 0.01), cx = (x0+x1)/2, cy = (y0+y1)/2;
+  const sx = v => P + (v*kx - (cx - span/2)) / span * (W-2*P) * (H-2*P)/(W-2*P) + ((W-2*P)-(H-2*P))/2;
+  const sy = v => H - P - (v - (cy - span/2)) / span * (H-2*P);
+  let s = '<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="시간대별 평균 위치">';
+  s += '<rect x="0" y="0" width="'+W+'" height="'+H+'" fill="none"/>';
+  for(let d = 0; d < nd; d++){
+    const q = pts.filter(p => p[2] === d).sort((a,b) => a[3]-b[3]);
+    if(q.length > 1) s += '<polyline fill="none" stroke="var(--text-secondary)" stroke-opacity="0.45" stroke-width="1.5" points="'+q.map(p => sx(p[0]).toFixed(1)+','+sy(p[1]).toFixed(1)).join(' ')+'"/>';
+  }
+  pts.forEach(p => { s += '<circle cx="'+sx(p[0]).toFixed(1)+'" cy="'+sy(p[1]).toFixed(1)+'" r="2.5" fill="var(--text-primary)" fill-opacity="0.75"><title>'+(p[2]+1)+'일째 '+p[3]+'시: '+p[1].toFixed(3)+', '+p[0].toFixed(3)+'</title></circle>'; });
+  s += '<text x="'+P+'" y="'+(H-8)+'">가로 폭 약 '+(span*111).toFixed(1)+' km</text></svg>';
+  return s;
+}
+function gridSVG(grid, dates){
+  const cw = 15, ch = 12, L = 74, T = 16;
+  const W = L + 24*cw + 4, H = T + grid.length*ch + 4;
+  let s = '<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="날짜와 시간대별 기록 유무">';
+  [0,6,12,18,23].forEach(h => s += '<text x="'+(L+h*cw+2)+'" y="11">'+h+'시</text>');
+  grid.forEach((row,d) => {
+    s += '<text x="0" y="'+(T+d*ch+9)+'">'+dates[d]+'</text>';
+    row.forEach((v,h) => s += '<rect x="'+(L+h*cw)+'" y="'+(T+d*ch)+'" width="'+(cw-2)+'" height="'+(ch-2)+'" rx="2" fill="'+(v?'var(--text-primary)':'var(--surface-1)')+'" fill-opacity="'+(v?0.8:1)+'"><title>'+dates[d]+' '+h+'시: '+(v?'기록 있음':'기록 없음')+'</title></rect>');
+  });
+  return s + '</svg>';
+}
+async function show(v){
+  $("#msg").textContent = ""; $("#vid").value = v;
+  try{
+    const r = await j("/api/predict?v=" + v);
+    $("#out").innerHTML =
+      '<div class="head"><span class="id">선박 '+r.id+'</span><span class="meta">정답 <b>'+r.truth_name+'</b> · 전체 기록 '+r.n_rec_total.toLocaleString()+'건 · 시연 입력 '+r.n_days+'일</span></div>'
+      + (r.notes.length ? '<ul class="notes">'+r.notes.map(n => '<li>'+n+'</li>').join("")+'</ul>' : '')
+      + '<div class="cards">'+r.models.map(m => card(m, r)).join("")+'</div>'
+      + '<div class="inputs"><div class="panel"><h4>입력 1: 항적</h4><p>시간대별 평균 위치(점)와 하루 안의 이동(선). 점에 마우스를 올리면 시각이 나옵니다.</p>'+trackSVG(r.points, r.n_days)+'</div>'
+      + '<div class="panel"><h4>입력 2: 날짜·시간대별 기록</h4><p>모델은 날마다 24시간 × 특징 42개를 읽습니다. 칸이 채워진 시간에만 기록이 있습니다.</p>'+gridSVG(r.grid, r.dates)+'</div></div>';
+  }catch(e){ $("#msg").textContent = e.message; }
+}
+(async () => {
+  META = await j("/api/meta");
+  stats(); presets();
+  $("#go").onclick = () => { const v = parseInt($("#vid").value, 10); if(Number.isFinite(v)) show(v); };
+  $("#vid").onkeydown = e => { if(e.key === "Enter") $("#go").click(); };
+  $("#rand").onclick = () => show(META.ids[Math.floor(Math.random()*META.ids.length)]);
+  $("#presets button").click();
+})();
+</script>
+</body>
+</html>
