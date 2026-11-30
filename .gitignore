@@ -2,14 +2,20 @@
 __pycache__/
 .venv/
 
-# 공통 커넥톰: 원본(1GB)과 파생 행렬(수 GB). 받는 방법은 data/README.md
-data/*
-!data/README.md
+# hyeokju1313: 공통 커넥톰 원본(1GB)과 파생 행렬(수 GB). 받는 방법은 hyeokju1313/data/README.md
+hyeokju1313/data/*
+!hyeokju1313/data/README.md
 
-# 학사규정 챗봇: 임베딩·특징 캐시
-regqa/data/derived/
+# hyeokju1313/cmapss: C-MAPSS 원본은 NASA에서 받는다(hyeokju1313/cmapss/data/README.md). 저장소 상태는 설정당 약 270MB
+hyeokju1313/cmapss/data/*
+!hyeokju1313/cmapss/data/README.md
+hyeokju1313/cmapss/results/states/*.npz
 
-# 항공엔진: C-MAPSS 원본은 NASA에서 받는다(cmapss/data/README.md). 저장소 상태는 설정당 약 270MB
-cmapss/data/*
-!cmapss/data/README.md
-cmapss/results/states/*.npz
+# hyeokju1313/flybench: vessel.npz(366MB)는 95MB 조각으로 올린다(bundle/README.md)
+hyeokju1313/flybench/bundle/vessel.npz
+# Kaggle 업로드용 복사본(bundle과 같은 파일)과 학습 체크포인트(파일당 411MB)
+hyeokju1313/flybench/kaggle/upload/
+*.ckpt.pt
+
+# trash/regqa: 임베딩·특징 캐시
+trash/regqa/data/derived/

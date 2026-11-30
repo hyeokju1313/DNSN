@@ -8,7 +8,7 @@
 ## 시연
 
 ```
-.venv/bin/python -u cmapss/simulate.py --engines 34 49 93
+../.venv/bin/python -u cmapss/simulate.py --engines 34 49 93
 ```
 
 - 시험 엔진의 센서 기록을 사이클마다 뉴런 165,122개에 한 스텝씩 넣고, 하행·운동 뉴런 2,129개 상태로 잔여수명을 읽는다.
@@ -20,17 +20,17 @@
 
 ## 실행 순서
 
-레포 루트에서 실행한다. 공통 커넥톰 데이터([`../data/README.md`](../data/README.md))와 C-MAPSS 원본([`data/README.md`](data/README.md))이 필요하다.
+`hyeokju1313/` 폴더에서 실행한다(가상환경은 레포 루트의 `.venv`). 공통 커넥톰 데이터([`../data/README.md`](../data/README.md))와 C-MAPSS 원본([`data/README.md`](data/README.md))이 필요하다.
 
 ```
-.venv/bin/python -u cmapss/baselines.py      # 선형 2종, LSTM, GRU, 1D-CNN
+../.venv/bin/python -u cmapss/baselines.py      # 선형 2종, LSTM, GRU, 1D-CNN
 ./cmapss/run_phaseA.sh                       # 망 4종 × spectral radius 2 × 누설률 2
 ./cmapss/run_phaseB.sh                       # 부호, 입력 대응, 절제, 부분 커넥톰, 무작위 망 시드
-./cmapss/run_m2.sh                           # M2 처음부터 학습(Apple GPU) + 챗봇 Stage 2
-.venv/bin/python cmapss/report.py            # 요약 JSON과 그래프
+./cmapss/run_m2.sh                           # M2 처음부터 학습(Apple GPU)
+../.venv/bin/python cmapss/report.py            # 요약 JSON과 그래프
 ```
 
-- 실행 스크립트는 레포 루트의 `.venv/bin/python`을 쓴다. 다른 파이썬을 쓰려면 `PY=python3 ./cmapss/run_phaseA.sh`처럼 준다.
+- 실행 스크립트는 레포 루트의 `.venv/bin/python`(`hyeokju1313/`에서 `../.venv/bin/python`)을 쓴다. 다른 파이썬을 쓰려면 `PY=python3 ./cmapss/run_phaseA.sh`처럼 준다.
 - M2를 M1 창 버전에서 출발시키는 옵션은 `--warm --lr 1e-5 --lr_dyn 1e-6`이다(`run_phaseB.sh` 맨 앞에 들어 있음).
 - M2를 M1 창 버전에서 출발시킬 때 학습률을 크게 주면 발산한다. 뇌 상태의 변동 폭이 0.001 수준이라서다(`results/logs/phaseB_attempt1_warm_diverged.log`).
 

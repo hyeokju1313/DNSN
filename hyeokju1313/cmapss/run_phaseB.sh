@@ -2,7 +2,7 @@
 # Phase B: 커넥톰 최적 설정에서 부호 변경, 입력 대응, 부위 절제, 부분 커넥톰, 무작위 망 추가 시드.
 # Phase A가 끝날 때까지 기다린 뒤, 각 망의 최적 설정(교차검증 RMSE 최소)을 readout JSON에서 읽는다.
 cd "$(dirname $0)/.."
-PY=${PY:-.venv/bin/python}
+PY=${PY:-../.venv/bin/python}
 L=cmapss/results/logs/phaseA.log
 until grep -q "PHASE A DONE" $L; do sleep 30; done
 # M2 warm-start(M1 창 버전에서 출발)를 CPU 작업보다 먼저 GPU에서 돌린다
