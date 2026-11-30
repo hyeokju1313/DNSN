@@ -1,0 +1,386 @@
+[1/18] 시작 (경과 0m00s)
+[algae conn k1500 lr0.001 fold2026 seed0] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/fblib.py:171: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/Context.cpp:767.)
+  A = torch.sparse_coo_tensor(idx, vd, shape, is_coalesced=True, check_invariants=False)
+/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/train.py:129: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  tl += float(loss) * len(mb)
+  ep0 학습 0.6627 검증 0.5838 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep1 학습 0.6062 검증 0.5657 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.5993 검증 0.5559 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5912 검증 0.5702 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5932 검증 0.5464 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5814 검증 0.5621 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5754 검증 0.5642 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5720 검증 0.5568 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5579 검증 0.5604 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5580 검증 0.5643 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.5479 검증 0.5884 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.5385 검증 0.5884 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5254 검증 0.5906 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5203 검증 0.5788 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5090 검증 0.5861 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7618 (같은 시험셋 ① CatBoost nan), 0m04s
+[2/18] 시작 (경과 0m04s, 남은 예상 1m20s)
+[algae conn k1500 lr0.0003 fold2026 seed0] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6998 검증 0.5727 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6122 검증 0.5534 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep2 학습 0.5978 검증 0.5599 (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep3 학습 0.5934 검증 0.5493 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep4 학습 0.5886 검증 0.5519 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5852 검증 0.5539 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep6 학습 0.5840 검증 0.5531 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep7 학습 0.5793 검증 0.5441 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep8 학습 0.5752 검증 0.5531 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5734 검증 0.5548 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5716 검증 0.5774 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5709 검증 0.5561 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5636 검증 0.5592 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5656 검증 0.5616 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5603 검증 0.5649 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5585 검증 0.5711 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5562 검증 0.5664 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.5521 검증 0.5609 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7539 (같은 시험셋 ① CatBoost nan), 0m04s
+[3/18] 시작 (경과 0m09s, 남은 예상 1m12s)
+[algae conn k1500 lr0.0001 fold2026 seed0] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7503 검증 0.6611 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6613 검증 0.5951 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6276 검증 0.5709 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6129 검증 0.5566 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.6055 검증 0.5509 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5993 검증 0.5481 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5951 검증 0.5511 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5921 검증 0.5444 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5891 검증 0.5474 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5870 검증 0.5477 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5843 검증 0.5497 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5828 검증 0.5523 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5807 검증 0.5501 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5805 검증 0.5529 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5784 검증 0.5535 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5769 검증 0.5551 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5760 검증 0.5526 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.5749 검증 0.5590 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7726 (같은 시험셋 ① CatBoost nan), 0m03s
+[4/18] 시작 (경과 0m12s, 남은 예상 1m02s)
+[algae conn k1500 lr0.001 fold2026 seed1] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6542 검증 0.5686 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6075 검증 0.5624 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5957 검증 0.5533 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5908 검증 0.5486 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.5841 검증 0.5426 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5741 검증 0.5689 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5743 검증 0.6015 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5709 검증 0.5602 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5606 검증 0.5547 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5520 검증 0.5738 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5481 검증 0.5958 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.5337 검증 0.6005 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5385 검증 0.5584 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5200 검증 0.5570 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5144 검증 0.6021 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7545 (같은 시험셋 ① CatBoost nan), 0m03s
+[5/18] 시작 (경과 0m15s, 남은 예상 0m54s)
+[algae conn k1500 lr0.0003 fold2026 seed1] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6801 검증 0.5694 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6081 검증 0.5570 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.5994 검증 0.5510 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep3 학습 0.5937 검증 0.5502 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.5871 검증 0.5490 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5868 검증 0.5470 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep6 학습 0.5831 검증 0.5532 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5804 검증 0.5529 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5768 검증 0.5525 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5749 검증 0.5521 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5712 검증 0.5579 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5658 검증 0.5748 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5682 검증 0.5528 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5621 검증 0.5567 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5636 검증 0.5686 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5565 검증 0.5559 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7642 (같은 시험셋 ① CatBoost nan), 0m03s
+[6/18] 시작 (경과 0m18s, 남은 예상 0m48s)
+[algae conn k1500 lr0.0001 fold2026 seed1] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7364 검증 0.6577 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6536 검증 0.5974 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.6223 검증 0.5668 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep3 학습 0.6077 검증 0.5551 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.6012 검증 0.5528 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5965 검증 0.5487 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep6 학습 0.5936 검증 0.5455 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep7 학습 0.5901 검증 0.5478 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5878 검증 0.5498 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5865 검증 0.5525 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep10 학습 0.5844 검증 0.5488 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep11 학습 0.5824 검증 0.5508 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5819 검증 0.5515 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5797 검증 0.5492 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5797 검증 0.5489 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5772 검증 0.5533 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5764 검증 0.5495 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7713 (같은 시험셋 ① CatBoost nan), 0m04s
+[7/18] 시작 (경과 0m23s, 남은 예상 0m46s)
+[algae conn k1500 lr0.001 fold2026 seed2] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6609 검증 0.5609 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6030 검증 0.5775 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5997 검증 0.5544 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5928 검증 0.5552 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5893 검증 0.5527 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5766 검증 0.5724 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5703 검증 0.5664 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5624 검증 0.5629 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5617 검증 0.5655 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5504 검증 0.5661 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.5399 검증 0.5338 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5377 검증 0.6105 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5277 검증 0.6421 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5176 검증 0.5565 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5019 검증 0.5652 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.4944 검증 0.5674 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.4934 검증 0.5656 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.4745 검증 0.5891 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.4574 검증 0.5894 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.4547 검증 0.5720 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.4370 검증 0.6084 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7252 (같은 시험셋 ① CatBoost nan), 0m04s
+[8/18] 시작 (경과 0m27s, 남은 예상 0m43s)
+[algae conn k1500 lr0.0003 fold2026 seed2] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7024 검증 0.5648 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6105 검증 0.5545 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5998 검증 0.5513 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5919 검증 0.5601 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5901 검증 0.5697 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5847 검증 0.5557 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5859 검증 0.5534 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5807 검증 0.5547 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5785 검증 0.5531 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.5731 검증 0.5467 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep10 학습 0.5698 검증 0.5433 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep11 학습 0.5715 검증 0.5560 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep12 학습 0.5657 검증 0.5626 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5631 검증 0.5662 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5615 검증 0.5638 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.5576 검증 0.5705 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.5566 검증 0.5492 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.5508 검증 0.5706 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.5476 검증 0.5500 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.5415 검증 0.5665 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.5391 검증 0.5629 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7440 (같은 시험셋 ① CatBoost nan), 0m04s
+[9/18] 시작 (경과 0m31s, 남은 예상 0m39s)
+[algae conn k1500 lr0.0001 fold2026 seed2] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7600 검증 0.6573 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6663 검증 0.5903 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.6263 검증 0.5608 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep3 학습 0.6087 검증 0.5503 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.6012 검증 0.5508 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5984 검증 0.5462 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep6 학습 0.5954 검증 0.5460 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep7 학습 0.5912 검증 0.5484 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5887 검증 0.5488 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5865 검증 0.5465 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5854 검증 0.5513 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5833 검증 0.5448 * (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep12 학습 0.5822 검증 0.5460 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5800 검증 0.5487 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5794 검증 0.5591 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.5788 검증 0.5562 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.5765 검증 0.5506 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.5757 검증 0.5495 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.5748 검증 0.5507 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.5719 검증 0.5579 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.5722 검증 0.5526 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep21 학습 0.5728 검증 0.5514 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7598 (같은 시험셋 ① CatBoost nan), 0m04s
+[10/18] 시작 (경과 0m36s, 남은 예상 0m36s)
+[algae conn k10000 lr0.001 fold2026 seed0] 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 2,310 검증 256 시험 124 | mps | 준비 1s
+  ep0 학습 0.6838 검증 0.6115 * (최고 ep0) 0m02s/epoch, 이 run 최대 남은 0m22s
+  ep1 학습 0.6233 검증 0.6209 (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m16s
+  ep2 학습 0.6305 검증 0.5776 * (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep3 학습 0.6131 검증 0.6028 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep4 학습 0.6102 검증 0.6377 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep5 학습 0.6056 검증 0.6345 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep6 학습 0.5890 검증 0.6006 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m08s
+  ep7 학습 0.5837 검증 0.6690 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m08s
+  ep8 학습 0.5677 검증 0.6165 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m06s
+  ep9 학습 0.5630 검증 0.5766 * (최고 ep9) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep10 학습 0.5409 검증 0.6051 (최고 ep9) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep11 학습 0.5361 검증 0.6195 (최고 ep9) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep12 학습 0.5177 검증 0.6378 (최고 ep9) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep13 학습 0.5077 검증 0.6186 (최고 ep9) 0m01s/epoch, 이 run 최대 남은 0m08s
+  ep14 학습 0.4867 검증 0.5762 * (최고 ep14) 0m01s/epoch, 이 run 최대 남은 0m16s
+  ep15 학습 0.4780 검증 0.6093 (최고 ep14) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep16 학습 0.4764 검증 0.5621 * (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep17 학습 0.4689 검증 0.6031 (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep18 학습 0.4520 검증 0.6098 (최고 ep16) 0m02s/epoch, 이 run 최대 남은 0m16s
+  ep19 학습 0.4224 검증 0.6732 (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep20 학습 0.4080 검증 0.6617 (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep21 학습 0.4035 검증 0.6459 (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m07s
+  ep22 학습 0.3905 검증 0.6696 (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m05s
+  ep23 학습 0.3605 검증 0.6594 (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep24 학습 0.3590 검증 0.6104 (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m03s
+  ep25 학습 0.3366 검증 0.7063 (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep26 학습 0.3257 검증 0.6239 (최고 ep16) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7907 (같은 시험셋 ① CatBoost nan), 0m44s
+[11/18] 시작 (경과 1m21s, 남은 예상 1m04s)
+[algae conn k10000 lr0.0003 fold2026 seed0] 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 2,310 검증 256 시험 124 | mps | 준비 1s
+  ep0 학습 0.6621 검증 0.5918 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep1 학습 0.6093 검증 0.5732 * (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep2 학습 0.6025 검증 0.5476 * (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep3 학습 0.5927 검증 0.5718 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep4 학습 0.5975 검증 0.5443 * (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m17s
+  ep5 학습 0.5886 검증 0.5618 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep6 학습 0.5817 검증 0.5554 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep7 학습 0.5819 검증 0.5543 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep8 학습 0.5721 검증 0.5501 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m08s
+  ep9 학습 0.5744 검증 0.5574 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep10 학습 0.5664 검증 0.5892 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m07s
+  ep11 학습 0.5634 검증 0.5728 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep12 학습 0.5541 검증 0.5756 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m02s
+  ep13 학습 0.5544 검증 0.5661 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5469 검증 0.5799 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7598 (같은 시험셋 ① CatBoost nan), 0m24s
+[12/18] 시작 (경과 1m45s, 남은 예상 1m07s)
+[algae conn k10000 lr0.0001 fold2026 seed0] 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 2,310 검증 256 시험 124 | mps | 준비 1s
+  ep0 학습 0.6865 검증 0.5667 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep1 학습 0.6052 검증 0.5536 * (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep2 학습 0.5942 검증 0.5590 (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep3 학습 0.5921 검증 0.5519 * (최고 ep3) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep4 학습 0.5890 검증 0.5527 (최고 ep3) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep5 학습 0.5864 검증 0.5520 (최고 ep3) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep6 학습 0.5866 검증 0.5525 (최고 ep3) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep7 학습 0.5813 검증 0.5418 * (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep8 학습 0.5773 검증 0.5484 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep9 학습 0.5758 검증 0.5507 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep10 학습 0.5751 검증 0.5787 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep11 학습 0.5752 검증 0.5508 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep12 학습 0.5681 검증 0.5532 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep13 학습 0.5709 검증 0.5599 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m05s
+  ep14 학습 0.5658 검증 0.5585 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep15 학습 0.5655 검증 0.5635 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m03s
+  ep16 학습 0.5636 검증 0.5595 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.5602 검증 0.5543 (최고 ep7) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7502 (같은 시험셋 ① CatBoost nan), 0m29s
+[13/18] 시작 (경과 2m14s, 남은 예상 1m07s)
+[algae conn k10000 lr0.001 fold2026 seed1] 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 2,310 검증 256 시험 124 | mps | 준비 1s
+  ep0 학습 0.6771 검증 0.6025 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep1 학습 0.6289 검증 0.5568 * (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep2 학습 0.6191 검증 0.6208 (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep3 학습 0.6152 검증 0.6177 (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep4 학습 0.6141 검증 0.5742 (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep5 학습 0.6121 검증 0.5512 * (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m16s
+  ep6 학습 0.5879 검증 0.6493 (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep7 학습 0.5823 검증 0.5853 (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep8 학습 0.5779 검증 0.6016 (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep9 학습 0.5482 검증 0.6205 (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep10 학습 0.5399 검증 0.5920 (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m07s
+  ep11 학습 0.5394 검증 0.6554 (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m07s
+  ep12 학습 0.5243 검증 0.5653 (최고 ep5) 0m02s/epoch, 이 run 최대 남은 0m06s
+  ep13 학습 0.5217 검증 0.5754 (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m03s
+  ep14 학습 0.4919 검증 0.6264 (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.4896 검증 0.6018 (최고 ep5) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7798 (같은 시험셋 ① CatBoost nan), 0m27s
+[14/18] 시작 (경과 2m42s, 남은 예상 1m02s)
+[algae conn k10000 lr0.0003 fold2026 seed1] 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 2,310 검증 256 시험 124 | mps | 준비 1s
+  ep0 학습 0.6580 검증 0.5834 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep1 학습 0.6122 검증 0.5519 * (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep2 학습 0.5984 검증 0.5517 * (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m16s
+  ep3 학습 0.5961 검증 0.5487 * (최고 ep3) 0m01s/epoch, 이 run 최대 남은 0m16s
+  ep4 학습 0.5922 검증 0.5452 * (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep5 학습 0.5821 검증 0.5691 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep6 학습 0.5826 검증 0.6004 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep7 학습 0.5802 검증 0.5630 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep8 학습 0.5748 검증 0.5511 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep9 학습 0.5669 검증 0.5851 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m07s
+  ep10 학습 0.5693 검증 0.5944 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m06s
+  ep11 학습 0.5551 검증 0.6075 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep12 학습 0.5677 검증 0.5526 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m03s
+  ep13 학습 0.5538 검증 0.5600 (최고 ep4) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5495 검증 0.6011 (최고 ep4) 0m02s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7576 (같은 시험셋 ① CatBoost nan), 0m25s
+[15/18] 시작 (경과 3m07s, 남은 예상 0m53s)
+[algae conn k10000 lr0.0001 fold2026 seed1] 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 2,310 검증 256 시험 124 | mps | 준비 1s
+  ep0 학습 0.6634 검증 0.5558 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m18s
+  ep1 학습 0.6051 검증 0.5516 * (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m17s
+  ep2 학습 0.5987 검증 0.5441 * (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m16s
+  ep3 학습 0.5945 검증 0.5469 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep4 학습 0.5881 검증 0.5466 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep5 학습 0.5873 검증 0.5528 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep6 학습 0.5852 검증 0.5517 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep7 학습 0.5826 검증 0.5510 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m08s
+  ep8 학습 0.5800 검증 0.5554 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m05s
+  ep9 학습 0.5793 검증 0.5510 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep10 학습 0.5759 검증 0.5593 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m03s
+  ep11 학습 0.5700 검증 0.5783 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5753 검증 0.5511 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7676 (같은 시험셋 ① CatBoost nan), 0m22s
+[16/18] 시작 (경과 3m29s, 남은 예상 0m41s)
+[algae conn k10000 lr0.001 fold2026 seed2] 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 2,310 검증 256 시험 124 | mps | 준비 1s
+  ep0 학습 0.6804 검증 0.5965 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep1 학습 0.6315 검증 0.6318 (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep2 학습 0.6117 검증 0.6446 (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep3 학습 0.6159 검증 0.5874 * (최고 ep3) 0m01s/epoch, 이 run 최대 남은 0m17s
+  ep4 학습 0.6141 검증 0.6128 (최고 ep3) 0m02s/epoch, 이 run 최대 남은 0m18s
+  ep5 학습 0.5868 검증 0.5624 * (최고 ep5) 0m02s/epoch, 이 run 최대 남은 0m21s
+  ep6 학습 0.5874 검증 0.5609 * (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m16s
+  ep7 학습 0.5781 검증 0.5885 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep8 학습 0.5812 검증 0.6653 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep9 학습 0.5630 검증 0.6159 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep10 학습 0.5468 검증 0.5682 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep11 학습 0.5379 검증 0.7209 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m07s
+  ep12 학습 0.5183 검증 0.5906 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m05s
+  ep13 학습 0.5129 검증 0.5977 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep14 학습 0.4944 검증 0.6313 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m03s
+  ep15 학습 0.4878 검증 0.5802 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.4663 검증 0.6180 (최고 ep6) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7819 (같은 시험셋 ① CatBoost nan), 0m29s
+[17/18] 시작 (경과 3m58s, 남은 예상 0m29s)
+[algae conn k10000 lr0.0003 fold2026 seed2] 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 2,310 검증 256 시험 124 | mps | 준비 1s
+  ep0 학습 0.6536 검증 0.5772 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep1 학습 0.6040 검증 0.5849 (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep2 학습 0.6041 검증 0.5557 * (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep3 학습 0.5986 검증 0.5656 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep4 학습 0.5917 검증 0.5560 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep5 학습 0.5857 검증 0.5697 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep6 학습 0.5788 검증 0.5670 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep7 학습 0.5742 검증 0.5763 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m08s
+  ep8 학습 0.5774 검증 0.5659 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m05s
+  ep9 학습 0.5710 검증 0.5772 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep10 학습 0.5642 검증 0.5387 * (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m15s
+  ep11 학습 0.5687 검증 0.6088 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep12 학습 0.5611 검증 0.6237 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep13 학습 0.5537 검증 0.5566 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep14 학습 0.5422 검증 0.5771 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m08s
+  ep15 학습 0.5395 검증 0.5832 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m07s
+  ep16 학습 0.5443 검증 0.5676 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m05s
+  ep17 학습 0.5286 검증 0.5879 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep18 학습 0.5188 검증 0.6013 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m02s
+  ep19 학습 0.5231 검증 0.5896 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep20 학습 0.5072 검증 0.6272 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7351 (같은 시험셋 ① CatBoost nan), 0m33s
+[18/18] 시작 (경과 4m32s, 남은 예상 0m16s)
+[algae conn k10000 lr0.0001 fold2026 seed2] 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 2,310 검증 256 시험 124 | mps | 준비 1s
+  ep0 학습 0.6762 검증 0.5502 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep1 학습 0.6060 검증 0.5538 (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep2 학습 0.5984 검증 0.5448 * (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m18s
+  ep3 학습 0.5917 검증 0.5615 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m17s
+  ep4 학습 0.5910 검증 0.5699 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m13s
+  ep5 학습 0.5845 검증 0.5580 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep6 학습 0.5878 검증 0.5589 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m08s
+  ep7 학습 0.5830 검증 0.5549 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m07s
+  ep8 학습 0.5809 검증 0.5529 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m06s
+  ep9 학습 0.5757 검증 0.5475 (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep10 학습 0.5728 검증 0.5438 * (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m14s
+  ep11 학습 0.5763 검증 0.5543 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m12s
+  ep12 학습 0.5697 검증 0.5703 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m11s
+  ep13 학습 0.5692 검증 0.5660 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep14 학습 0.5681 검증 0.5612 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m09s
+  ep15 학습 0.5660 검증 0.5737 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m07s
+  ep16 학습 0.5657 검증 0.5484 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m05s
+  ep17 학습 0.5620 검증 0.5714 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m04s
+  ep18 학습 0.5607 검증 0.5549 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m02s
+  ep19 학습 0.5558 검증 0.5658 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep20 학습 0.5559 검증 0.5674 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7466 (같은 시험셋 ① CatBoost nan), 0m33s
+끝 (5m06s)

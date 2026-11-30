@@ -1,0 +1,113 @@
+Downloading fblib.cpython-313.pyc to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/__pycache__
+  0%|          | 0.00/22.8k [00:00<?, ?B/s]100%|██████████| 22.8k/22.8k [00:00<00:00, 603kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/__pycache__/fblib.cpython-313.pyc
+Downloading kernel_main.cpython-313.pyc to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/__pycache__
+  0%|          | 0.00/13.8k [00:00<?, ?B/s]100%|██████████| 13.8k/13.8k [00:00<00:00, 12.8MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/__pycache__/kernel_main.cpython-313.pyc
+Downloading tasks.cpython-313.pyc to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/__pycache__
+  0%|          | 0.00/15.5k [00:00<?, ?B/s]100%|██████████| 15.5k/15.5k [00:00<00:00, 19.5MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/__pycache__/tasks.cpython-313.pyc
+Downloading bench_speed.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench
+  0%|          | 0.00/2.84k [00:00<?, ?B/s]100%|██████████| 2.84k/2.84k [00:00<00:00, 5.04MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/bench_speed.py
+Downloading fblib.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench
+  0%|          | 0.00/12.9k [00:00<?, ?B/s]100%|██████████| 12.9k/12.9k [00:00<00:00, 19.2MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/fblib.py
+Downloading kernel_main.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench
+  0%|          | 0.00/8.59k [00:00<?, ?B/s]100%|██████████| 8.59k/8.59k [00:00<00:00, 14.4MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/kernel_main.py
+Downloading report.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench
+  0%|          | 0.00/9.14k [00:00<?, ?B/s]100%|██████████| 9.14k/9.14k [00:00<00:00, 4.38MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/report.py
+Downloading selftest.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench
+  0%|          | 0.00/2.86k [00:00<?, ?B/s]100%|██████████| 2.86k/2.86k [00:00<00:00, 5.67MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/selftest.py
+Downloading tasks.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench
+  0%|          | 0.00/7.15k [00:00<?, ?B/s]100%|██████████| 7.15k/7.15k [00:00<00:00, 11.4MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/tasks.py
+Downloading train.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench
+  0%|          | 0.00/11.2k [00:00<?, ?B/s]100%|██████████| 11.2k/11.2k [00:00<00:00, 13.3MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench/train.py
+Downloading env.txt to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out
+  0%|          | 0.00/2.96k [00:00<?, ?B/s]100%|██████████| 2.96k/2.96k [00:00<00:00, 10.8MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/env.txt
+Downloading gpu0.log to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out
+  0%|          | 0.00/11.0k [00:00<?, ?B/s]100%|██████████| 11.0k/11.0k [00:00<00:00, 15.6MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/gpu0.log
+Downloading gpu1.log to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out
+  0%|          | 0.00/11.8k [00:00<?, ?B/s]100%|██████████| 11.8k/11.8k [00:00<00:00, 8.71MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/gpu1.log
+Downloading nvidia_smi_trace.csv to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out
+  0%|          | 0.00/428k [00:00<?, ?B/s]100%|██████████| 428k/428k [00:00<00:00, 6.58MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/nvidia_smi_trace.csv
+Downloading fold0_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0001
+  0%|          | 0.00/1.95k [00:00<?, ?B/s]100%|██████████| 1.95k/1.95k [00:00<00:00, 3.19MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0001/fold0_seed0.json
+Downloading fold0_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0001
+  0%|          | 0.00/387k [00:00<?, ?B/s]100%|██████████| 387k/387k [00:00<00:00, 707kB/s]100%|██████████| 387k/387k [00:00<00:00, 707kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0001/fold0_seed0_pred.npz
+Downloading fold1_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0001
+  0%|          | 0.00/1.71k [00:00<?, ?B/s]100%|██████████| 1.71k/1.71k [00:00<00:00, 3.46MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0001/fold1_seed0.json
+Downloading fold1_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0001
+  0%|          | 0.00/377k [00:00<?, ?B/s]100%|██████████| 377k/377k [00:00<00:00, 551kB/s]100%|██████████| 377k/377k [00:00<00:00, 551kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0001/fold1_seed0_pred.npz
+Downloading fold4_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0003
+  0%|          | 0.00/2.92k [00:00<?, ?B/s]100%|██████████| 2.92k/2.92k [00:00<00:00, 1.01MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0003/fold4_seed0.json
+Downloading fold4_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0003
+  0%|          | 0.00/381k [00:00<?, ?B/s]100%|██████████| 381k/381k [00:00<00:00, 567kB/s]100%|██████████| 381k/381k [00:00<00:00, 567kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/conn/full/lr0.0003/fold4_seed0_pred.npz
+Downloading fold0_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0001
+  0%|          | 0.00/1.95k [00:00<?, ?B/s]100%|██████████| 1.95k/1.95k [00:00<00:00, 3.13MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0001/fold0_seed0.json
+Downloading fold0_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0001
+  0%|          | 0.00/389k [00:00<?, ?B/s]100%|██████████| 389k/389k [00:00<00:00, 528kB/s]100%|██████████| 389k/389k [00:00<00:00, 527kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0001/fold0_seed0_pred.npz
+Downloading fold1_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0001
+  0%|          | 0.00/1.71k [00:00<?, ?B/s]100%|██████████| 1.71k/1.71k [00:00<00:00, 3.62MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0001/fold1_seed0.json
+Downloading fold1_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0001
+  0%|          | 0.00/380k [00:00<?, ?B/s]100%|██████████| 380k/380k [00:00<00:00, 510kB/s]100%|██████████| 380k/380k [00:00<00:00, 509kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0001/fold1_seed0_pred.npz
+Downloading fold3_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0003
+  0%|          | 0.00/2.67k [00:00<?, ?B/s]100%|██████████| 2.67k/2.67k [00:00<00:00, 5.67MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0003/fold3_seed0.json
+Downloading fold3_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0003
+  0%|          | 0.00/388k [00:00<?, ?B/s]100%|██████████| 388k/388k [00:00<00:00, 461kB/s]100%|██████████| 388k/388k [00:00<00:00, 459kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0003/fold3_seed0_pred.npz
+Downloading fold4_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0003
+  0%|          | 0.00/3.29k [00:00<?, ?B/s]100%|██████████| 3.29k/3.29k [00:00<00:00, 12.2MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0003/fold4_seed0.json
+Downloading fold4_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0003
+  0%|          | 0.00/383k [00:00<?, ?B/s]100%|██████████| 383k/383k [00:00<00:00, 551kB/s]100%|██████████| 383k/383k [00:00<00:00, 550kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/out/results/vessel/days5_test20/rewire/full/lr0.0003/fold4_seed0_pred.npz
+Kernel log downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-vessel-full-a5/flybench-s4-vessel-full-a5.log 

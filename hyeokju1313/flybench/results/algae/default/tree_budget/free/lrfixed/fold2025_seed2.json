@@ -1,0 +1,53 @@
+{
+ "task": "algae",
+ "model": "tree_budget",
+ "size": "free",
+ "fold": 2025,
+ "seed": 2,
+ "params": 3312665,
+ "info": {
+  "parts": {
+   "cb": 167122,
+   "svr": 41585,
+   "mlp": 50570,
+   "et": 3053388
+  },
+  "budget": null,
+  "et_trees_per_seed": 600,
+  "n_cb": 5,
+  "n_et": 5,
+  "n_mlp": 10,
+  "bias": 0.0
+ },
+ "config": {
+  "lr": null
+ },
+ "n_train": 2022,
+ "n_val": 149,
+ "n_test": 151,
+ "val_loss": 0.4057820013383237,
+ "test": {
+  "n": 151,
+  "lRMSE": 0.5981829391622057,
+  "lMAE": 0.4623632299416141,
+  "NSE": 0.05367867295969497,
+  "R2corr": 0.1278791960318451,
+  "F1": 0.5205479452054794
+ },
+ "catboost_test": {
+  "n": 151,
+  "lRMSE": 0.5742099911564895,
+  "lMAE": 0.4335814536802027,
+  "NSE": 0.05896166503406619,
+  "R2corr": 0.1291394891969359,
+  "F1": 0.6823529411764706
+ },
+ "seconds": 15.025275707244873,
+ "peak_mem_gb": null,
+ "env": {
+  "python": "3.12.13",
+  "torch": "2.15.0",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "device": "cpu"
+ }
+}

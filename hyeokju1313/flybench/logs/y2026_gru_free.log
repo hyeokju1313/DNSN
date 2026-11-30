@@ -1,0 +1,950 @@
+[1/36] 시작 (경과 0m00s)
+[algae gru_free h32 lr0.001 fold2026 seed0] 파라미터 10,977 {'hidden': 32} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/train.py:129: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  tl += float(loss) * len(mb)
+  ep0 학습 0.7449 검증 0.5807 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m17s
+  ep1 학습 0.6086 검증 0.5600 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5807 검증 0.5499 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5643 검증 0.5453 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5509 검증 0.5457 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5373 검증 0.5509 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5270 검증 0.5443 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5136 검증 0.5290 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5004 검증 0.5495 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.4902 검증 0.5479 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.4787 검증 0.5800 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.4704 검증 0.5512 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.4558 검증 0.5523 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.4485 검증 0.5690 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.4339 검증 0.5697 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.4215 검증 0.5552 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.4150 검증 0.5726 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.4009 검증 0.5627 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7491 (같은 시험셋 ① CatBoost nan), 0m05s
+[2/36] 시작 (경과 0m05s, 남은 예상 3m06s)
+[algae gru_free h32 lr0.0003 fold2026 seed0] 파라미터 10,977 {'hidden': 32} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.8411 검증 0.7048 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6971 검증 0.6237 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.6458 검증 0.5884 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6191 검증 0.5695 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.6029 검증 0.5598 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5908 검증 0.5549 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5816 검증 0.5559 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5741 검증 0.5491 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep8 학습 0.5669 검증 0.5496 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5615 검증 0.5493 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5552 검증 0.5500 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5498 검증 0.5522 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5446 검증 0.5483 * (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep13 학습 0.5404 검증 0.5508 (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5356 검증 0.5483 (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.5308 검증 0.5503 (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.5271 검증 0.5453 * (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep17 학습 0.5229 검증 0.5518 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep18 학습 0.5186 검증 0.5493 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep19 학습 0.5152 검증 0.5514 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep20 학습 0.5110 검증 0.5481 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep21 학습 0.5083 검증 0.5530 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep22 학습 0.5026 검증 0.5471 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep23 학습 0.4985 검증 0.5477 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep24 학습 0.4946 검증 0.5419 * (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep25 학습 0.4920 검증 0.5427 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep26 학습 0.4877 검증 0.5468 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep27 학습 0.4828 검증 0.5506 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep28 학습 0.4800 검증 0.5497 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep29 학습 0.4760 검증 0.5464 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep30 학습 0.4716 검증 0.5489 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep31 학습 0.4676 검증 0.5481 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep32 학습 0.4621 검증 0.5580 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep33 학습 0.4600 검증 0.5581 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep34 학습 0.4554 검증 0.5515 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7543 (같은 시험셋 ① CatBoost nan), 0m06s
+[3/36] 시작 (경과 0m11s, 남은 예상 3m13s)
+[algae gru_free h32 lr0.0001 fold2026 seed0] 파라미터 10,977 {'hidden': 32} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.9126 검증 0.8383 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.8202 검증 0.7615 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.7606 검증 0.7079 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.7210 검증 0.6712 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.6924 검증 0.6447 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.6717 검증 0.6243 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.6554 검증 0.6095 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.6427 검증 0.5978 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.6320 검증 0.5901 * (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.6235 검증 0.5816 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.6157 검증 0.5750 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep11 학습 0.6090 검증 0.5722 * (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep12 학습 0.6034 검증 0.5682 * (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5989 검증 0.5654 * (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5942 검증 0.5640 * (최고 ep14) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep15 학습 0.5906 검증 0.5605 * (최고 ep15) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep16 학습 0.5865 검증 0.5588 * (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep17 학습 0.5835 검증 0.5572 * (최고 ep17) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep18 학습 0.5802 검증 0.5570 * (최고 ep18) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep19 학습 0.5779 검증 0.5548 * (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep20 학습 0.5746 검증 0.5540 * (최고 ep20) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep21 학습 0.5725 검증 0.5538 * (최고 ep21) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep22 학습 0.5695 검증 0.5532 * (최고 ep22) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep23 학습 0.5673 검증 0.5529 * (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep24 학습 0.5653 검증 0.5535 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep25 학습 0.5630 검증 0.5497 * (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep26 학습 0.5611 검증 0.5514 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep27 학습 0.5587 검증 0.5507 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep28 학습 0.5571 검증 0.5497 * (최고 ep28) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep29 학습 0.5552 검증 0.5520 (최고 ep28) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep30 학습 0.5530 검증 0.5500 (최고 ep28) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep31 학습 0.5511 검증 0.5509 (최고 ep28) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep32 학습 0.5495 검증 0.5501 (최고 ep28) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep33 학습 0.5474 검증 0.5494 * (최고 ep33) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep34 학습 0.5459 검증 0.5486 * (최고 ep34) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep35 학습 0.5440 검증 0.5500 (최고 ep34) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep36 학습 0.5425 검증 0.5485 * (최고 ep36) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep37 학습 0.5408 검증 0.5500 (최고 ep36) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep38 학습 0.5390 검증 0.5478 * (최고 ep38) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep39 학습 0.5374 검증 0.5475 * (최고 ep39) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep40 학습 0.5359 검증 0.5490 (최고 ep39) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep41 학습 0.5341 검증 0.5469 * (최고 ep41) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep42 학습 0.5328 검증 0.5489 (최고 ep41) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep43 학습 0.5310 검증 0.5464 * (최고 ep43) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep44 학습 0.5296 검증 0.5463 * (최고 ep44) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep45 학습 0.5283 검증 0.5470 (최고 ep44) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep46 학습 0.5270 검증 0.5495 (최고 ep44) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep47 학습 0.5249 검증 0.5463 * (최고 ep47) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep48 학습 0.5238 검증 0.5462 * (최고 ep48) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep49 학습 0.5222 검증 0.5446 * (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep50 학습 0.5209 검증 0.5465 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep51 학습 0.5194 검증 0.5475 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep52 학습 0.5184 검증 0.5464 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep53 학습 0.5164 검증 0.5479 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep54 학습 0.5152 검증 0.5487 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep55 학습 0.5138 검증 0.5451 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep56 학습 0.5121 검증 0.5462 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep57 학습 0.5108 검증 0.5453 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep58 학습 0.5095 검증 0.5461 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep59 학습 0.5081 검증 0.5491 (최고 ep49) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7612 (같은 시험셋 ① CatBoost nan), 0m10s
+[4/36] 시작 (경과 0m22s, 남은 예상 4m05s)
+[algae gru_free h32 lr0.001 fold2026 seed1] 파라미터 10,977 {'hidden': 32} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7894 검증 0.6254 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6315 검증 0.5740 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5907 검증 0.5569 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5694 검증 0.5583 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5509 검증 0.5549 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5403 검증 0.5598 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep6 학습 0.5268 검증 0.5707 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep7 학습 0.5150 검증 0.5733 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5029 검증 0.5743 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.4918 검증 0.5646 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.4766 검증 0.5889 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.4612 검증 0.5976 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.4546 검증 0.5809 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.4341 검증 0.5851 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.4263 검증 0.5956 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7473 (같은 시험셋 ① CatBoost nan), 0m02s
+[5/36] 시작 (경과 0m25s, 남은 예상 3m21s)
+[algae gru_free h32 lr0.0003 fold2026 seed1] 파라미터 10,977 {'hidden': 32} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.9066 검증 0.7978 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.7686 검증 0.6982 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.7009 검증 0.6369 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6578 검증 0.6031 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.6296 검증 0.5803 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.6101 검증 0.5681 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5955 검증 0.5572 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5842 검증 0.5565 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5757 검증 0.5554 * (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5684 검증 0.5574 (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5612 검증 0.5552 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5552 검증 0.5560 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5499 검증 0.5590 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5441 검증 0.5567 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5399 검증 0.5587 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5344 검증 0.5628 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5301 검증 0.5605 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.5246 검증 0.5639 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.5210 검증 0.5660 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.5161 검증 0.5648 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.5122 검증 0.5679 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7719 (같은 시험셋 ① CatBoost nan), 0m02s
+[6/36] 시작 (경과 0m28s, 남은 예상 2m54s)
+[algae gru_free h32 lr0.0001 fold2026 seed1] 파라미터 10,977 {'hidden': 32} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.9705 검증 0.9237 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.8978 검증 0.8545 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.8418 검증 0.8008 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.7980 검증 0.7587 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.7640 검증 0.7252 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.7367 검증 0.6970 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.7146 검증 0.6726 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.6955 검증 0.6560 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.6794 검증 0.6397 * (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.6660 검증 0.6262 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.6539 검증 0.6137 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep11 학습 0.6432 검증 0.6023 * (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.6334 검증 0.5946 * (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.6253 검증 0.5859 * (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.6179 검증 0.5803 * (최고 ep14) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep15 학습 0.6113 검증 0.5760 * (최고 ep15) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep16 학습 0.6058 검증 0.5712 * (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.6002 검증 0.5678 * (최고 ep17) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep18 학습 0.5955 검증 0.5656 * (최고 ep18) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep19 학습 0.5911 검증 0.5622 * (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep20 학습 0.5874 검증 0.5620 * (최고 ep20) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep21 학습 0.5837 검증 0.5589 * (최고 ep21) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep22 학습 0.5802 검증 0.5584 * (최고 ep22) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep23 학습 0.5772 검증 0.5568 * (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep24 학습 0.5743 검증 0.5578 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep25 학습 0.5717 검증 0.5563 * (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep26 학습 0.5687 검증 0.5560 * (최고 ep26) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep27 학습 0.5661 검증 0.5565 (최고 ep26) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep28 학습 0.5641 검증 0.5568 (최고 ep26) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep29 학습 0.5617 검증 0.5563 (최고 ep26) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep30 학습 0.5593 검증 0.5557 * (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep31 학습 0.5573 검증 0.5575 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep32 학습 0.5553 검증 0.5565 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep33 학습 0.5532 검증 0.5579 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep34 학습 0.5515 검증 0.5571 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep35 학습 0.5494 검증 0.5574 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep36 학습 0.5473 검증 0.5581 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep37 학습 0.5455 검증 0.5578 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep38 학습 0.5442 검증 0.5575 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep39 학습 0.5420 검증 0.5593 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep40 학습 0.5402 검증 0.5599 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7730 (같은 시험셋 ① CatBoost nan), 0m07s
+[7/36] 시작 (경과 0m35s, 남은 예상 2m59s)
+[algae gru_free h32 lr0.001 fold2026 seed2] 파라미터 10,977 {'hidden': 32} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7957 검증 0.6127 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6266 검증 0.5559 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5906 검증 0.5497 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5708 검증 0.5570 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5566 검증 0.5619 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5398 검증 0.5463 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5281 검증 0.5365 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5138 검증 0.5440 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5025 검증 0.5442 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.4872 검증 0.5398 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.4751 검증 0.5261 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.4660 검증 0.5417 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.4494 검증 0.5664 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.4387 검증 0.5499 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.4240 검증 0.5577 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.4099 검증 0.5547 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.4025 검증 0.5541 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.3849 검증 0.5658 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.3686 검증 0.5548 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.3588 검증 0.5793 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.3433 검증 0.5972 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7243 (같은 시험셋 ① CatBoost nan), 0m03s
+[8/36] 시작 (경과 0m39s, 남은 예상 2m41s)
+[algae gru_free h32 lr0.0003 fold2026 seed2] 파라미터 10,977 {'hidden': 32} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.9235 검증 0.7982 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.7765 검증 0.6912 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6958 검증 0.6263 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6492 검증 0.5875 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.6214 검증 0.5696 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.6056 검증 0.5570 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5937 검증 0.5530 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep7 학습 0.5834 검증 0.5493 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5757 검증 0.5492 * (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5691 검증 0.5451 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5638 검증 0.5482 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5575 검증 0.5440 * (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5518 검증 0.5430 * (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5456 검증 0.5433 (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5413 검증 0.5480 (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.5370 검증 0.5469 (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.5309 검증 0.5435 (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.5259 검증 0.5421 * (최고 ep17) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep18 학습 0.5213 검증 0.5421 * (최고 ep18) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep19 학습 0.5157 검증 0.5443 (최고 ep18) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep20 학습 0.5115 검증 0.5422 (최고 ep18) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep21 학습 0.5079 검증 0.5409 * (최고 ep21) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep22 학습 0.5019 검증 0.5432 (최고 ep21) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep23 학습 0.4978 검증 0.5383 * (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep24 학습 0.4938 검증 0.5426 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep25 학습 0.4883 검증 0.5417 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep26 학습 0.4847 검증 0.5418 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep27 학습 0.4799 검증 0.5440 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep28 학습 0.4748 검증 0.5385 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep29 학습 0.4708 검증 0.5448 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep30 학습 0.4657 검증 0.5424 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep31 학습 0.4606 검증 0.5449 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep32 학습 0.4580 검증 0.5458 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep33 학습 0.4535 검증 0.5473 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7453 (같은 시험셋 ① CatBoost nan), 0m05s
+[9/36] 시작 (경과 0m44s, 남은 예상 2m37s)
+[algae gru_free h32 lr0.0001 fold2026 seed2] 파라미터 10,977 {'hidden': 32} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.9899 검증 0.9099 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.9164 검증 0.8483 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.8560 검증 0.7966 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.8082 검증 0.7542 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.7696 검증 0.7197 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.7386 검증 0.6910 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.7124 검증 0.6674 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.6911 검증 0.6452 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.6730 검증 0.6274 * (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.6580 검증 0.6121 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.6454 검증 0.5999 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.6344 검증 0.5884 * (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.6247 검증 0.5793 * (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.6169 검증 0.5718 * (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.6105 검증 0.5665 * (최고 ep14) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.6052 검증 0.5620 * (최고 ep15) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.5998 검증 0.5592 * (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.5956 검증 0.5558 * (최고 ep17) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep18 학습 0.5918 검증 0.5539 * (최고 ep18) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep19 학습 0.5880 검증 0.5519 * (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep20 학습 0.5848 검증 0.5504 * (최고 ep20) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep21 학습 0.5821 검증 0.5493 * (최고 ep21) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep22 학습 0.5788 검증 0.5485 * (최고 ep22) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep23 학습 0.5766 검증 0.5477 * (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep24 학습 0.5738 검증 0.5468 * (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep25 학습 0.5712 검증 0.5469 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep26 학습 0.5690 검증 0.5469 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep27 학습 0.5667 검증 0.5470 (최고 ep24) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep28 학습 0.5643 검증 0.5464 * (최고 ep28) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep29 학습 0.5620 검증 0.5456 * (최고 ep29) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep30 학습 0.5598 검증 0.5454 * (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep31 학습 0.5577 검증 0.5460 (최고 ep30) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep32 학습 0.5563 검증 0.5450 * (최고 ep32) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep33 학습 0.5538 검증 0.5468 (최고 ep32) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep34 학습 0.5518 검증 0.5462 (최고 ep32) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep35 학습 0.5498 검증 0.5445 * (최고 ep35) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep36 학습 0.5481 검증 0.5435 * (최고 ep36) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep37 학습 0.5460 검증 0.5453 (최고 ep36) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep38 학습 0.5444 검증 0.5447 (최고 ep36) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep39 학습 0.5424 검증 0.5438 (최고 ep36) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep40 학습 0.5406 검증 0.5434 * (최고 ep40) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep41 학습 0.5388 검증 0.5441 (최고 ep40) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep42 학습 0.5374 검증 0.5444 (최고 ep40) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep43 학습 0.5352 검증 0.5433 * (최고 ep43) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep44 학습 0.5334 검증 0.5435 (최고 ep43) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep45 학습 0.5314 검증 0.5438 (최고 ep43) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep46 학습 0.5301 검증 0.5419 * (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep47 학습 0.5284 검증 0.5423 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep48 학습 0.5268 검증 0.5437 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep49 학습 0.5256 검증 0.5433 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep50 학습 0.5232 검증 0.5424 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep51 학습 0.5215 검증 0.5436 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep52 학습 0.5198 검증 0.5421 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep53 학습 0.5180 검증 0.5423 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep54 학습 0.5164 검증 0.5423 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep55 학습 0.5148 검증 0.5437 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep56 학습 0.5131 검증 0.5437 (최고 ep46) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7594 (같은 시험셋 ① CatBoost nan), 0m08s
+[10/36] 시작 (경과 0m53s, 남은 예상 2m40s)
+[algae gru_free h64 lr0.001 fold2026 seed0] 파라미터 28,097 {'hidden': 64} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6824 검증 0.5629 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.5921 검증 0.5514 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5684 검증 0.5375 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5525 검증 0.5463 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5426 검증 0.5359 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5241 검증 0.5421 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5128 검증 0.5485 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5010 검증 0.5404 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.4840 검증 0.5507 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.4697 검증 0.5673 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.4576 검증 0.5839 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.4400 검증 0.5992 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.4222 검증 0.6067 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.4077 검증 0.5673 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.3868 검증 0.5750 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7508 (같은 시험셋 ① CatBoost nan), 0m02s
+[11/36] 시작 (경과 0m56s, 남은 예상 2m25s)
+[algae gru_free h64 lr0.0003 fold2026 seed0] 파라미터 28,097 {'hidden': 64} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7340 검증 0.6154 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6391 검증 0.5637 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6050 검증 0.5498 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5893 검증 0.5390 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5789 검증 0.5374 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5696 검증 0.5379 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5618 검증 0.5401 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5542 검증 0.5319 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep8 학습 0.5470 검증 0.5373 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5418 검증 0.5378 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5362 검증 0.5441 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5292 검증 0.5411 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5222 검증 0.5426 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5174 검증 0.5439 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5104 검증 0.5391 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5046 검증 0.5438 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5003 검증 0.5422 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.4945 검증 0.5445 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7480 (같은 시험셋 ① CatBoost nan), 0m02s
+[12/36] 시작 (경과 0m59s, 남은 예상 2m14s)
+[algae gru_free h64 lr0.0001 fold2026 seed0] 파라미터 28,097 {'hidden': 64} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7775 검증 0.7059 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.7133 검증 0.6521 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6764 검증 0.6171 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6521 검증 0.5921 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.6337 검증 0.5753 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.6198 검증 0.5631 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.6092 검증 0.5563 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep7 학습 0.6012 검증 0.5493 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5946 검증 0.5474 * (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep9 학습 0.5895 검증 0.5443 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep10 학습 0.5844 검증 0.5411 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep11 학습 0.5797 검증 0.5433 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5758 검증 0.5410 * (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep13 학습 0.5727 검증 0.5398 * (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep14 학습 0.5689 검증 0.5405 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.5660 검증 0.5396 * (최고 ep15) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep16 학습 0.5627 검증 0.5381 * (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep17 학습 0.5602 검증 0.5394 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep18 학습 0.5571 검증 0.5393 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep19 학습 0.5554 검증 0.5395 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep20 학습 0.5520 검증 0.5383 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep21 학습 0.5503 검증 0.5408 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep22 학습 0.5472 검증 0.5386 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep23 학습 0.5448 검증 0.5394 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep24 학습 0.5430 검증 0.5407 (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep25 학습 0.5405 검증 0.5363 * (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep26 학습 0.5383 검증 0.5404 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep27 학습 0.5359 검증 0.5401 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep28 학습 0.5341 검증 0.5397 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep29 학습 0.5321 검증 0.5429 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep30 학습 0.5293 검증 0.5403 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep31 학습 0.5269 검증 0.5420 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep32 학습 0.5248 검증 0.5430 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep33 학습 0.5228 검증 0.5406 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep34 학습 0.5204 검증 0.5400 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep35 학습 0.5185 검증 0.5421 (최고 ep25) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7496 (같은 시험셋 ① CatBoost nan), 0m07s
+[13/36] 시작 (경과 1m06s, 남은 예상 2m12s)
+[algae gru_free h64 lr0.001 fold2026 seed1] 파라미터 28,097 {'hidden': 64} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6782 검증 0.5529 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.5930 검증 0.5545 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5730 검증 0.5510 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5586 검증 0.5424 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5412 검증 0.5378 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5270 검증 0.5425 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5163 검증 0.5595 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5057 검증 0.5530 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.4903 검증 0.5616 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.4764 검증 0.5331 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.4625 검증 0.5836 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.4458 검증 0.5863 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.4467 검증 0.5443 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.4168 검증 0.5348 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.4091 검증 0.5971 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.3893 검증 0.5928 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.3747 검증 0.5771 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.3551 검증 0.5628 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.3378 검증 0.5786 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.3195 검증 0.6260 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7333 (같은 시험셋 ① CatBoost nan), 0m03s
+[14/36] 시작 (경과 1m09s, 남은 예상 2m03s)
+[algae gru_free h64 lr0.0003 fold2026 seed1] 파라미터 28,097 {'hidden': 64} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7491 검증 0.6053 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6480 검증 0.5626 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6135 검증 0.5468 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5952 검증 0.5437 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5832 검증 0.5421 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5753 검증 0.5386 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5659 검증 0.5378 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5589 검증 0.5404 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5523 검증 0.5429 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5469 검증 0.5490 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5401 검증 0.5466 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5348 검증 0.5521 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5307 검증 0.5459 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5228 검증 0.5380 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5198 검증 0.5485 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5128 검증 0.5482 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5084 검증 0.5404 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7399 (같은 시험셋 ① CatBoost nan), 0m02s
+[15/36] 시작 (경과 1m12s, 남은 예상 1m54s)
+[algae gru_free h64 lr0.0001 fold2026 seed1] 파라미터 28,097 {'hidden': 64} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.8086 검증 0.7042 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.7354 검증 0.6445 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6926 검증 0.6069 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6635 검증 0.5846 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.6435 검증 0.5694 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.6287 검증 0.5594 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.6175 검증 0.5500 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.6081 검증 0.5473 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.6008 검증 0.5456 * (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5954 검증 0.5445 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5899 검증 0.5414 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5853 검증 0.5403 * (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5813 검증 0.5426 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5773 검증 0.5408 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5743 검증 0.5406 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5705 검증 0.5416 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5678 검증 0.5405 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.5645 검증 0.5419 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.5625 검증 0.5427 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.5598 검증 0.5403 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.5573 검증 0.5429 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep21 학습 0.5544 검증 0.5422 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7562 (같은 시험셋 ① CatBoost nan), 0m03s
+[16/36] 시작 (경과 1m15s, 남은 예상 1m46s)
+[algae gru_free h64 lr0.001 fold2026 seed2] 파라미터 28,097 {'hidden': 64} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7190 검증 0.5728 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.5984 검증 0.5624 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5732 검증 0.5524 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5580 검증 0.5584 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5456 검증 0.5611 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5255 검증 0.5644 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep6 학습 0.5138 검증 0.5402 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5002 검증 0.5594 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.4907 검증 0.5520 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.4731 검증 0.5511 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.4577 검증 0.5381 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.4472 검증 0.5582 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.4316 검증 0.6092 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.4152 검증 0.5618 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.3941 검증 0.5858 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.3827 검증 0.5709 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.3647 검증 0.5802 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.3470 검증 0.6000 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.3219 검증 0.6306 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.3105 검증 0.6119 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.2939 검증 0.6584 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7074 (같은 시험셋 ① CatBoost nan), 0m02s
+[17/36] 시작 (경과 1m18s, 남은 예상 1m38s)
+[algae gru_free h64 lr0.0003 fold2026 seed2] 파라미터 28,097 {'hidden': 64} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.8068 검증 0.6794 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6852 검증 0.6106 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6318 검증 0.5735 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6026 검증 0.5595 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5859 검증 0.5633 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5771 검증 0.5495 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5684 검증 0.5470 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5597 검증 0.5501 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5530 검증 0.5526 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5460 검증 0.5450 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5411 검증 0.5478 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5364 검증 0.5488 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5287 검증 0.5456 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5225 검증 0.5537 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5177 검증 0.5569 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5122 검증 0.5581 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5075 검증 0.5475 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.5004 검증 0.5544 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.4941 검증 0.5451 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.4873 검증 0.5600 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7451 (같은 시험셋 ① CatBoost nan), 0m03s
+[18/36] 시작 (경과 1m21s, 남은 예상 1m31s)
+[algae gru_free h64 lr0.0001 fold2026 seed2] 파라미터 28,097 {'hidden': 64} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.8691 검증 0.8019 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.7918 검증 0.7316 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.7401 검증 0.6838 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.7035 검증 0.6503 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.6770 검증 0.6271 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.6563 검증 0.6088 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.6387 검증 0.5955 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.6244 검증 0.5839 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.6131 검증 0.5758 * (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.6039 검증 0.5681 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5966 검증 0.5648 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5903 검증 0.5591 * (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5847 검증 0.5557 * (최고 ep12) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5795 검증 0.5539 * (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5758 검증 0.5543 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.5722 검증 0.5532 * (최고 ep15) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.5685 검증 0.5522 * (최고 ep16) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.5653 검증 0.5503 * (최고 ep17) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep18 학습 0.5625 검증 0.5512 (최고 ep17) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep19 학습 0.5591 검증 0.5509 (최고 ep17) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep20 학습 0.5567 검증 0.5490 * (최고 ep20) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep21 학습 0.5545 검증 0.5490 * (최고 ep21) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep22 학습 0.5511 검증 0.5502 (최고 ep21) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep23 학습 0.5495 검증 0.5475 * (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep24 학습 0.5471 검증 0.5485 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep25 학습 0.5442 검증 0.5482 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep26 학습 0.5422 검증 0.5491 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep27 학습 0.5398 검증 0.5499 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep28 학습 0.5375 검증 0.5487 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep29 학습 0.5351 검증 0.5493 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep30 학습 0.5328 검증 0.5489 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep31 학습 0.5305 검증 0.5492 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep32 학습 0.5291 검증 0.5476 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep33 학습 0.5272 검증 0.5533 (최고 ep23) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7487 (같은 시험셋 ① CatBoost nan), 0m05s
+[19/36] 시작 (경과 1m27s, 남은 예상 1m27s)
+[algae gru_free h128 lr0.001 fold2026 seed0] 파라미터 80,769 {'hidden': 128} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6607 검증 0.5710 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep1 학습 0.5894 검증 0.5590 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5707 검증 0.5413 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5512 검증 0.5558 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5445 검증 0.5329 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5226 검증 0.5446 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5063 검증 0.5515 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.4965 검증 0.5505 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep8 학습 0.4809 검증 0.5561 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.4662 검증 0.5666 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.4475 검증 0.5804 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.4312 검증 0.5672 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.4119 검증 0.6105 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.3964 검증 0.5365 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.3722 검증 0.5860 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7470 (같은 시험셋 ① CatBoost nan), 0m02s
+[20/36] 시작 (경과 1m30s, 남은 예상 1m20s)
+[algae gru_free h128 lr0.0003 fold2026 seed0] 파라미터 80,769 {'hidden': 128} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7031 검증 0.5787 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6092 검증 0.5503 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5880 검증 0.5504 (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5775 검증 0.5403 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5680 검증 0.5471 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5600 검증 0.5508 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5532 검증 0.5435 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5430 검증 0.5340 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5347 검증 0.5397 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5286 검증 0.5388 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5231 검증 0.5682 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5167 검증 0.5379 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5054 검증 0.5459 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5023 검증 0.5544 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.4925 검증 0.5453 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.4854 검증 0.5423 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.4820 검증 0.5402 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.4747 검증 0.5397 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7417 (같은 시험셋 ① CatBoost nan), 0m03s
+[21/36] 시작 (경과 1m33s, 남은 예상 1m14s)
+[algae gru_free h128 lr0.0001 fold2026 seed0] 파라미터 80,769 {'hidden': 128} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7490 검증 0.6609 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6731 검증 0.6069 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6349 검증 0.5778 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6143 검증 0.5596 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.6022 검증 0.5507 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5933 검증 0.5466 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep6 학습 0.5864 검증 0.5483 (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5809 검증 0.5425 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5762 검증 0.5439 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5726 검증 0.5451 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5676 검증 0.5445 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5637 검증 0.5474 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5597 검증 0.5442 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5568 검증 0.5467 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5529 검증 0.5446 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5495 검증 0.5484 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5466 검증 0.5429 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.5439 검증 0.5485 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7728 (같은 시험셋 ① CatBoost nan), 0m03s
+[22/36] 시작 (경과 1m37s, 남은 예상 1m09s)
+[algae gru_free h128 lr0.001 fold2026 seed1] 파라미터 80,769 {'hidden': 128} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6669 검증 0.5531 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.5888 검증 0.5514 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.5703 검증 0.5559 (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5569 검증 0.5384 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5395 검증 0.5385 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5201 검증 0.5503 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5106 검증 0.6051 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep7 학습 0.5004 검증 0.5510 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep8 학습 0.4823 검증 0.5462 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.4646 검증 0.5399 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.4504 검증 0.6074 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.4300 검증 0.6262 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.4284 검증 0.5428 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.3969 검증 0.5938 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7410 (같은 시험셋 ① CatBoost nan), 0m02s
+[23/36] 시작 (경과 1m39s, 남은 예상 1m03s)
+[algae gru_free h128 lr0.0003 fold2026 seed1] 파라미터 80,769 {'hidden': 128} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7139 검증 0.5856 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6098 검증 0.5558 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5909 검증 0.5439 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5791 검증 0.5460 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5664 검증 0.5403 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5607 검증 0.5437 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5524 검증 0.5510 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5462 검증 0.5482 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5382 검증 0.5508 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5333 검증 0.5505 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.5248 검증 0.5573 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.5156 검증 0.5726 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5150 검증 0.5467 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5042 검증 0.5397 * (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5033 검증 0.5581 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.4893 검증 0.5525 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.4887 검증 0.5518 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.4763 검증 0.5554 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.4722 검증 0.5482 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.4645 검증 0.5369 * (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep20 학습 0.4580 검증 0.5780 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep21 학습 0.4514 검증 0.5582 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep22 학습 0.4447 검증 0.5476 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep23 학습 0.4322 검증 0.5545 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep24 학습 0.4257 검증 0.5590 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep25 학습 0.4222 검증 0.5760 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep26 학습 0.4135 검증 0.5840 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep27 학습 0.4096 검증 0.5827 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep28 학습 0.3984 검증 0.5918 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep29 학습 0.3985 검증 0.5948 (최고 ep19) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7459 (같은 시험셋 ① CatBoost nan), 0m04s
+[24/36] 시작 (경과 1m44s, 남은 예상 0m59s)
+[algae gru_free h128 lr0.0001 fold2026 seed1] 파라미터 80,769 {'hidden': 128} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7862 검증 0.7140 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6883 검증 0.6363 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6423 검증 0.5899 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6170 검증 0.5674 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.6030 검증 0.5564 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5941 검증 0.5487 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep6 학습 0.5874 검증 0.5417 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5814 검증 0.5426 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5766 검증 0.5436 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5729 검증 0.5466 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5683 검증 0.5428 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5644 검증 0.5437 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5610 검증 0.5457 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5568 검증 0.5429 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5550 검증 0.5431 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5505 검증 0.5479 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5481 검증 0.5449 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7691 (같은 시험셋 ① CatBoost nan), 0m03s
+[25/36] 시작 (경과 1m47s, 남은 예상 0m53s)
+[algae gru_free h128 lr0.001 fold2026 seed2] 파라미터 80,769 {'hidden': 128} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6637 검증 0.5485 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.5842 검증 0.5597 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5686 검증 0.5377 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep3 학습 0.5575 검증 0.5490 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.5380 검증 0.5337 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5201 검증 0.5532 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.4996 검증 0.5302 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.4852 검증 0.5591 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.4729 검증 0.5243 * (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.4541 검증 0.5629 (최고 ep8) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.4400 검증 0.5183 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.4215 검증 0.5908 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.4087 검증 0.5867 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.3851 검증 0.5841 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.3597 검증 0.5893 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.3473 검증 0.6100 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.3289 검증 0.5916 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.3102 검증 0.6293 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.2814 검증 0.6613 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.2739 검증 0.6269 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.2534 검증 0.6793 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7623 (같은 시험셋 ① CatBoost nan), 0m03s
+[26/36] 시작 (경과 1m51s, 남은 예상 0m49s)
+[algae gru_free h128 lr0.0003 fold2026 seed2] 파라미터 80,769 {'hidden': 128} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7136 검증 0.5681 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6118 검증 0.5440 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.5908 검증 0.5386 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep3 학습 0.5774 검증 0.5517 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5706 검증 0.5610 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5596 검증 0.5452 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5550 검증 0.5387 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5454 검증 0.5436 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5389 검증 0.5467 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.5283 검증 0.5330 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep10 학습 0.5208 검증 0.5207 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep11 학습 0.5192 검증 0.5365 (최고 ep10) 0m01s/epoch, 이 run 최대 남은 0m10s
+  ep12 학습 0.5066 검증 0.5500 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5004 검증 0.5439 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.4941 검증 0.5463 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.4865 검증 0.5505 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.4838 검증 0.5417 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.4725 검증 0.5481 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.4634 검증 0.5375 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.4572 검증 0.5565 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.4497 검증 0.5623 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7231 (같은 시험셋 ① CatBoost nan), 0m05s
+[27/36] 시작 (경과 1m56s, 남은 예상 0m44s)
+[algae gru_free h128 lr0.0001 fold2026 seed2] 파라미터 80,769 {'hidden': 128} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7773 검증 0.6772 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6797 검증 0.6020 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.6368 검증 0.5664 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.6140 검증 0.5487 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.6010 검증 0.5453 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5945 검증 0.5388 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep6 학습 0.5881 검증 0.5379 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5813 검증 0.5388 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5764 검증 0.5397 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5723 검증 0.5363 * (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5689 검증 0.5414 (최고 ep9) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5652 검증 0.5345 * (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep12 학습 0.5616 검증 0.5352 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5576 검증 0.5364 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5546 검증 0.5449 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.5524 검증 0.5442 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.5487 검증 0.5398 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.5454 검증 0.5372 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.5425 검증 0.5370 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.5383 검증 0.5452 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.5363 검증 0.5422 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep21 학습 0.5351 검증 0.5370 (최고 ep11) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7516 (같은 시험셋 ① CatBoost nan), 0m04s
+[28/36] 시작 (경과 2m01s, 남은 예상 0m40s)
+[algae gru_free h256 lr0.001 fold2026 seed0] 파라미터 259,841 {'hidden': 256} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6555 검증 0.5871 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep1 학습 0.5911 검증 0.5609 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5757 검증 0.5439 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5536 검증 0.5781 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5499 검증 0.5395 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5269 검증 0.5516 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5074 검증 0.5608 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5022 검증 0.5824 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.4822 검증 0.5784 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.4636 검증 0.6462 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.4398 검증 0.6113 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.4187 검증 0.6161 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.4054 검증 0.6509 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.3774 검증 0.5960 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.3495 검증 0.6333 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7463 (같은 시험셋 ① CatBoost nan), 0m03s
+[29/36] 시작 (경과 2m04s, 남은 예상 0m35s)
+[algae gru_free h256 lr0.0003 fold2026 seed0] 파라미터 259,841 {'hidden': 256} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6758 검증 0.5720 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.5961 검증 0.5557 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5778 검증 0.5509 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5694 검증 0.5555 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5630 검증 0.5507 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5511 검증 0.5535 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5475 검증 0.5584 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5388 검증 0.5416 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep8 학습 0.5278 검증 0.5507 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5221 검증 0.5571 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5146 검증 0.5836 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5075 검증 0.5701 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.4965 검증 0.5678 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.4942 검증 0.5663 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.4812 검증 0.5586 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.4754 검증 0.5588 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.4711 검증 0.5646 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.4628 검증 0.5534 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7277 (같은 시험셋 ① CatBoost nan), 0m03s
+[30/36] 시작 (경과 2m08s, 남은 예상 0m30s)
+[algae gru_free h256 lr0.0001 fold2026 seed0] 파라미터 259,841 {'hidden': 256} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7244 검증 0.6339 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6310 검증 0.5767 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.6022 검증 0.5601 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5909 검증 0.5489 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.5837 검증 0.5457 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5765 검증 0.5457 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5709 검증 0.5491 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5654 검증 0.5415 * (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep8 학습 0.5604 검증 0.5468 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep9 학습 0.5570 검증 0.5481 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5522 검증 0.5585 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5490 검증 0.5553 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.5436 검증 0.5542 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.5421 검증 0.5588 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5374 검증 0.5539 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5341 검증 0.5623 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5318 검증 0.5585 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.5287 검증 0.5601 (최고 ep7) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7499 (같은 시험셋 ① CatBoost nan), 0m03s
+[31/36] 시작 (경과 2m11s, 남은 예상 0m26s)
+[algae gru_free h256 lr0.001 fold2026 seed1] 파라미터 259,841 {'hidden': 256} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6637 검증 0.5642 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.5948 검증 0.5423 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep2 학습 0.5706 검증 0.5592 (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5625 검증 0.5353 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5436 검증 0.5449 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5226 검증 0.5451 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5067 검증 0.6105 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.4922 검증 0.5586 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep8 학습 0.4766 검증 0.5654 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.4452 검증 0.5682 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.4298 검증 0.6351 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.4091 검증 0.6564 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.3969 검증 0.5680 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.3683 검증 0.5888 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7347 (같은 시험셋 ① CatBoost nan), 0m02s
+[32/36] 시작 (경과 2m14s, 남은 예상 0m21s)
+[algae gru_free h256 lr0.0003 fold2026 seed1] 파라미터 259,841 {'hidden': 256} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6763 검증 0.5523 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.5971 검증 0.5501 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5832 검증 0.5467 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5735 검증 0.5476 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5590 검증 0.5395 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5510 검증 0.5566 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5455 검증 0.5586 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5392 검증 0.5603 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5302 검증 0.5583 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.5219 검증 0.5405 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.5149 검증 0.5726 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.5014 검증 0.5928 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5055 검증 0.5498 (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.4908 검증 0.5287 * (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.4907 검증 0.5606 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.4739 검증 0.5891 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.4692 검증 0.5934 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.4586 검증 0.5519 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep18 학습 0.4525 검증 0.5552 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.4431 검증 0.5633 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.4339 검증 0.5553 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep21 학습 0.4267 검증 0.5984 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep22 학습 0.4212 검증 0.5687 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep23 학습 0.4050 검증 0.5939 (최고 ep13) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7396 (같은 시험셋 ① CatBoost nan), 0m04s
+[33/36] 시작 (경과 2m18s, 남은 예상 0m17s)
+[algae gru_free h256 lr0.0001 fold2026 seed1] 파라미터 259,841 {'hidden': 256} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7408 검증 0.6275 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.6397 검증 0.5729 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6083 검증 0.5487 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep3 학습 0.5933 검증 0.5426 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.5848 검증 0.5408 * (최고 ep4) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep5 학습 0.5796 검증 0.5396 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep6 학습 0.5733 검증 0.5391 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep7 학습 0.5682 검증 0.5407 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5634 검증 0.5447 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5601 검증 0.5500 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5550 검증 0.5502 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.5506 검증 0.5622 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5489 검증 0.5450 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5434 검증 0.5393 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5424 검증 0.5486 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5372 검증 0.5523 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5347 검증 0.5417 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7572 (같은 시험셋 ① CatBoost nan), 0m03s
+[34/36] 시작 (경과 2m22s, 남은 예상 0m12s)
+[algae gru_free h256 lr0.001 fold2026 seed2] 파라미터 259,841 {'hidden': 256} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6463 검증 0.5650 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 0.5817 검증 0.5704 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5697 검증 0.5376 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep3 학습 0.5589 검증 0.5865 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5414 검증 0.5415 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5265 검증 0.5556 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5065 검증 0.5440 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.4925 검증 0.5753 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep8 학습 0.4804 검증 0.5495 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.4594 검증 0.5886 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.4456 검증 0.5408 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.4233 검증 0.6126 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.4089 검증 0.6034 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7220 (같은 시험셋 ① CatBoost nan), 0m02s
+[35/36] 시작 (경과 2m24s, 남은 예상 0m08s)
+[algae gru_free h256 lr0.0003 fold2026 seed2] 파라미터 259,841 {'hidden': 256} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.6601 검증 0.5436 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.5924 검증 0.5552 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5784 검증 0.5397 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5691 검증 0.5608 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5645 검증 0.5739 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5486 검증 0.5624 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5447 검증 0.5451 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5349 검증 0.5495 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep8 학습 0.5310 검증 0.5613 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep9 학습 0.5189 검증 0.5492 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.5118 검증 0.5182 * (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5109 검증 0.5387 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep12 학습 0.4989 검증 0.5864 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep13 학습 0.4932 검증 0.5493 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.4860 검증 0.5598 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.4800 검증 0.5593 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.4783 검증 0.5871 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.4678 검증 0.5539 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.4549 검증 0.5721 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.4538 검증 0.5918 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.4387 검증 0.5794 (최고 ep10) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7060 (같은 시험셋 ① CatBoost nan), 0m03s
+[36/36] 시작 (경과 2m28s, 남은 예상 0m04s)
+[algae gru_free h256 lr0.0001 fold2026 seed2] 파라미터 259,841 {'hidden': 256} | 학습 2,310 검증 256 시험 124 | mps | 준비 0s
+  ep0 학습 0.7099 검증 0.5942 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep1 학습 0.6320 검증 0.5485 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.6031 검증 0.5362 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5894 검증 0.5348 * (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep4 학습 0.5818 검증 0.5439 (최고 ep3) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5767 검증 0.5344 * (최고 ep5) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5722 검증 0.5340 * (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5659 검증 0.5408 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.5615 검증 0.5449 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.5564 검증 0.5387 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.5529 검증 0.5429 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.5509 검증 0.5428 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.5461 검증 0.5404 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.5421 검증 0.5526 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.5398 검증 0.5587 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.5370 검증 0.5624 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.5344 검증 0.5444 (최고 ep6) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.7494 (같은 시험셋 ① CatBoost nan), 0m03s
+끝 (2m31s)

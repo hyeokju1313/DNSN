@@ -1,0 +1,62 @@
+--task algae --model conn --sizes k10000 --folds 2019 --seeds 0,1,2
+--task algae --model rewire --sizes k10000 --folds 2019 --seeds 0,1,2
+--task algae --model conn --sizes k10000 --folds 2020 --seeds 0,1,2
+--task algae --model rewire --sizes k10000 --folds 2020 --seeds 0,1,2
+--task algae --model conn --sizes k10000 --folds 2021 --seeds 0,1,2
+--task algae --model rewire --sizes k10000 --folds 2021 --seeds 0,1,2
+--task algae --model conn --sizes k10000 --folds 2022 --seeds 0,1,2
+--task algae --model rewire --sizes k10000 --folds 2022 --seeds 0,1,2
+--task algae --model conn --sizes k10000 --folds 2023 --seeds 0,1,2
+--task algae --model rewire --sizes k10000 --folds 2023 --seeds 0,1,2
+--task algae --model conn --sizes k10000 --folds 2024 --seeds 0,1,2
+--task algae --model rewire --sizes k10000 --folds 2024 --seeds 0,1,2
+--task algae --model conn --sizes k10000 --folds 2025 --seeds 0,1,2
+--task algae --model rewire --sizes k10000 --folds 2025 --seeds 0,1,2
+--task vessel --model conn --sizes k1500 --folds 0 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes k1500 --folds 0 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes k1500 --folds 1 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes k1500 --folds 1 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes k1500 --folds 2 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes k1500 --folds 2 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes k1500 --folds 3 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes k1500 --folds 3 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes k1500 --folds 4 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes k1500 --folds 4 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task algae --model gru_match --sizes k1500,k10000 --folds 2019 --seeds 0,1,2
+--task algae --model conn --sizes k1500 --folds 2019 --seeds 0,1,2
+--task algae --model rewire --sizes k1500 --folds 2019 --seeds 0,1,2
+--task algae --model gru_free --sizes h32,h64,h128,h256 --folds 2019 --seeds 0,1,2
+--task algae --model gru_match --sizes k1500,k10000 --folds 2020 --seeds 0,1,2
+--task algae --model conn --sizes k1500 --folds 2020 --seeds 0,1,2
+--task algae --model rewire --sizes k1500 --folds 2020 --seeds 0,1,2
+--task algae --model gru_free --sizes h32,h64,h128,h256 --folds 2020 --seeds 0,1,2
+--task algae --model gru_match --sizes k1500,k10000 --folds 2021 --seeds 0,1,2
+--task algae --model conn --sizes k1500 --folds 2021 --seeds 0,1,2
+--task algae --model rewire --sizes k1500 --folds 2021 --seeds 0,1,2
+--task algae --model gru_free --sizes h32,h64,h128,h256 --folds 2021 --seeds 0,1,2
+--task algae --model gru_match --sizes k1500,k10000 --folds 2022 --seeds 0,1,2
+--task algae --model conn --sizes k1500 --folds 2022 --seeds 0,1,2
+--task algae --model rewire --sizes k1500 --folds 2022 --seeds 0,1,2
+--task algae --model gru_free --sizes h32,h64,h128,h256 --folds 2022 --seeds 0,1,2
+--task algae --model gru_match --sizes k1500,k10000 --folds 2023 --seeds 0,1,2
+--task algae --model conn --sizes k1500 --folds 2023 --seeds 0,1,2
+--task algae --model rewire --sizes k1500 --folds 2023 --seeds 0,1,2
+--task algae --model gru_free --sizes h32,h64,h128,h256 --folds 2023 --seeds 0,1,2
+--task algae --model gru_match --sizes k1500,k10000 --folds 2024 --seeds 0,1,2
+--task algae --model conn --sizes k1500 --folds 2024 --seeds 0,1,2
+--task algae --model rewire --sizes k1500 --folds 2024 --seeds 0,1,2
+--task algae --model gru_free --sizes h32,h64,h128,h256 --folds 2024 --seeds 0,1,2
+--task algae --model gru_match --sizes k1500,k10000 --folds 2025 --seeds 0,1,2
+--task algae --model conn --sizes k1500 --folds 2025 --seeds 0,1,2
+--task algae --model rewire --sizes k1500 --folds 2025 --seeds 0,1,2
+--task algae --model gru_free --sizes h32,h64,h128,h256 --folds 2025 --seeds 0,1,2
+--task vessel --model gru_match --sizes k1500,k10000 --folds 0 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model gru_free --sizes h32,h64,h128,h256 --folds 0 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model gru_match --sizes k1500,k10000 --folds 1 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model gru_free --sizes h32,h64,h128,h256 --folds 1 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model gru_match --sizes k1500,k10000 --folds 2 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model gru_free --sizes h32,h64,h128,h256 --folds 2 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model gru_match --sizes k1500,k10000 --folds 3 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model gru_free --sizes h32,h64,h128,h256 --folds 3 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model gru_match --sizes k1500,k10000 --folds 4 --seeds 0,1,2 --max_days 5 --max_days_test 20
+--task vessel --model gru_free --sizes h32,h64,h128,h256 --folds 4 --seeds 0,1,2 --max_days 5 --max_days_test 20

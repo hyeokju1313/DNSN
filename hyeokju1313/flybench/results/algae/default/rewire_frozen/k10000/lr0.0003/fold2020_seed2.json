@@ -1,0 +1,128 @@
+{
+ "task": "algae",
+ "model": "rewire_frozen",
+ "size": "k10000",
+ "fold": 2020,
+ "seed": 2,
+ "params": 10001,
+ "info": {
+  "neurons": 10000,
+  "edges": 1575407,
+  "input_neurons": 2000,
+  "readout_only": true
+ },
+ "config": {
+  "wd": 0.0001,
+  "max_epochs": 100,
+  "patience": 10,
+  "max_days": null,
+  "max_days_test": null,
+  "lr": 0.0003,
+  "batch": 64,
+  "T": 8
+ },
+ "n_train": 816,
+ "n_val": 116,
+ "n_test": 124,
+ "best_epoch": 3,
+ "epochs_run": 14,
+ "val_loss": 0.7278227806091309,
+ "test_loss": 0.8187664747238159,
+ "test": {
+  "n": 124,
+  "lRMSE": 0.9048571478408539,
+  "lMAE": 0.6303834931985024,
+  "NSE": -0.43194341202513664,
+  "R2corr": 0.02000105883960727,
+  "F1": 0.25
+ },
+ "catboost_test": {
+  "n": 124,
+  "lRMSE": 0.8321408576351134,
+  "lMAE": 0.5844367397648673,
+  "NSE": 0.027557520837490856,
+  "R2corr": 0.06500804407549703,
+  "F1": 0.5
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "train_loss": 0.828069596898322,
+   "val_loss": 0.9312482476234436
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.62631234701942,
+   "val_loss": 0.8712649941444397
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.5938925754790213,
+   "val_loss": 0.7452214956283569
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.5728165203449773,
+   "val_loss": 0.7278227806091309
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.5515232097868826,
+   "val_loss": 0.7499384880065918
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.5678890966901592,
+   "val_loss": 0.7987734079360962
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.5529760309294158,
+   "val_loss": 0.849241316318512
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.5705780340176002,
+   "val_loss": 0.8083100318908691
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.5313441052156336,
+   "val_loss": 0.8475565314292908
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.5192260905808094,
+   "val_loss": 1.2069602012634277
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.5998243391513824,
+   "val_loss": 0.8631678819656372
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.5268228655936671,
+   "val_loss": 0.7713716626167297
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.5099360346794128,
+   "val_loss": 0.7723944187164307
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.5214068281884287,
+   "val_loss": 0.8549240231513977
+  }
+ ],
+ "seconds": 2.790282964706421,
+ "state_seconds": 2.460191011428833,
+ "peak_mem_gb": 1.203470336,
+ "env": {
+  "python": "3.14.3",
+  "torch": "2.11.0",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "device": "mps"
+ }
+}

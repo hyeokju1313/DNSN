@@ -1,0 +1,111 @@
+"""Kaggle 커널 본체 (flybench-code 데이터셋에 같이 올라간다).
+
+smoke: 환경 기록 → 자체 점검(CUDA 희소 경로 포함) → 모델·크기별 속도·메모리 → 기준 run(Mac 결과와 대조용)
+run:   JOBS의 train.py 인자 줄들을 GPU 2개(T4×2)에 나눠 순서대로 실행. 세션 상한 전에 새 작업을 멈춘다.
+모든 출력은 /kaggle/working/out 아래에 남는다(로그, 결과 JSON, nvidia-smi 기록).
+"""
+import os
+import subprocess
+import sys
+import threading
+import time
+
+PY = sys.executable
+SESSION_LIMIT_H = float(os.environ.get("FLYBENCH_SESSION_H", "11.3"))  # Kaggle 세션 12시간보다 짧게
+DEV = os.environ.get("FLYBENCH_DEVICE", "cuda")  # Mac 리허설용
+QUICK = os.environ.get("FLYBENCH_QUICK") == "1"
+
+
+def sh(cmd, log, env=None):
+    print(f"$ {cmd}", flush=True)
+    with open(log, "a") as f:
+        f.write(f"\n$ {cmd}\n")
+        f.flush()
+        p = subprocess.Popen(["bash", "-lc", cmd], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env, text=True)
+        for line in p.stdout:
+            f.write(line)
+            f.flush()
+            if "배치 " not in line:  # 배치 진행 줄은 파일에만
+                print(line, end="", flush=True)
+        return p.wait()
+
+
+def capture_env(out):
+    sh("date -u; nvidia-smi 2>/dev/null; nproc; free -g; df -h /kaggle/working; "
+       f"{PY} -c \"import sys,torch,numpy,scipy,sklearn;print(sys.version);print('torch',torch.__version__,'cuda',torch.version.cuda,"
+       "torch.cuda.device_count(),[torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())]);"
+       "print('numpy',numpy.__version__,'scipy',scipy.__version__,'sklearn',sklearn.__version__)\"; "
+       "cat /etc/os-release | head -2", os.path.join(out, "env.txt"))
+
+
+def smi_trace(out):
+    if DEV != "cuda":
+        return subprocess.Popen(["sleep", "0"])
+    f = open(os.path.join(out, "nvidia_smi_trace.csv"), "w")
+    return subprocess.Popen(["nvidia-smi", "--query-gpu=timestamp,index,memory.used,memory.total,utilization.gpu",
+                             "--format=csv,noheader", "-lms", "5000"], stdout=f, stderr=subprocess.DEVNULL)
+
+
+def smoke(out):
+    log = os.path.join(out, "smoke.log")
+    sh(f"{PY} -W ignore selftest.py --device {DEV}", log)
+    if QUICK:
+        sh(f"{PY} -W ignore -u train.py --task algae --model conn --sizes k1500 --folds 2025 --seeds 0 --lrs 1e-3 --device {DEV} "
+           f"--out {os.path.join(out, 'results_smoke')}", log)
+        return
+    sh(f"{PY} -W ignore -u bench_speed.py --task vessel --device cuda --reps 3 "
+       "--cases gru_free:h256,gru_match:k1500,conn:k1500,gru_match:k10000,conn:k10000,rewire:k10000,gru_match:full", log)
+    for b in (32, 64, 128):
+        sh(f"{PY} -W ignore -u bench_speed.py --task vessel --device cuda --reps 2 --batch {b} --cases conn:full", log)
+    sh(f"{PY} -W ignore -u bench_speed.py --task algae --device cuda --reps 3 --cases conn:k1500,conn:k10000,gru_match:full,conn:full", log)
+    res = os.path.join(out, "results_smoke")
+    for m, z in (("gru_free", "h32"), ("gru_match", "k1500"), ("conn", "k1500"), ("rewire", "k1500")):
+        sh(f"{PY} -W ignore -u train.py --task algae --model {m} --sizes {z} --folds 2025 --seeds 0 --lrs 1e-3 --out {res}", log)
+    for m in ("gru_match", "conn", "rewire"):
+        sh(f"{PY} -W ignore -u train.py --task vessel --model {m} --sizes k10000 --folds 0 --seeds 0 --lrs 1e-3 "
+           f"--max_days 5 --max_days_test 20 --max_epochs 2 --out {res}", log)
+
+
+def run_jobs(jobs, out):
+    lines = [j.strip() for j in jobs.splitlines() if j.strip() and not j.startswith("#")]
+    t0 = time.time()
+    res = os.path.join(out, "results")
+    queue = list(enumerate(lines))
+    lock = threading.Lock()
+
+    def worker(gpu):
+        env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(gpu))
+        while True:
+            with lock:
+                if not queue:
+                    return
+                if (time.time() - t0) / 3600 > SESSION_LIMIT_H:
+                    print(f"[GPU{gpu}] 세션 상한 근접, 남은 작업 {len(queue)}개는 다음 커널로", flush=True)
+                    return
+                i, line = queue.pop(0)
+            print(f"[GPU{gpu}] 작업 {i + 1}/{len(lines)} 시작 (경과 {(time.time() - t0) / 3600:.2f}h): {line}", flush=True)
+            sh(f"{PY} -W ignore -u train.py {line} --out {res}", os.path.join(out, f"gpu{gpu}.log"), env=env)
+
+    import torch
+    n = max(1, torch.cuda.device_count())
+    ts = [threading.Thread(target=worker, args=(g,)) for g in range(n)]
+    for t in ts:
+        t.start()
+    for t in ts:
+        t.join()
+    print(f"끝: {(time.time() - t0) / 3600:.2f}h", flush=True)
+
+
+def main(stage, jobs, out):
+    os.makedirs(out, exist_ok=True)
+    capture_env(out)
+    tr = smi_trace(out)
+    try:
+        if stage == "smoke":
+            smoke(out)
+        elif stage == "run":
+            run_jobs(jobs, out)
+        else:
+            raise SystemExit(f"알 수 없는 단계: {stage}")
+    finally:
+        tr.terminate()

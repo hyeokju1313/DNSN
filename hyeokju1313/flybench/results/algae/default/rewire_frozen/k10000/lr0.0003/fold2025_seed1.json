@@ -1,0 +1,113 @@
+{
+ "task": "algae",
+ "model": "rewire_frozen",
+ "size": "k10000",
+ "fold": 2025,
+ "seed": 1,
+ "params": 10001,
+ "info": {
+  "neurons": 10000,
+  "edges": 1575407,
+  "input_neurons": 2000,
+  "readout_only": true
+ },
+ "config": {
+  "wd": 0.0001,
+  "max_epochs": 100,
+  "patience": 10,
+  "max_days": null,
+  "max_days_test": null,
+  "lr": 0.0003,
+  "batch": 64,
+  "T": 8
+ },
+ "n_train": 2022,
+ "n_val": 149,
+ "n_test": 151,
+ "best_epoch": 0,
+ "epochs_run": 11,
+ "val_loss": 0.48674389719963074,
+ "test_loss": 0.4262201189994812,
+ "test": {
+  "n": 151,
+  "lRMSE": 0.6528553523541422,
+  "lMAE": 0.48667113670450174,
+  "NSE": -0.42243561857329737,
+  "R2corr": 0.06768273071668533,
+  "F1": 0.6888888888888889
+ },
+ "catboost_test": {
+  "n": 151,
+  "lRMSE": 0.5742099911564895,
+  "lMAE": 0.4335814536802027,
+  "NSE": 0.05896166503406619,
+  "R2corr": 0.1291394891969359,
+  "F1": 0.6823529411764706
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "train_loss": 0.8579359951877689,
+   "val_loss": 0.48674389719963074
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.7176468809209875,
+   "val_loss": 0.655963122844696
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6765508392621219,
+   "val_loss": 0.5511667132377625
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.635838727981707,
+   "val_loss": 0.516262412071228
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.6555222175595314,
+   "val_loss": 0.576434850692749
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.6498427414045136,
+   "val_loss": 0.5825466513633728
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.6862606205171459,
+   "val_loss": 0.6565672159194946
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.658511724068786,
+   "val_loss": 0.5527727603912354
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.620605372946293,
+   "val_loss": 0.5020636916160583
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.6415603374868897,
+   "val_loss": 0.5606306195259094
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.6031504470622858,
+   "val_loss": 0.6335171461105347
+  }
+ ],
+ "seconds": 3.16475510597229,
+ "state_seconds": 2.5251290798187256,
+ "peak_mem_gb": 1.203470336,
+ "env": {
+  "python": "3.14.3",
+  "torch": "2.11.0",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "device": "mps"
+ }
+}

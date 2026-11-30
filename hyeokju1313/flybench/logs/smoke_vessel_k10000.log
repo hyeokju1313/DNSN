@@ -1,0 +1,18 @@
+[1/1] 시작 (경과 0m00s)
+[vessel gru_match k10000 lr0.001 fold0 seed0] 파라미터 1,720,639 {'hidden': 735, 'target_params': 1719411} | 학습 24,734 검증 2,712 시험 24,490 | mps | 준비 1s
+  ep0 학습 1.0528 검증 1.0284 * (최고 ep0) 0m03s/epoch, 이 run 최대 남은 0m03s
+  ep1 학습 1.0158 검증 0.9984 * (최고 ep1) 0m02s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3945 (같은 시험셋 ① CatBoost 0.5412), 0m07s
+끝 (0m08s)
+[1/1] 시작 (경과 0m00s)
+[vessel conn k10000 lr0.001 fold0 seed0] 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 24,734 검증 2,712 시험 24,490 | mps | 준비 1s
+  ep0 학습 1.0612 검증 1.0443 * (최고 ep0) 0m42s/epoch, 이 run 최대 남은 0m42s
+  ep1 학습 1.0425 검증 1.0426 * (최고 ep1) 0m41s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3612 (같은 시험셋 ① CatBoost 0.5412), 1m33s
+끝 (1m33s)
+[1/1] 시작 (경과 0m00s)
+[vessel rewire k10000 lr0.001 fold0 seed0] 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 24,734 검증 2,712 시험 24,490 | mps | 준비 3s
+  ep0 학습 1.0664 검증 1.0593 * (최고 ep0) 0m43s/epoch, 이 run 최대 남은 0m43s
+  ep1 학습 1.0339 검증 1.0306 * (최고 ep1) 0m46s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3533 (같은 시험셋 ① CatBoost 0.5412), 1m42s
+끝 (1m42s)

@@ -1,0 +1,70 @@
+[1/1] 시작 (경과 0m00s)
+[vessel gru_free h64 lr0.001 fold0 seed0] 파라미터 20,996 {'hidden': 64} | 학습 24,734 검증 2,712 시험 24,490 | mps | 준비 1s
+  ep0 학습 1.0847 검증 1.0310 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 1.0284 검증 1.0094 * (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 1.0130 검증 0.9992 * (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3855 (같은 시험셋 ① CatBoost 0.5412), 0m04s
+끝 (0m04s)
+[1/1] 시작 (경과 0m00s)
+[vessel gru_match k1500 lr0.001 fold0 seed0] 파라미터 112,148 {'hidden': 172, 'target_params': 111747} | 학습 24,734 검증 2,712 시험 24,490 | mps | 준비 1s
+  ep0 학습 1.0594 검증 1.0236 * (최고 ep0) 0m01s/epoch, 이 run 최대 남은 0m02s
+  ep1 학습 1.0192 검증 1.0006 * (최고 ep1) 0m01s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.9979 검증 0.9801 * (최고 ep2) 0m01s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.4060 (같은 시험셋 ① CatBoost 0.5412), 0m04s
+끝 (0m04s)
+[1/1] 시작 (경과 0m00s)
+[vessel conn k1500 lr0.001 fold0 seed0] 파라미터 111,747 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 24,734 검증 2,712 시험 24,490 | mps | 준비 1s
+  ep0 학습 1.0670 검증 1.0279 * (최고 ep0) 0m03s/epoch, 이 run 최대 남은 0m07s
+  ep1 학습 1.0373 검증 1.0294 (최고 ep0) 0m04s/epoch, 이 run 최대 남은 0m04s
+  ep2 학습 1.0339 검증 1.0190 * (최고 ep2) 0m03s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3324 (같은 시험셋 ① CatBoost 0.5412), 0m13s
+끝 (0m13s)
+[1/1] 시작 (경과 0m00s)
+[vessel rewire k1500 lr0.001 fold0 seed0] 파라미터 111,747 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 24,734 검증 2,712 시험 24,490 | mps | 준비 1s
+  ep0 학습 1.0593 검증 1.0326 * (최고 ep0) 0m03s/epoch, 이 run 최대 남은 0m06s
+  ep1 학습 1.0332 검증 1.0291 * (최고 ep1) 0m03s/epoch, 이 run 최대 남은 0m03s
+  ep2 학습 1.0247 검증 1.0062 * (최고 ep2) 0m04s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3661 (같은 시험셋 ① CatBoost 0.5412), 0m13s
+끝 (0m13s)
+[1/1] 시작 (경과 0m00s)
+[vessel gru_match k10000 lr0.001 fold0 seed0] 파라미터 1,720,639 {'hidden': 735, 'target_params': 1719411} | 학습 24,734 검증 2,712 시험 24,490 | mps | 준비 1s
+  ep0 학습 1.0528 검증 1.0284 * (최고 ep0) 0m03s/epoch, 이 run 최대 남은 0m07s
+Traceback (most recent call last):
+  File "/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/train.py", line 188, in <module>
+    main()
+    ~~~~^^
+  File "/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/train.py", line 182, in main
+    run_one(task, args, args.model, size, fold, seed, lr, device, out_json)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/train.py", line 116, in run_one
+    torch.save({"model": model.state_dict(), "opt": opt.state_dict(), "state": state}, ckpt)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/torch/serialization.py", line 1003, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/torch/serialization.py", line 865, in _open_zipfile_writer
+    return container(name_or_buffer)  # type: ignore[arg-type]
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/torch/serialization.py", line 829, in __init__
+    torch._C.PyTorchFileWriter(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.name, get_crc32_options(), _get_storage_alignment()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: Parent directory results_smoke/vessel/days5_test20/gru_match/k10000/lr0.001 does not exist.
+[1/1] 시작 (경과 0m00s)
+[vessel conn k10000 lr0.001 fold0 seed0] 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 24,734 검증 2,712 시험 24,490 | mps | 준비 1s
+Traceback (most recent call last):
+  File "/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/train.py", line 188, in <module>
+    main()
+    ~~~~^^
+  File "/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/train.py", line 182, in main
+    run_one(task, args, args.model, size, fold, seed, lr, device, out_json)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/train.py", line 94, in run_one
+    model.apply_value_grad()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/fblib.py", line 170, in apply_value_grad
+    gv = (G @ X.T)[self.rows, self.cols]
+          ~~^~~~~
+RuntimeError: MPS backend out of memory (MPS allocated: 30.05 GiB, other allocations: 2.73 MiB, max allowed: 30.19 GiB). Tried to allocate 381.47 MiB on private pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to disable upper limit for memory allocations (may cause system failure).

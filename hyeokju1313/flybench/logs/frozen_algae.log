@@ -1,0 +1,387 @@
+/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/fblib.py:171: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/Context.cpp:767.)
+  A = torch.sparse_coo_tensor(idx, vd, shape, is_coalesced=True, check_invariants=False)
+[algae conn_frozen k1500 fold2019 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.6495 (ep10/21) 시험 lRMSE 0.9188 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.6675 (ep38/49) 시험 lRMSE 0.8841 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.6846 (ep96/100) 시험 lRMSE 0.8870 (① CatBoost 0.8425)
+[algae rewire_frozen k1500 fold2019 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.7105 (ep10/21) 시험 lRMSE 0.9271 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.6887 (ep38/49) 시험 lRMSE 0.8851 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.7410 (ep34/45) 시험 lRMSE 0.8668 (① CatBoost 0.8425)
+[algae conn_frozen k1500 fold2019 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.5928 (ep27/38) 시험 lRMSE 0.9458 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.6222 (ep64/75) 시험 lRMSE 0.8960 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.6643 (ep77/88) 시험 lRMSE 0.8797 (① CatBoost 0.8425)
+[algae rewire_frozen k1500 fold2019 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.6298 (ep27/38) 시험 lRMSE 0.9467 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.6631 (ep43/54) 시험 lRMSE 0.9205 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.6999 (ep77/88) 시험 lRMSE 0.9012 (① CatBoost 0.8425)
+[algae conn_frozen k1500 fold2019 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.6034 (ep18/29) 시험 lRMSE 0.8741 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.6591 (ep10/21) 시험 lRMSE 0.8846 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.6579 (ep65/76) 시험 lRMSE 0.8743 (① CatBoost 0.8425)
+[algae rewire_frozen k1500 fold2019 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.6413 (ep18/29) 시험 lRMSE 0.8727 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.7128 (ep10/21) 시험 lRMSE 0.8713 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.7357 (ep28/39) 시험 lRMSE 0.8670 (① CatBoost 0.8425)
+[algae conn_frozen k1500 fold2020 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.7612 (ep1/12) 시험 lRMSE 0.8817 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7576 (ep3/14) 시험 lRMSE 0.8790 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7647 (ep16/27) 시험 lRMSE 0.8679 (① CatBoost 0.8321)
+[algae rewire_frozen k1500 fold2020 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.7111 (ep1/12) 시험 lRMSE 0.8749 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7440 (ep3/14) 시험 lRMSE 0.8831 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7476 (ep16/27) 시험 lRMSE 0.8717 (① CatBoost 0.8321)
+[algae conn_frozen k1500 fold2020 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.7351 (ep2/13) 시험 lRMSE 0.8985 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7483 (ep6/17) 시험 lRMSE 0.8773 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7517 (ep21/32) 시험 lRMSE 0.8618 (① CatBoost 0.8321)
+[algae rewire_frozen k1500 fold2020 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.7501 (ep2/13) 시험 lRMSE 0.9047 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7358 (ep3/14) 시험 lRMSE 0.9015 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7295 (ep7/18) 시험 lRMSE 0.8942 (① CatBoost 0.8321)
+[algae conn_frozen k1500 fold2020 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.7422 (ep7/18) 시험 lRMSE 0.9024 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7337 (ep19/30) 시험 lRMSE 0.9010 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7371 (ep23/34) 시험 lRMSE 0.8776 (① CatBoost 0.8321)
+[algae rewire_frozen k1500 fold2020 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.7328 (ep14/25) 시험 lRMSE 0.9480 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7277 (ep1/12) 시험 lRMSE 0.8722 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7158 (ep15/26) 시험 lRMSE 0.8624 (① CatBoost 0.8321)
+[algae conn_frozen k1500 fold2021 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 0.7922 (ep1/12) 시험 lRMSE 0.8590 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.7115 (ep2/13) 시험 lRMSE 0.8160 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7339 (ep18/29) 시험 lRMSE 0.8191 (① CatBoost 0.7669)
+[algae rewire_frozen k1500 fold2021 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 0.7432 (ep5/16) 시험 lRMSE 0.8657 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.7225 (ep14/25) 시험 lRMSE 0.8244 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7287 (ep16/27) 시험 lRMSE 0.8117 (① CatBoost 0.7669)
+[algae conn_frozen k1500 fold2021 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 0.7412 (ep1/12) 시험 lRMSE 0.8589 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.7045 (ep7/18) 시험 lRMSE 0.8175 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7089 (ep4/15) 시험 lRMSE 0.8522 (① CatBoost 0.7669)
+[algae rewire_frozen k1500 fold2021 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 0.7832 (ep1/12) 시험 lRMSE 0.8602 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.7562 (ep7/18) 시험 lRMSE 0.8263 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7747 (ep8/19) 시험 lRMSE 0.8249 (① CatBoost 0.7669)
+[algae conn_frozen k1500 fold2021 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 0.7120 (ep6/17) 시험 lRMSE 0.8337 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.7220 (ep6/17) 시험 lRMSE 0.8158 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7412 (ep7/18) 시험 lRMSE 0.8382 (① CatBoost 0.7669)
+[algae rewire_frozen k1500 fold2021 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 0.7155 (ep2/13) 시험 lRMSE 0.8604 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.7051 (ep6/17) 시험 lRMSE 0.8360 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7258 (ep13/24) 시험 lRMSE 0.8563 (① CatBoost 0.7669)
+[algae conn_frozen k1500 fold2022 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.6582 (ep0/11) 시험 lRMSE 0.8010 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.6500 (ep2/13) 시험 lRMSE 0.7719 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6473 (ep8/19) 시험 lRMSE 0.7692 (① CatBoost 0.7599)
+[algae rewire_frozen k1500 fold2022 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.6679 (ep6/17) 시험 lRMSE 0.8738 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.6420 (ep2/13) 시험 lRMSE 0.7763 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6351 (ep8/19) 시험 lRMSE 0.7786 (① CatBoost 0.7599)
+[algae conn_frozen k1500 fold2022 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.6528 (ep6/17) 시험 lRMSE 0.8270 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.6492 (ep24/35) 시험 lRMSE 0.8056 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6616 (ep33/44) 시험 lRMSE 0.7786 (① CatBoost 0.7599)
+[algae rewire_frozen k1500 fold2022 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.6628 (ep2/13) 시험 lRMSE 0.8692 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.6524 (ep16/27) 시험 lRMSE 0.7865 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6712 (ep8/19) 시험 lRMSE 0.7736 (① CatBoost 0.7599)
+[algae conn_frozen k1500 fold2022 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.6431 (ep3/14) 시험 lRMSE 0.8319 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.6743 (ep3/14) 시험 lRMSE 0.7976 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6780 (ep16/27) 시험 lRMSE 0.7850 (① CatBoost 0.7599)
+[algae rewire_frozen k1500 fold2022 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.6648 (ep3/14) 시험 lRMSE 0.8451 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.6409 (ep52/63) 시험 lRMSE 0.8112 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6794 (ep39/50) 시험 lRMSE 0.7890 (① CatBoost 0.7599)
+[algae conn_frozen k1500 fold2023 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.6140 (ep3/14) 시험 lRMSE 0.8447 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.5806 (ep9/20) 시험 lRMSE 0.8097 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.5820 (ep14/25) 시험 lRMSE 0.8044 (① CatBoost 0.7783)
+[algae rewire_frozen k1500 fold2023 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.5901 (ep11/22) 시험 lRMSE 0.8533 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.5915 (ep3/14) 시험 lRMSE 0.8270 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.5969 (ep1/12) 시험 lRMSE 0.8673 (① CatBoost 0.7783)
+[algae conn_frozen k1500 fold2023 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.5638 (ep1/12) 시험 lRMSE 0.8422 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.5755 (ep18/29) 시험 lRMSE 0.8571 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.5927 (ep12/23) 시험 lRMSE 0.8115 (① CatBoost 0.7783)
+[algae rewire_frozen k1500 fold2023 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.5954 (ep11/22) 시험 lRMSE 0.8721 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.5746 (ep18/29) 시험 lRMSE 0.8591 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.5930 (ep8/19) 시험 lRMSE 0.8096 (① CatBoost 0.7783)
+[algae conn_frozen k1500 fold2023 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.5581 (ep13/24) 시험 lRMSE 0.8889 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.6002 (ep19/30) 시험 lRMSE 0.8142 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.6082 (ep14/25) 시험 lRMSE 0.8091 (① CatBoost 0.7783)
+[algae rewire_frozen k1500 fold2023 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.5959 (ep13/24) 시험 lRMSE 0.8785 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.6130 (ep10/21) 시험 lRMSE 0.8099 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.6210 (ep14/25) 시험 lRMSE 0.8013 (① CatBoost 0.7783)
+[algae conn_frozen k1500 fold2024 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.6373 (ep2/13) 시험 lRMSE 0.7781 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6136 (ep5/16) 시험 lRMSE 0.6525 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6303 (ep25/36) 시험 lRMSE 0.6617 (① CatBoost 0.6382)
+[algae rewire_frozen k1500 fold2024 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.6255 (ep2/13) 시험 lRMSE 0.7447 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6188 (ep10/21) 시험 lRMSE 0.6713 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6403 (ep25/36) 시험 lRMSE 0.6629 (① CatBoost 0.6382)
+[algae conn_frozen k1500 fold2024 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.6161 (ep8/19) 시험 lRMSE 0.8082 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6103 (ep12/23) 시험 lRMSE 0.6650 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6415 (ep6/17) 시험 lRMSE 0.6690 (① CatBoost 0.6382)
+[algae rewire_frozen k1500 fold2024 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.6261 (ep8/19) 시험 lRMSE 0.7335 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6070 (ep6/17) 시험 lRMSE 0.6704 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6307 (ep6/17) 시험 lRMSE 0.6823 (① CatBoost 0.6382)
+[algae conn_frozen k1500 fold2024 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.6254 (ep8/19) 시험 lRMSE 0.6865 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6070 (ep6/17) 시험 lRMSE 0.6776 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6376 (ep21/32) 시험 lRMSE 0.6781 (① CatBoost 0.6382)
+[algae rewire_frozen k1500 fold2024 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.6230 (ep10/21) 시험 lRMSE 0.7561 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.5930 (ep5/16) 시험 lRMSE 0.6800 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6234 (ep6/17) 시험 lRMSE 0.6507 (① CatBoost 0.6382)
+[algae conn_frozen k1500 fold2025 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.4487 (ep1/12) 시험 lRMSE 0.6230 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4168 (ep24/35) 시험 lRMSE 0.6205 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4238 (ep14/25) 시험 lRMSE 0.6172 (① CatBoost 0.5742)
+[algae rewire_frozen k1500 fold2025 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.4255 (ep1/12) 시험 lRMSE 0.6153 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4121 (ep24/35) 시험 lRMSE 0.6174 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4172 (ep51/62) 시험 lRMSE 0.6204 (① CatBoost 0.5742)
+[algae conn_frozen k1500 fold2025 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.4362 (ep20/31) 시험 lRMSE 0.6540 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4273 (ep0/11) 시험 lRMSE 0.6216 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4286 (ep1/12) 시험 lRMSE 0.6478 (① CatBoost 0.5742)
+[algae rewire_frozen k1500 fold2025 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.4333 (ep4/15) 시험 lRMSE 0.6575 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4291 (ep10/21) 시험 lRMSE 0.6006 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4355 (ep32/43) 시험 lRMSE 0.6124 (① CatBoost 0.5742)
+[algae conn_frozen k1500 fold2025 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.4592 (ep7/18) 시험 lRMSE 0.6457 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4439 (ep17/28) 시험 lRMSE 0.5934 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4453 (ep17/28) 시험 lRMSE 0.6189 (① CatBoost 0.5742)
+[algae rewire_frozen k1500 fold2025 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.4346 (ep16/27) 시험 lRMSE 0.6208 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4181 (ep0/11) 시험 lRMSE 0.6742 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4106 (ep2/13) 시험 lRMSE 0.6276 (① CatBoost 0.5742)
+[algae conn_frozen k1500 fold2026 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.6055 (ep0/11) 시험 lRMSE 0.7694 (① CatBoost nan)
+  lr0.0003: 검증 0.5572 (ep1/12) 시험 lRMSE 0.7452 (① CatBoost nan)
+  lr0.0001: 검증 0.5428 (ep4/15) 시험 lRMSE 0.7648 (① CatBoost nan)
+[algae rewire_frozen k1500 fold2026 seed0] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.5737 (ep9/20) 시험 lRMSE 0.7777 (① CatBoost nan)
+  lr0.0003: 검증 0.5457 (ep1/12) 시험 lRMSE 0.7763 (① CatBoost nan)
+  lr0.0001: 검증 0.5338 (ep7/18) 시험 lRMSE 0.7778 (① CatBoost nan)
+[algae conn_frozen k1500 fold2026 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.6020 (ep7/18) 시험 lRMSE 0.7709 (① CatBoost nan)
+  lr0.0003: 검증 0.5865 (ep3/14) 시험 lRMSE 0.7569 (① CatBoost nan)
+  lr0.0001: 검증 0.5790 (ep5/16) 시험 lRMSE 0.7804 (① CatBoost nan)
+[algae rewire_frozen k1500 fold2026 seed1] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.5918 (ep5/16) 시험 lRMSE 0.7824 (① CatBoost nan)
+  lr0.0003: 검증 0.5584 (ep3/14) 시험 lRMSE 0.7503 (① CatBoost nan)
+  lr0.0001: 검증 0.5491 (ep3/14) 시험 lRMSE 0.7569 (① CatBoost nan)
+[algae conn_frozen k1500 fold2026 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.5555 (ep15/26) 시험 lRMSE 0.7937 (① CatBoost nan)
+  lr0.0003: 검증 0.5688 (ep10/21) 시험 lRMSE 0.7594 (① CatBoost nan)
+  lr0.0001: 검증 0.5627 (ep23/34) 시험 lRMSE 0.7563 (① CatBoost nan)
+[algae rewire_frozen k1500 fold2026 seed2] 상태 1500차원 계산 0m00s | 학습 파라미터 1,501 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.5563 (ep5/16) 시험 lRMSE 0.7947 (① CatBoost nan)
+  lr0.0003: 검증 0.5491 (ep10/21) 시험 lRMSE 0.7505 (① CatBoost nan)
+  lr0.0001: 검증 0.5491 (ep23/34) 시험 lRMSE 0.7491 (① CatBoost nan)
+[algae conn_frozen k10000 fold2019 seed0] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.7995 (ep4/15) 시험 lRMSE 1.0155 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.6874 (ep10/21) 시험 lRMSE 0.9439 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.7203 (ep10/21) 시험 lRMSE 0.9145 (① CatBoost 0.8425)
+[algae rewire_frozen k10000 fold2019 seed0] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.8083 (ep12/23) 시험 lRMSE 0.9666 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.6289 (ep21/32) 시험 lRMSE 0.8883 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.6289 (ep45/56) 시험 lRMSE 0.9088 (① CatBoost 0.8425)
+[algae conn_frozen k10000 fold2019 seed1] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.7622 (ep13/24) 시험 lRMSE 0.9823 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.7119 (ep13/24) 시험 lRMSE 0.9227 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.6718 (ep22/33) 시험 lRMSE 0.9120 (① CatBoost 0.8425)
+[algae rewire_frozen k10000 fold2019 seed1] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.8504 (ep16/27) 시험 lRMSE 1.0682 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.6956 (ep13/24) 시험 lRMSE 0.9310 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.6761 (ep22/33) 시험 lRMSE 0.9024 (① CatBoost 0.8425)
+[algae conn_frozen k10000 fold2019 seed2] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.8167 (ep8/19) 시험 lRMSE 1.1950 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.6920 (ep8/19) 시험 lRMSE 0.9308 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.6511 (ep18/29) 시험 lRMSE 0.9029 (① CatBoost 0.8425)
+[algae rewire_frozen k10000 fold2019 seed2] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 618 검증 117 시험 116 | mps
+  lr0.001: 검증 0.7366 (ep8/19) 시험 lRMSE 1.0622 (① CatBoost 0.8425)
+  lr0.0003: 검증 0.7229 (ep1/12) 시험 lRMSE 0.8987 (① CatBoost 0.8425)
+  lr0.0001: 검증 0.6509 (ep18/29) 시험 lRMSE 0.8829 (① CatBoost 0.8425)
+[algae conn_frozen k10000 fold2020 seed0] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.9521 (ep2/13) 시험 lRMSE 1.0701 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7765 (ep4/15) 시험 lRMSE 0.9714 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7653 (ep3/14) 시험 lRMSE 0.9208 (① CatBoost 0.8321)
+[algae rewire_frozen k10000 fold2020 seed0] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.9228 (ep5/16) 시험 lRMSE 1.0410 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7627 (ep5/16) 시험 lRMSE 0.9735 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7073 (ep3/14) 시험 lRMSE 0.8958 (① CatBoost 0.8321)
+[algae conn_frozen k10000 fold2020 seed1] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.9499 (ep10/21) 시험 lRMSE 1.0478 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7303 (ep2/13) 시험 lRMSE 0.9242 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7220 (ep0/11) 시험 lRMSE 0.9441 (① CatBoost 0.8321)
+[algae rewire_frozen k10000 fold2020 seed1] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.8645 (ep10/21) 시험 lRMSE 1.1376 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.6823 (ep2/13) 시험 lRMSE 0.9332 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7325 (ep6/17) 시험 lRMSE 0.9073 (① CatBoost 0.8321)
+[algae conn_frozen k10000 fold2020 seed2] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.9028 (ep7/18) 시험 lRMSE 1.1371 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.8266 (ep3/14) 시험 lRMSE 0.8750 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7258 (ep1/12) 시험 lRMSE 0.8567 (① CatBoost 0.8321)
+[algae rewire_frozen k10000 fold2020 seed2] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 816 검증 116 시험 124 | mps
+  lr0.001: 검증 0.8519 (ep24/35) 시험 lRMSE 1.1267 (① CatBoost 0.8321)
+  lr0.0003: 검증 0.7278 (ep3/14) 시험 lRMSE 0.9049 (① CatBoost 0.8321)
+  lr0.0001: 검증 0.7243 (ep6/17) 시험 lRMSE 0.9029 (① CatBoost 0.8321)
+[algae conn_frozen k10000 fold2021 seed0] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 1.0819 (ep23/34) 시험 lRMSE 1.0419 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.8485 (ep4/15) 시험 lRMSE 0.8810 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.8090 (ep5/16) 시험 lRMSE 0.8497 (① CatBoost 0.7669)
+[algae rewire_frozen k10000 fold2021 seed0] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 1.0389 (ep4/15) 시험 lRMSE 1.0306 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.8088 (ep4/15) 시험 lRMSE 0.9081 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7755 (ep5/16) 시험 lRMSE 0.8736 (① CatBoost 0.7669)
+[algae conn_frozen k10000 fold2021 seed1] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 0.9225 (ep9/20) 시험 lRMSE 1.0467 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.7654 (ep0/11) 시험 lRMSE 0.9237 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7730 (ep1/12) 시험 lRMSE 0.8627 (① CatBoost 0.7669)
+[algae rewire_frozen k10000 fold2021 seed1] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 0.9664 (ep2/13) 시험 lRMSE 0.9866 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.8171 (ep7/18) 시험 lRMSE 0.8241 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7699 (ep11/22) 시험 lRMSE 0.8236 (① CatBoost 0.7669)
+[algae conn_frozen k10000 fold2021 seed2] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 1.0412 (ep15/26) 시험 lRMSE 0.9902 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.7912 (ep6/17) 시험 lRMSE 0.8487 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7155 (ep2/13) 시험 lRMSE 0.8489 (① CatBoost 0.7669)
+[algae rewire_frozen k10000 fold2021 seed2] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 1,028 검증 124 시험 134 | mps
+  lr0.001: 검증 1.0587 (ep29/40) 시험 lRMSE 0.9283 (① CatBoost 0.7669)
+  lr0.0003: 검증 0.8164 (ep4/15) 시험 lRMSE 0.8873 (① CatBoost 0.7669)
+  lr0.0001: 검증 0.7559 (ep6/17) 시험 lRMSE 0.8244 (① CatBoost 0.7669)
+[algae conn_frozen k10000 fold2022 seed0] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.7664 (ep16/27) 시험 lRMSE 0.9600 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.7218 (ep3/14) 시험 lRMSE 0.8368 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6612 (ep37/48) 시험 lRMSE 0.8059 (① CatBoost 0.7599)
+[algae rewire_frozen k10000 fold2022 seed0] 상태 10000차원 계산 0m03s | 학습 파라미터 10,001 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.7623 (ep11/22) 시험 lRMSE 0.8335 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.7192 (ep7/18) 시험 lRMSE 0.7941 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6558 (ep50/61) 시험 lRMSE 0.8162 (① CatBoost 0.7599)
+[algae conn_frozen k10000 fold2022 seed1] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.7653 (ep5/16) 시험 lRMSE 0.9117 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.6947 (ep6/17) 시험 lRMSE 0.8551 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6940 (ep2/13) 시험 lRMSE 0.8213 (① CatBoost 0.7599)
+[algae rewire_frozen k10000 fold2022 seed1] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.7551 (ep5/16) 시험 lRMSE 0.8389 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.6787 (ep6/17) 시험 lRMSE 0.8573 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6762 (ep20/31) 시험 lRMSE 0.7985 (① CatBoost 0.7599)
+[algae conn_frozen k10000 fold2022 seed2] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.7593 (ep22/33) 시험 lRMSE 0.8643 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.7164 (ep2/13) 시험 lRMSE 0.8685 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6497 (ep45/56) 시험 lRMSE 0.8523 (① CatBoost 0.7599)
+[algae rewire_frozen k10000 fold2022 seed2] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 1,258 검증 134 시험 162 | mps
+  lr0.001: 검증 0.8060 (ep2/13) 시험 lRMSE 1.0379 (① CatBoost 0.7599)
+  lr0.0003: 검증 0.6714 (ep3/14) 시험 lRMSE 0.8775 (① CatBoost 0.7599)
+  lr0.0001: 검증 0.6570 (ep28/39) 시험 lRMSE 0.8307 (① CatBoost 0.7599)
+[algae conn_frozen k10000 fold2023 seed0] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.7619 (ep0/11) 시험 lRMSE 1.0783 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.5737 (ep19/30) 시험 lRMSE 0.8287 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.6038 (ep5/16) 시험 lRMSE 0.8024 (① CatBoost 0.7783)
+[algae rewire_frozen k10000 fold2023 seed0] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.6854 (ep11/22) 시험 lRMSE 0.9029 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.6273 (ep8/19) 시험 lRMSE 0.9647 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.6148 (ep5/16) 시험 lRMSE 0.8165 (① CatBoost 0.7783)
+[algae conn_frozen k10000 fold2023 seed1] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.8043 (ep0/11) 시험 lRMSE 1.0541 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.5957 (ep1/12) 시험 lRMSE 0.9236 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.5988 (ep5/16) 시험 lRMSE 0.8225 (① CatBoost 0.7783)
+[algae rewire_frozen k10000 fold2023 seed1] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.7045 (ep18/29) 시험 lRMSE 0.9807 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.6141 (ep1/12) 시험 lRMSE 0.9130 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.5847 (ep13/24) 시험 lRMSE 0.8522 (① CatBoost 0.7783)
+[algae conn_frozen k10000 fold2023 seed2] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.6865 (ep9/20) 시험 lRMSE 0.9048 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.5734 (ep2/13) 시험 lRMSE 0.8670 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.5946 (ep1/12) 시험 lRMSE 0.7973 (① CatBoost 0.7783)
+[algae rewire_frozen k10000 fold2023 seed2] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 1,506 검증 162 시험 132 | mps
+  lr0.001: 검증 0.7808 (ep2/13) 시험 lRMSE 0.9442 (① CatBoost 0.7783)
+  lr0.0003: 검증 0.5952 (ep2/13) 시험 lRMSE 0.8500 (① CatBoost 0.7783)
+  lr0.0001: 검증 0.6013 (ep20/31) 시험 lRMSE 0.8490 (① CatBoost 0.7783)
+[algae conn_frozen k10000 fold2024 seed0] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.8205 (ep7/18) 시험 lRMSE 0.7802 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6496 (ep4/15) 시험 lRMSE 0.7105 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6194 (ep0/11) 시험 lRMSE 0.7086 (① CatBoost 0.6382)
+[algae rewire_frozen k10000 fold2024 seed0] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.7518 (ep3/14) 시험 lRMSE 0.8570 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6505 (ep9/20) 시험 lRMSE 0.6928 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6122 (ep0/11) 시험 lRMSE 0.6749 (① CatBoost 0.6382)
+[algae conn_frozen k10000 fold2024 seed1] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.7682 (ep4/15) 시험 lRMSE 0.8066 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6684 (ep4/15) 시험 lRMSE 0.7398 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6240 (ep8/19) 시험 lRMSE 0.7040 (① CatBoost 0.6382)
+[algae rewire_frozen k10000 fold2024 seed1] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.7732 (ep25/36) 시험 lRMSE 0.9435 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6368 (ep17/28) 시험 lRMSE 0.7120 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6143 (ep8/19) 시험 lRMSE 0.7142 (① CatBoost 0.6382)
+[algae conn_frozen k10000 fold2024 seed2] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.8490 (ep1/12) 시험 lRMSE 0.7765 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6191 (ep9/20) 시험 lRMSE 0.7388 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.5727 (ep5/16) 시험 lRMSE 0.7359 (① CatBoost 0.6382)
+[algae rewire_frozen k10000 fold2024 seed2] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 1,776 검증 132 시험 149 | mps
+  lr0.001: 검증 0.7676 (ep10/21) 시험 lRMSE 0.8868 (① CatBoost 0.6382)
+  lr0.0003: 검증 0.6340 (ep9/20) 시험 lRMSE 0.7499 (① CatBoost 0.6382)
+  lr0.0001: 검증 0.6107 (ep5/16) 시험 lRMSE 0.7098 (① CatBoost 0.6382)
+[algae conn_frozen k10000 fold2025 seed0] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.6595 (ep16/27) 시험 lRMSE 0.7720 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4269 (ep9/20) 시험 lRMSE 0.6205 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4432 (ep24/35) 시험 lRMSE 0.6171 (① CatBoost 0.5742)
+[algae rewire_frozen k10000 fold2025 seed0] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.6420 (ep4/15) 시험 lRMSE 0.6712 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4475 (ep9/20) 시험 lRMSE 0.6165 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4477 (ep2/13) 시험 lRMSE 0.6246 (① CatBoost 0.5742)
+[algae conn_frozen k10000 fold2025 seed1] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.6479 (ep13/24) 시험 lRMSE 0.8421 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4461 (ep0/11) 시험 lRMSE 0.6350 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4358 (ep17/28) 시험 lRMSE 0.5893 (① CatBoost 0.5742)
+[algae rewire_frozen k10000 fold2025 seed1] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.6133 (ep13/24) 시험 lRMSE 0.8720 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4867 (ep0/11) 시험 lRMSE 0.6529 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4494 (ep17/28) 시험 lRMSE 0.5688 (① CatBoost 0.5742)
+[algae conn_frozen k10000 fold2025 seed2] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.5998 (ep8/19) 시험 lRMSE 0.6871 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4674 (ep12/23) 시험 lRMSE 0.6974 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4512 (ep9/20) 시험 lRMSE 0.6267 (① CatBoost 0.5742)
+[algae rewire_frozen k10000 fold2025 seed2] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 2,022 검증 149 시험 151 | mps
+  lr0.001: 검증 0.5340 (ep18/29) 시험 lRMSE 0.7414 (① CatBoost 0.5742)
+  lr0.0003: 검증 0.4742 (ep7/18) 시험 lRMSE 0.6881 (① CatBoost 0.5742)
+  lr0.0001: 검증 0.4445 (ep16/27) 시험 lRMSE 0.6128 (① CatBoost 0.5742)
+[algae conn_frozen k10000 fold2026 seed0] 상태 10000차원 계산 0m01s | 학습 파라미터 10,001 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.7667 (ep6/17) 시험 lRMSE 0.8358 (① CatBoost nan)
+  lr0.0003: 검증 0.5999 (ep6/17) 시험 lRMSE 0.8248 (① CatBoost nan)
+  lr0.0001: 검증 0.5601 (ep14/25) 시험 lRMSE 0.7330 (① CatBoost nan)
+[algae rewire_frozen k10000 fold2026 seed0] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.7963 (ep1/12) 시험 lRMSE 0.8890 (① CatBoost nan)
+  lr0.0003: 검증 0.5992 (ep16/27) 시험 lRMSE 0.8264 (① CatBoost nan)
+  lr0.0001: 검증 0.5622 (ep6/17) 시험 lRMSE 0.7851 (① CatBoost nan)
+[algae conn_frozen k10000 fold2026 seed1] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.8142 (ep14/25) 시험 lRMSE 0.7782 (① CatBoost nan)
+  lr0.0003: 검증 0.6094 (ep0/11) 시험 lRMSE 0.7790 (① CatBoost nan)
+  lr0.0001: 검증 0.5552 (ep4/15) 시험 lRMSE 0.7859 (① CatBoost nan)
+[algae rewire_frozen k10000 fold2026 seed1] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.6789 (ep2/13) 시험 lRMSE 0.8283 (① CatBoost nan)
+  lr0.0003: 검증 0.6206 (ep14/25) 시험 lRMSE 0.7675 (① CatBoost nan)
+  lr0.0001: 검증 0.5317 (ep4/15) 시험 lRMSE 0.7834 (① CatBoost nan)
+[algae conn_frozen k10000 fold2026 seed2] 상태 10000차원 계산 0m00s | 학습 파라미터 10,001 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.6899 (ep3/14) 시험 lRMSE 0.9702 (① CatBoost nan)
+  lr0.0003: 검증 0.5816 (ep13/24) 시험 lRMSE 0.8195 (① CatBoost nan)
+  lr0.0001: 검증 0.5514 (ep13/24) 시험 lRMSE 0.7701 (① CatBoost nan)
+[algae rewire_frozen k10000 fold2026 seed2] 상태 10000차원 계산 0m02s | 학습 파라미터 10,001 | 학습 2,310 검증 256 시험 124 | mps
+  lr0.001: 검증 0.7197 (ep3/14) 시험 lRMSE 1.0063 (① CatBoost nan)
+  lr0.0003: 검증 0.5914 (ep10/21) 시험 lRMSE 0.7798 (① CatBoost nan)
+  lr0.0001: 검증 0.5428 (ep13/24) 시험 lRMSE 0.7710 (① CatBoost nan)
+끝 (4m04s)

@@ -1,0 +1,1189 @@
+[{"stream_name":"stdout","time":4.187751668,"data":"$ date -u; nvidia-smi 2\u003e/dev/null; nproc; free -g; df -h /kaggle/working; /usr/bin/python3 -c \"import sys,torch,numpy,scipy,sklearn;print(sys.version);print('torch',torch.__version__,'cuda',torch.version.cuda,torch.cuda.device_count(),[torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())]);print('numpy',numpy.__version__,'scipy',scipy.__version__,'sklearn',sklearn.__version__)\"; cat /etc/os-release | head -2\n"}
+,{"stream_name":"stdout","time":4.204287649,"data":"Wed Oct 21 09:30:57 AM UTC 2026\n"}
+,{"stream_name":"stdout","time":4.235090478,"data":"Wed Oct 21 09:30:57 2026       \n"}
+,{"stream_name":"stdout","time":4.23511153,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":4.235117516,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":4.235125714,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":4.235128714,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":4.235148366,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":4.235152456,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":4.235156199,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":4.288621996,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":4.288639639,"data":"| N/A   55C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":4.288644719,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":4.288648724,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":4.288653507,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":4.288657255,"data":"| N/A   54C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":4.2886614,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":4.288664892,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":4.289463096,"data":"\n"}
+,{"stream_name":"stdout","time":4.289475377,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":4.289479847,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":4.289483914,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":4.289488231,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":4.289492795,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":4.291010776,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":4.291051239,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":4.615802235,"data":"4\n"}
+,{"stream_name":"stdout","time":4.646811599,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":4.646835631,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":4.646840915,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":4.651808336,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":4.651829354,"data":"/dev/loop2       20G  232K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":16.062314905,"data":"3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":16.062340911,"data":"torch 2.11.0+cu128 cuda 12.8 2 ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stdout","time":16.062345188,"data":"numpy 2.1.3 scipy 1.16.3 sklearn 1.6.1\n"}
+,{"stream_name":"stdout","time":19.633016543,"data":"PRETTY_NAME=\"Ubuntu 24.04.1 LTS\"\n"}
+,{"stream_name":"stdout","time":19.633073544,"data":"NAME=\"Ubuntu\"\n"}
+,{"stream_name":"stdout","time":21.264902805,"data":"[GPU0] 작업 1/133 시작 (경과 0.00h): --task algae --model conn --sizes full --folds 2019 --seeds 0 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":21.264933628,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2019 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":21.265443799,"data":"[GPU1] 작업 2/133 시작 (경과 0.00h): --task algae --model rewire --sizes full --folds 2019 --seeds 0 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":21.26546083,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2019 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":24.808768644,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":24.808962194,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":86.467966107,"data":"[algae conn full lr0.001 fold2019 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 62s\n"}
+,{"stream_name":"stdout","time":133.964535025,"data":"[algae rewire full lr0.001 fold2019 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 109s\n"}
+,{"stream_name":"stdout","time":145.661504084,"data":"  ep0 학습 10.2834 검증 1.8787 * (최고 ep0) 0m53s/epoch, 이 run 최대 남은 8m53s\n"}
+,{"stream_name":"stdout","time":194.180266069,"data":"  ep0 학습 32.3671 검증 3.8979 * (최고 ep0) 0m59s/epoch, 이 run 최대 남은 9m51s\n"}
+,{"stream_name":"stdout","time":200.359296226,"data":"  ep1 학습 1.2192 검증 2.4765 (최고 ep0) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":255.285249368,"data":"  ep1 학습 2.6977 검증 3.9378 (최고 ep0) 0m59s/epoch, 이 run 최대 남은 8m51s\n"}
+,{"stream_name":"stdout","time":256.622707455,"data":"  ep2 학습 1.1579 검증 0.8710 * (최고 ep2) 0m53s/epoch, 이 run 최대 남은 8m58s\n"}
+,{"stream_name":"stdout","time":311.641165981,"data":"  ep3 학습 0.7056 검증 1.6923 (최고 ep2) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":318.273287046,"data":"  ep2 학습 2.1213 검증 1.6218 * (최고 ep2) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":366.989746774,"data":"  ep4 학습 0.8365 검증 1.2228 (최고 ep2) 0m52s/epoch, 이 run 최대 남은 7m02s\n"}
+,{"stream_name":"stdout","time":381.349418448,"data":"  ep3 학습 1.7311 검증 1.2209 * (최고 ep3) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":422.368543948,"data":"  ep5 학습 1.0029 검증 1.5419 (최고 ep2) 0m52s/epoch, 이 run 최대 남은 6m09s\n"}
+,{"stream_name":"stdout","time":443.11031665,"data":"  ep4 학습 1.7076 검증 2.3230 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":477.671422949,"data":"  ep6 학습 1.0297 검증 1.1819 (최고 ep2) 0m52s/epoch, 이 run 최대 남은 5m16s\n"}
+,{"stream_name":"stdout","time":505.100156699,"data":"  ep5 학습 2.0506 검증 2.1061 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":534.235162771,"data":"  ep7 학습 0.7908 검증 0.8213 * (최고 ep7) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":566.895966694,"data":"  ep6 학습 1.3444 검증 2.9871 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":589.544753126,"data":"  ep8 학습 0.7020 검증 0.9752 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":628.692108754,"data":"  ep7 학습 1.4996 검증 1.3333 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 5m54s\n"}
+,{"stream_name":"stdout","time":644.929763257,"data":"  ep9 학습 0.8361 검증 1.1549 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 7m02s\n"}
+,{"stream_name":"stdout","time":690.514113953,"data":"  ep8 학습 1.3165 검증 1.6517 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 4m55s\n"}
+,{"stream_name":"stdout","time":700.279587262,"data":"  ep10 학습 0.9639 검증 0.9665 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 6m08s\n"}
+,{"stream_name":"stdout","time":752.304832756,"data":"  ep9 학습 1.7062 검증 3.1448 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 3m56s\n"}
+,{"stream_name":"stdout","time":755.715652814,"data":"  ep11 학습 0.7944 검증 1.3964 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 5m16s\n"}
+,{"stream_name":"stdout","time":811.035377496,"data":"  ep12 학습 0.8396 검증 1.0167 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 4m23s\n"}
+,{"stream_name":"stdout","time":814.046164572,"data":"  ep10 학습 1.7131 검증 2.4701 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 2m57s\n"}
+,{"stream_name":"stdout","time":866.330355491,"data":"  ep13 학습 0.7590 검증 1.3214 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 3m30s\n"}
+,{"stream_name":"stdout","time":875.501073366,"data":"  ep11 학습 1.5877 검증 2.1933 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 1m58s\n"}
+,{"stream_name":"stdout","time":921.727410729,"data":"  ep14 학습 0.8370 검증 1.0922 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 2m38s\n"}
+,{"stream_name":"stdout","time":937.407573575,"data":"  ep12 학습 1.2492 검증 1.5616 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 0m59s\n"}
+,{"stream_name":"stdout","time":977.03786421,"data":"  ep15 학습 0.6805 검증 1.2275 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 1m45s\n"}
+,{"stream_name":"stdout","time":999.201707204,"data":"  ep13 학습 1.1976 검증 1.5608 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":1003.860748354,"data":"  → 시험 lRMSE 1.1057 (같은 시험셋 ① CatBoost 0.8425), 16m18s\n"}
+,{"stream_name":"stdout","time":1003.912247342,"data":"끝 (16m19s)\n"}
+,{"stream_name":"stdout","time":1008.145405844,"data":"[GPU1] 작업 3/133 시작 (경과 0.27h): --task algae --model conn --sizes full --folds 2019 --seeds 0 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":1008.145497175,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2019 --seeds 0 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":1012.24818411,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":1032.393354344,"data":"  ep16 학습 0.6856 검증 1.0001 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 0m52s\n"}
+,{"stream_name":"stdout","time":1062.117841766,"data":"[algae conn full lr0.0003 fold2019 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 50s\n"}
+,{"stream_name":"stdout","time":1087.647736765,"data":"  ep17 학습 0.6630 검증 1.0555 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":1092.026078281,"data":"  → 시험 lRMSE 1.1047 (같은 시험셋 ① CatBoost 0.8425), 17m47s\n"}
+,{"stream_name":"stdout","time":1092.081474167,"data":"끝 (17m47s)\n"}
+,{"stream_name":"stdout","time":1093.006381427,"data":"[GPU0] 작업 4/133 시작 (경과 0.30h): --task algae --model rewire --sizes full --folds 2019 --seeds 0 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":1093.006421944,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2019 --seeds 0 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":1095.893553208,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":1116.754810011,"data":"  ep0 학습 1.5023 검증 1.1426 * (최고 ep0) 0m53s/epoch, 이 run 최대 남은 8m53s\n"}
+,{"stream_name":"stdout","time":1160.639373352,"data":"[algae rewire full lr0.0003 fold2019 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 65s\n"}
+,{"stream_name":"stdout","time":1172.031519133,"data":"  ep1 학습 0.7252 검증 0.8776 * (최고 ep1) 0m53s/epoch, 이 run 최대 남은 8m53s\n"}
+,{"stream_name":"stdout","time":1222.636911306,"data":"  ep0 학습 4.3464 검증 1.4428 * (최고 ep0) 1m00s/epoch, 이 run 최대 남은 10m08s\n"}
+,{"stream_name":"stdout","time":1227.814495714,"data":"  ep2 학습 0.6152 검증 0.8419 * (최고 ep2) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":1282.17963825,"data":"  ep3 학습 0.5780 검증 1.0593 (최고 ep2) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":1285.67012062,"data":"  ep1 학습 1.0421 검증 1.0929 * (최고 ep1) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":1337.915253824,"data":"  ep4 학습 0.5501 검증 0.7802 * (최고 ep4) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":1348.05259631,"data":"  ep2 학습 0.9654 검증 1.1749 (최고 ep1) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":1392.536923779,"data":"  ep5 학습 0.5539 검증 0.8594 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":1411.594348813,"data":"  ep3 학습 1.0013 검증 0.9889 * (최고 ep3) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":1448.40149652,"data":"  ep6 학습 0.5198 검증 0.7137 * (최고 ep6) 0m53s/epoch, 이 run 최대 남은 8m53s\n"}
+,{"stream_name":"stdout","time":1475.1184751,"data":"  ep4 학습 0.7337 검증 0.9442 * (최고 ep4) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":1502.984747611,"data":"  ep7 학습 0.5545 검증 0.7618 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":1537.502811891,"data":"  ep5 학습 0.7279 검증 0.9705 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":1557.66543312,"data":"  ep8 학습 0.5076 검증 0.7636 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 6m56s\n"}
+,{"stream_name":"stdout","time":1599.998172536,"data":"  ep6 학습 0.7231 검증 0.9626 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 7m59s\n"}
+,{"stream_name":"stdout","time":1612.313443145,"data":"  ep9 학습 0.5152 검증 0.8307 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 6m04s\n"}
+,{"stream_name":"stdout","time":1662.484327829,"data":"  ep7 학습 0.6320 검증 1.1705 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 6m59s\n"}
+,{"stream_name":"stdout","time":1666.946889354,"data":"  ep10 학습 0.5062 검증 0.8119 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 5m12s\n"}
+,{"stream_name":"stdout","time":1721.634603978,"data":"  ep11 학습 0.4983 검증 0.9007 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 4m20s\n"}
+,{"stream_name":"stdout","time":1724.916398092,"data":"  ep8 학습 0.6570 검증 0.9802 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 5m59s\n"}
+,{"stream_name":"stdout","time":1776.232524295,"data":"  ep12 학습 0.5401 검증 0.7469 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 3m28s\n"}
+,{"stream_name":"stdout","time":1787.086085782,"data":"  ep9 학습 0.6353 검증 0.9807 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 4m59s\n"}
+,{"stream_name":"stdout","time":1830.83423378,"data":"  ep13 학습 0.5162 검증 1.0035 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 2m36s\n"}
+,{"stream_name":"stdout","time":1849.566657771,"data":"  ep10 학습 0.6507 검증 1.0448 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 3m59s\n"}
+,{"stream_name":"stdout","time":1885.482408048,"data":"  ep14 학습 0.4778 검증 0.8531 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 1m44s\n"}
+,{"stream_name":"stdout","time":1911.980642282,"data":"  ep11 학습 0.5851 검증 1.1085 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 2m59s\n"}
+,{"stream_name":"stdout","time":1940.070592745,"data":"  ep15 학습 0.4610 검증 0.7497 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 0m52s\n"}
+,{"stream_name":"stdout","time":1975.516073927,"data":"  ep12 학습 0.5726 검증 0.8610 * (최고 ep12) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":1994.676252805,"data":"  ep16 학습 0.4449 검증 0.8158 (최고 ep6) 0m52s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":1998.991629143,"data":"  → 시험 lRMSE 0.8755 (같은 시험셋 ① CatBoost 0.8425), 16m26s\n"}
+,{"stream_name":"stdout","time":1999.043842267,"data":"끝 (16m26s)\n"}
+,{"stream_name":"stdout","time":1999.931169546,"data":"[GPU1] 작업 5/133 시작 (경과 0.55h): --task algae --model conn --sizes full --folds 2019 --seeds 0 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":1999.931318754,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2019 --seeds 0 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":2002.86150178,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":2023.627308227,"data":"[algae conn full lr0.0001 fold2019 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":2037.985897464,"data":"  ep13 학습 0.5627 검증 1.0401 (최고 ep12) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":2078.32173227,"data":"  ep0 학습 0.6418 검증 0.8463 * (최고 ep0) 0m53s/epoch, 이 run 최대 남은 8m56s\n"}
+,{"stream_name":"stdout","time":2101.553312389,"data":"  ep14 학습 0.6055 검증 0.8208 * (최고 ep14) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":2133.466506805,"data":"  ep1 학습 0.5617 검증 0.7343 * (최고 ep1) 0m53s/epoch, 이 run 최대 남은 8m51s\n"}
+,{"stream_name":"stdout","time":2165.181895715,"data":"  ep15 학습 0.5167 검증 0.8044 * (최고 ep15) 1m01s/epoch, 이 run 최대 남은 10m11s\n"}
+,{"stream_name":"stdout","time":2188.093668442,"data":"  ep2 학습 0.4898 검증 0.7399 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":2227.599112037,"data":"  ep16 학습 0.4675 검증 1.2296 (최고 ep15) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":2242.658944734,"data":"  ep3 학습 0.4831 검증 0.7395 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 6m56s\n"}
+,{"stream_name":"stdout","time":2291.225956834,"data":"  ep17 학습 0.5448 검증 0.7867 * (최고 ep17) 1m01s/epoch, 이 run 최대 남은 10m11s\n"}
+,{"stream_name":"stdout","time":2298.413921109,"data":"  ep4 학습 0.4600 검증 0.7020 * (최고 ep4) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":2354.684036646,"data":"  ep5 학습 0.4583 검증 0.7315 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":2354.776470974,"data":"  ep18 학습 0.3904 검증 0.7685 * (최고 ep18) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":2409.636888841,"data":"  ep6 학습 0.4433 검증 0.7152 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 6m56s\n"}
+,{"stream_name":"stdout","time":2417.464603972,"data":"  ep19 학습 0.4479 검증 1.3702 (최고 ep18) 0m59s/epoch, 이 run 최대 남은 8m58s\n"}
+,{"stream_name":"stdout","time":2465.427438822,"data":"  ep7 학습 0.4651 검증 0.6856 * (최고 ep7) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":2479.943081689,"data":"  ep20 학습 0.5068 검증 0.8246 (최고 ep18) 0m59s/epoch, 이 run 최대 남은 7m59s\n"}
+,{"stream_name":"stdout","time":2520.022821516,"data":"  ep8 학습 0.4375 검증 0.7702 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":2542.390862217,"data":"  ep21 학습 0.4010 검증 0.8453 (최고 ep18) 0m59s/epoch, 이 run 최대 남은 6m59s\n"}
+,{"stream_name":"stdout","time":2574.628819961,"data":"  ep9 학습 0.4274 검증 0.7754 (최고 ep7) 0m52s/epoch, 이 run 최대 남은 6m56s\n"}
+,{"stream_name":"stdout","time":2604.75699502,"data":"  ep22 학습 0.3941 검증 0.9249 (최고 ep18) 0m59s/epoch, 이 run 최대 남은 5m59s\n"}
+,{"stream_name":"stdout","time":2630.341192321,"data":"  ep10 학습 0.4587 검증 0.6532 * (최고 ep10) 0m53s/epoch, 이 run 최대 남은 8m51s\n"}
+,{"stream_name":"stdout","time":2667.162249354,"data":"  ep23 학습 0.3880 검증 1.2483 (최고 ep18) 0m59s/epoch, 이 run 최대 남은 4m59s\n"}
+,{"stream_name":"stdout","time":2684.947892057,"data":"  ep11 학습 0.4352 검증 0.7408 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":2729.573916728,"data":"  ep24 학습 0.4106 검증 1.0916 (최고 ep18) 0m59s/epoch, 이 run 최대 남은 3m59s\n"}
+,{"stream_name":"stdout","time":2739.512112193,"data":"  ep12 학습 0.4209 검증 0.6790 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 6m56s\n"}
+,{"stream_name":"stdout","time":2793.132951649,"data":"  ep25 학습 0.4543 검증 0.7617 * (최고 ep25) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":2794.170642173,"data":"  ep13 학습 0.4355 검증 0.6863 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 6m04s\n"}
+,{"stream_name":"stdout","time":2848.542101748,"data":"  ep14 학습 0.4206 검증 0.7105 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 5m12s\n"}
+,{"stream_name":"stdout","time":2855.563352612,"data":"  ep26 학습 0.3804 검증 0.9948 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":2903.12968935,"data":"  ep15 학습 0.3990 검증 0.7051 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 4m20s\n"}
+,{"stream_name":"stdout","time":2918.839360319,"data":"  ep27 학습 0.3578 검증 0.7912 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 7m59s\n"}
+,{"stream_name":"stdout","time":2957.716454804,"data":"  ep16 학습 0.4050 검증 0.6646 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 3m28s\n"}
+,{"stream_name":"stdout","time":2981.245217156,"data":"  ep28 학습 0.3811 검증 0.9818 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 6m59s\n"}
+,{"stream_name":"stdout","time":3012.290949698,"data":"  ep17 학습 0.4052 검증 0.7390 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 2m36s\n"}
+,{"stream_name":"stdout","time":3043.639868378,"data":"  ep29 학습 0.3494 검증 0.9837 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 5m59s\n"}
+,{"stream_name":"stdout","time":3066.8636891,"data":"  ep18 학습 0.4194 검증 0.6645 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 1m44s\n"}
+,{"stream_name":"stdout","time":3106.00749192,"data":"  ep30 학습 0.3673 검증 0.8660 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 4m59s\n"}
+,{"stream_name":"stdout","time":3121.449078418,"data":"  ep19 학습 0.4100 검증 0.7333 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 0m52s\n"}
+,{"stream_name":"stdout","time":3168.367848986,"data":"  ep31 학습 0.3217 검증 0.8942 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 3m59s\n"}
+,{"stream_name":"stdout","time":3175.934724825,"data":"  ep20 학습 0.3772 검증 0.7130 (최고 ep10) 0m52s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":3184.812391876,"data":"  → 시험 lRMSE 0.9111 (같은 시험셋 ① CatBoost 0.8425), 19m41s\n"}
+,{"stream_name":"stdout","time":3184.869119585,"data":"끝 (19m42s)\n"}
+,{"stream_name":"stdout","time":3185.800201277,"data":"[GPU1] 작업 6/133 시작 (경과 0.88h): --task algae --model rewire --sizes full --folds 2019 --seeds 0 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":3185.800270197,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2019 --seeds 0 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":3189.425760667,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":3230.792931065,"data":"  ep32 학습 0.3205 검증 0.8727 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 2m59s\n"}
+,{"stream_name":"stdout","time":3254.866972015,"data":"[algae rewire full lr0.0001 fold2019 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 65s\n"}
+,{"stream_name":"stdout","time":3294.281572821,"data":"  ep33 학습 0.3190 검증 0.9434 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 1m59s\n"}
+,{"stream_name":"stdout","time":3316.26699231,"data":"  ep0 학습 0.9261 검증 0.9058 * (최고 ep0) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":3356.71431664,"data":"  ep34 학습 0.3262 검증 0.8667 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 0m59s\n"}
+,{"stream_name":"stdout","time":3378.701748513,"data":"  ep1 학습 0.6520 검증 0.8216 * (최고 ep1) 1m00s/epoch, 이 run 최대 남은 10m04s\n"}
+,{"stream_name":"stdout","time":3419.152420028,"data":"  ep35 학습 0.2728 검증 1.1483 (최고 ep25) 0m59s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":3423.946824832,"data":"  → 시험 lRMSE 0.9481 (같은 시험셋 ① CatBoost 0.8425), 38m47s\n"}
+,{"stream_name":"stdout","time":3424.003258495,"data":"끝 (38m48s)\n"}
+,{"stream_name":"stdout","time":3424.923912362,"data":"[GPU0] 작업 7/133 시작 (경과 0.95h): --task algae --model conn --sizes full --folds 2019 --seeds 1 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":3424.924053357,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2019 --seeds 1 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":3427.880360534,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":3440.45193572,"data":"  ep2 학습 0.5254 검증 0.8748 (최고 ep1) 0m59s/epoch, 이 run 최대 남은 8m53s\n"}
+,{"stream_name":"stdout","time":3448.87002362,"data":"[algae conn full lr0.001 fold2019 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":3502.21219225,"data":"  ep3 학습 0.5014 검증 0.8921 (최고 ep1) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":3504.317055166,"data":"  ep0 학습 6.4524 검증 2.5548 * (최고 ep0) 0m54s/epoch, 이 run 최대 남은 9m03s\n"}
+,{"stream_name":"stdout","time":3560.356685396,"data":"  ep1 학습 1.8013 검증 1.8449 * (최고 ep1) 0m53s/epoch, 이 run 최대 남은 8m58s\n"}
+,{"stream_name":"stdout","time":3565.135040506,"data":"  ep4 학습 0.4933 검증 0.8207 * (최고 ep4) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":3616.722446628,"data":"  ep2 학습 1.1137 검증 1.3966 * (최고 ep2) 0m53s/epoch, 이 run 최대 남은 8m58s\n"}
+,{"stream_name":"stdout","time":3628.149576268,"data":"  ep5 학습 0.4638 검증 0.6626 * (최고 ep5) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":3673.091715758,"data":"  ep3 학습 1.0163 검증 1.1273 * (최고 ep3) 0m53s/epoch, 이 run 최대 남은 8m58s\n"}
+,{"stream_name":"stdout","time":3689.883320369,"data":"  ep6 학습 0.4434 검증 0.7466 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":3729.514452677,"data":"  ep4 학습 0.7932 검증 0.9524 * (최고 ep4) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":3751.623244532,"data":"  ep7 학습 0.4530 검증 0.7229 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":3786.064272322,"data":"  ep5 학습 0.7543 검증 0.9209 * (최고 ep5) 0m54s/epoch, 이 run 최대 남은 9m00s\n"}
+,{"stream_name":"stdout","time":3813.324167518,"data":"  ep8 학습 0.4394 검증 0.7864 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":3841.307460914,"data":"  ep6 학습 0.9747 검증 2.0631 (최고 ep5) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":3875.059403394,"data":"  ep9 학습 0.4309 검증 0.6837 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 5m55s\n"}
+,{"stream_name":"stdout","time":3896.598093799,"data":"  ep7 학습 0.8291 검증 1.1212 (최고 ep5) 0m52s/epoch, 이 run 최대 남은 7m02s\n"}
+,{"stream_name":"stdout","time":3936.719169562,"data":"  ep10 학습 0.3996 검증 0.6976 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 4m55s\n"}
+,{"stream_name":"stdout","time":3951.833384954,"data":"  ep8 학습 0.7850 검증 0.9814 (최고 ep5) 0m52s/epoch, 이 run 최대 남은 6m09s\n"}
+,{"stream_name":"stdout","time":3998.445272389,"data":"  ep11 학습 0.4246 검증 0.7169 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 3m56s\n"}
+,{"stream_name":"stdout","time":4007.094754108,"data":"  ep9 학습 0.9083 검증 2.1682 (최고 ep5) 0m52s/epoch, 이 run 최대 남은 5m16s\n"}
+,{"stream_name":"stdout","time":4060.083253072,"data":"  ep12 학습 0.4207 검증 0.7240 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 2m57s\n"}
+,{"stream_name":"stdout","time":4063.663520748,"data":"  ep10 학습 1.1025 검증 1.5526 (최고 ep5) 0m52s/epoch, 이 run 최대 남은 4m23s\n"}
+,{"stream_name":"stdout","time":4120.088537316,"data":"  ep11 학습 0.7254 검증 0.8712 * (최고 ep11) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":4121.833821876,"data":"  ep13 학습 0.3912 검증 0.8585 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 1m58s\n"}
+,{"stream_name":"stdout","time":4175.35965687,"data":"  ep12 학습 0.6999 검증 1.7646 (최고 ep11) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":4183.228986635,"data":"  ep14 학습 0.3762 검증 0.7066 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 0m59s\n"}
+,{"stream_name":"stdout","time":4231.746399859,"data":"  ep13 학습 0.8125 검증 0.7672 * (최고 ep13) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":4245.53249667,"data":"  ep15 학습 0.3714 검증 0.7500 (최고 ep5) 0m59s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":4250.088146009,"data":"  → 시험 lRMSE 0.9186 (같은 시험셋 ① CatBoost 0.8425), 17m40s\n"}
+,{"stream_name":"stdout","time":4250.138878598,"data":"끝 (17m40s)\n"}
+,{"stream_name":"stdout","time":4251.011904034,"data":"[GPU1] 작업 8/133 시작 (경과 1.18h): --task algae --model rewire --sizes full --folds 2019 --seeds 1 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":4251.011939121,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2019 --seeds 1 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":4253.992436428,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":4287.036214113,"data":"  ep14 학습 0.7696 검증 1.2949 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":4303.008321812,"data":"[algae rewire full lr0.001 fold2019 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 49s\n"}
+,{"stream_name":"stdout","time":4342.885235778,"data":"  ep15 학습 0.7812 검증 0.7813 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 7m02s\n"}
+,{"stream_name":"stdout","time":4364.391686035,"data":"  ep0 학습 8.0045 검증 2.6683 * (최고 ep0) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":4398.165724941,"data":"  ep16 학습 0.7506 검증 1.0472 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 6m09s\n"}
+,{"stream_name":"stdout","time":4426.684821847,"data":"  ep1 학습 2.8459 검증 2.6469 * (최고 ep1) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":4453.60598914,"data":"  ep17 학습 0.6477 검증 0.8534 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 5m16s\n"}
+,{"stream_name":"stdout","time":4489.535898167,"data":"  ep2 학습 1.5062 검증 1.8927 * (최고 ep2) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":4508.870933054,"data":"  ep18 학습 0.7060 검증 1.1085 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 4m23s\n"}
+,{"stream_name":"stdout","time":4551.220453416,"data":"  ep3 학습 1.5422 검증 2.3074 (최고 ep2) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":4564.169954996,"data":"  ep19 학습 0.6303 검증 0.9627 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 3m31s\n"}
+,{"stream_name":"stdout","time":4614.09911794,"data":"  ep4 학습 1.3901 검증 1.5658 * (최고 ep4) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":4619.489493269,"data":"  ep20 학습 0.6247 검증 1.3447 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 2m38s\n"}
+,{"stream_name":"stdout","time":4674.858661291,"data":"  ep21 학습 0.6544 검증 1.3069 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 1m45s\n"}
+,{"stream_name":"stdout","time":4675.793288696,"data":"  ep5 학습 0.9384 검증 1.7905 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":4730.137988306,"data":"  ep22 학습 0.6885 검증 1.0391 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 0m52s\n"}
+,{"stream_name":"stdout","time":4737.244857988,"data":"  ep6 학습 0.8958 검증 1.8679 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":4785.465727056,"data":"  ep23 학습 0.6533 검증 0.8838 (최고 ep13) 0m52s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":4789.902388279,"data":"  → 시험 lRMSE 1.0053 (같은 시험셋 ① CatBoost 0.8425), 22m41s\n"}
+,{"stream_name":"stdout","time":4789.960591431,"data":"끝 (22m42s)\n"}
+,{"stream_name":"stdout","time":4790.862070513,"data":"[GPU0] 작업 9/133 시작 (경과 1.33h): --task algae --model conn --sizes full --folds 2019 --seeds 1 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":4790.862132797,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2019 --seeds 1 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":4793.859512984,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":4799.016911287,"data":"  ep7 학습 0.9986 검증 1.9953 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":4815.519129765,"data":"[algae conn full lr0.0003 fold2019 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 22s\n"}
+,{"stream_name":"stdout","time":4862.30364411,"data":"  ep8 학습 1.0071 검증 1.7473 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 5m55s\n"}
+,{"stream_name":"stdout","time":4870.928622738,"data":"  ep0 학습 1.1686 검증 0.9554 * (최고 ep0) 0m54s/epoch, 이 run 최대 남은 9m03s\n"}
+,{"stream_name":"stdout","time":4925.18247452,"data":"  ep9 학습 0.9990 검증 0.9792 * (최고 ep9) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":4926.863462104,"data":"  ep1 학습 0.7283 검증 0.9443 * (최고 ep1) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":4983.101504509,"data":"  ep2 학습 0.6377 검증 0.8246 * (최고 ep2) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":4987.024828523,"data":"  ep10 학습 1.3086 검증 1.4104 (최고 ep9) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":5039.505253914,"data":"  ep3 학습 0.5944 검증 0.7057 * (최고 ep3) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":5049.537024642,"data":"  ep11 학습 0.9048 검증 0.9559 * (최고 ep11) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":5094.821138594,"data":"  ep4 학습 0.5390 검증 0.7526 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 7m55s\n"}
+,{"stream_name":"stdout","time":5111.405558589,"data":"  ep12 학습 0.8738 검증 1.2186 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":5150.072642602,"data":"  ep5 학습 0.5605 검증 0.9745 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 7m02s\n"}
+,{"stream_name":"stdout","time":5173.091280592,"data":"  ep13 학습 0.8255 검증 1.2501 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":5205.336116334,"data":"  ep6 학습 0.6433 검증 0.8089 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 6m09s\n"}
+,{"stream_name":"stdout","time":5234.839711672,"data":"  ep14 학습 0.9040 검증 1.5167 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":5260.639537677,"data":"  ep7 학습 0.5512 검증 0.7841 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 5m16s\n"}
+,{"stream_name":"stdout","time":5296.506506993,"data":"  ep15 학습 0.8258 검증 1.0839 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 5m55s\n"}
+,{"stream_name":"stdout","time":5315.920712939,"data":"  ep8 학습 0.5100 검증 0.8866 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 4m23s\n"}
+,{"stream_name":"stdout","time":5358.220657433,"data":"  ep16 학습 0.9142 검증 1.3902 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 4m56s\n"}
+,{"stream_name":"stdout","time":5371.216962395,"data":"  ep9 학습 0.6136 검증 0.8274 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 3m31s\n"}
+,{"stream_name":"stdout","time":5419.955665368,"data":"  ep17 학습 0.8849 검증 1.3360 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 3m56s\n"}
+,{"stream_name":"stdout","time":5426.524840304,"data":"  ep10 학습 0.5547 검증 0.9441 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 2m38s\n"}
+,{"stream_name":"stdout","time":5481.748545105,"data":"  ep18 학습 0.7861 검증 1.4892 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 2m57s\n"}
+,{"stream_name":"stdout","time":5483.191435634,"data":"  ep11 학습 0.5507 검증 0.7051 * (최고 ep11) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":5538.224789621,"data":"  ep12 학습 0.4955 검증 0.9283 (최고 ep11) 0m52s/epoch, 이 run 최대 남은 7m55s\n"}
+,{"stream_name":"stdout","time":5543.587859255,"data":"  ep19 학습 0.7784 검증 1.0229 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 1m58s\n"}
+,{"stream_name":"stdout","time":5593.504381927,"data":"  ep13 학습 0.5082 검증 0.7380 (최고 ep11) 0m52s/epoch, 이 run 최대 남은 7m02s\n"}
+,{"stream_name":"stdout","time":5611.874879089,"data":"  ep20 학습 0.7427 검증 1.5669 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 0m59s\n"}
+,{"stream_name":"stdout","time":5648.725498904,"data":"  ep14 학습 0.5034 검증 0.8416 (최고 ep11) 0m52s/epoch, 이 run 최대 남은 6m09s\n"}
+,{"stream_name":"stdout","time":5673.553777869,"data":"  ep21 학습 0.7471 검증 1.0587 (최고 ep11) 0m59s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":5678.074109527,"data":"  → 시험 lRMSE 0.9109 (같은 시험셋 ① CatBoost 0.8425), 23m43s\n"}
+,{"stream_name":"stdout","time":5678.127092892,"data":"끝 (23m44s)\n"}
+,{"stream_name":"stdout","time":5679.040158598,"data":"[GPU1] 작업 10/133 시작 (경과 1.57h): --task algae --model rewire --sizes full --folds 2019 --seeds 1 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":5679.040211382,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2019 --seeds 1 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":5682.021679977,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":5705.236050723,"data":"  ep15 학습 0.4423 검증 0.6612 * (최고 ep15) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":5730.339057577,"data":"[algae rewire full lr0.0003 fold2019 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 48s\n"}
+,{"stream_name":"stdout","time":5760.573981275,"data":"  ep16 학습 0.4336 검증 0.7696 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 7m55s\n"}
+,{"stream_name":"stdout","time":5791.764572569,"data":"  ep0 학습 1.3659 검증 1.0686 * (최고 ep0) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":5815.831614896,"data":"  ep17 학습 0.4587 검증 0.8177 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 7m01s\n"}
+,{"stream_name":"stdout","time":5854.088854014,"data":"  ep1 학습 0.8888 검증 1.0205 * (최고 ep1) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":5871.193226111,"data":"  ep18 학습 0.4278 검증 1.1410 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 6m09s\n"}
+,{"stream_name":"stdout","time":5916.935738334,"data":"  ep2 학습 0.6949 검증 1.0053 * (최고 ep2) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":5926.484003421,"data":"  ep19 학습 0.4871 검증 0.8041 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 5m16s\n"}
+,{"stream_name":"stdout","time":5979.738173862,"data":"  ep3 학습 0.6783 검증 0.7055 * (최고 ep3) 1m00s/epoch, 이 run 최대 남은 10m02s\n"}
+,{"stream_name":"stdout","time":5981.787348361,"data":"  ep20 학습 0.4340 검증 0.8560 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 4m23s\n"}
+,{"stream_name":"stdout","time":6036.741684136,"data":"  ep21 학습 0.4194 검증 0.8171 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 3m30s\n"}
+,{"stream_name":"stdout","time":6041.426521947,"data":"  ep4 학습 0.5659 검증 0.7954 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":6091.989020459,"data":"  ep22 학습 0.3993 검증 0.8932 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 2m38s\n"}
+,{"stream_name":"stdout","time":6103.165587848,"data":"  ep5 학습 0.5785 검증 1.0235 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":6147.2914983,"data":"  ep23 학습 0.4019 검증 0.7742 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 1m45s\n"}
+,{"stream_name":"stdout","time":6164.786745901,"data":"  ep6 학습 0.6003 검증 0.8056 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 6m53s\n"}
+,{"stream_name":"stdout","time":6202.519985088,"data":"  ep24 학습 0.4134 검증 0.9309 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 0m52s\n"}
+,{"stream_name":"stdout","time":6226.497368906,"data":"  ep7 학습 0.5388 검증 0.7511 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 5m55s\n"}
+,{"stream_name":"stdout","time":6257.779270504,"data":"  ep25 학습 0.4083 검증 0.9141 (최고 ep15) 0m52s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":6262.178453023,"data":"  → 시험 lRMSE 0.9579 (같은 시험셋 ① CatBoost 0.8425), 24m28s\n"}
+,{"stream_name":"stdout","time":6262.236157768,"data":"끝 (24m28s)\n"}
+,{"stream_name":"stdout","time":6263.190699893,"data":"[GPU0] 작업 11/133 시작 (경과 1.73h): --task algae --model conn --sizes full --folds 2019 --seeds 1 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":6263.190821618,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2019 --seeds 1 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":6266.176603877,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":6286.990370721,"data":"[algae conn full lr0.0001 fold2019 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":6288.170045145,"data":"  ep8 학습 0.5307 검증 0.8421 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 4m55s\n"}
+,{"stream_name":"stdout","time":6342.286416149,"data":"  ep0 학습 0.6554 검증 0.7492 * (최고 ep0) 0m54s/epoch, 이 run 최대 남은 9m02s\n"}
+,{"stream_name":"stdout","time":6349.856255966,"data":"  ep9 학습 0.4843 검증 0.7193 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 3m56s\n"}
+,{"stream_name":"stdout","time":6396.929897714,"data":"  ep1 학습 0.5189 검증 0.7551 (최고 ep0) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":6411.444300495,"data":"  ep10 학습 0.5390 검증 1.0789 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 2m57s\n"}
+,{"stream_name":"stdout","time":6452.185567645,"data":"  ep2 학습 0.5110 검증 0.8313 (최고 ep0) 0m52s/epoch, 이 run 최대 남은 7m02s\n"}
+,{"stream_name":"stdout","time":6473.101919496,"data":"  ep11 학습 0.5183 검증 0.7424 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 1m58s\n"}
+,{"stream_name":"stdout","time":6507.459395421,"data":"  ep3 학습 0.4982 검증 0.7800 (최고 ep0) 0m52s/epoch, 이 run 최대 남은 6m09s\n"}
+,{"stream_name":"stdout","time":6534.791979002,"data":"  ep12 학습 0.5182 검증 1.0690 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 0m59s\n"}
+,{"stream_name":"stdout","time":6563.824908694,"data":"  ep4 학습 0.4680 검증 0.7073 * (최고 ep4) 0m53s/epoch, 이 run 최대 남은 8m58s\n"}
+,{"stream_name":"stdout","time":6596.513426682,"data":"  ep13 학습 0.4998 검증 0.7814 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":6601.036772052,"data":"  → 시험 lRMSE 0.9837 (같은 시험셋 ① CatBoost 0.8425), 15m18s\n"}
+,{"stream_name":"stdout","time":6601.094509142,"data":"끝 (15m19s)\n"}
+,{"stream_name":"stdout","time":6602.004963557,"data":"[GPU1] 작업 12/133 시작 (경과 1.83h): --task algae --model rewire --sizes full --folds 2019 --seeds 1 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":6602.004992614,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2019 --seeds 1 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":6604.868783722,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":6619.062638197,"data":"  ep5 학습 0.4609 검증 0.8337 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":6652.847330268,"data":"[algae rewire full lr0.0001 fold2019 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 48s\n"}
+,{"stream_name":"stdout","time":6674.396314432,"data":"  ep6 학습 0.4724 검증 0.7668 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 7m02s\n"}
+,{"stream_name":"stdout","time":6714.380547227,"data":"  ep0 학습 0.6840 검증 0.7458 * (최고 ep0) 1m00s/epoch, 이 run 최대 남은 10m04s\n"}
+,{"stream_name":"stdout","time":6729.600996129,"data":"  ep7 학습 0.4665 검증 0.7166 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 6m08s\n"}
+,{"stream_name":"stdout","time":6775.475180679,"data":"  ep1 학습 0.5336 검증 0.7626 (최고 ep0) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":6785.036980859,"data":"  ep8 학습 0.4380 검증 0.7503 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 5m16s\n"}
+,{"stream_name":"stdout","time":6837.213866679,"data":"  ep2 학습 0.5233 검증 0.8166 (최고 ep0) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":6840.453930649,"data":"  ep9 학습 0.4572 검증 0.7931 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 4m23s\n"}
+,{"stream_name":"stdout","time":6895.541520569,"data":"  ep10 학습 0.4660 검증 0.7159 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 3m30s\n"}
+,{"stream_name":"stdout","time":6898.867026208,"data":"  ep3 학습 0.5148 검증 0.8053 (최고 ep0) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":6950.779568986,"data":"  ep11 학습 0.4518 검증 0.7251 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 2m38s\n"}
+,{"stream_name":"stdout","time":6961.444500736,"data":"  ep4 학습 0.4827 검증 0.7390 * (최고 ep4) 1m00s/epoch, 이 run 최대 남은 10m04s\n"}
+,{"stream_name":"stdout","time":7006.034062843,"data":"  ep12 학습 0.4219 검증 0.7421 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 1m45s\n"}
+,{"stream_name":"stdout","time":7023.199057566,"data":"  ep5 학습 0.4662 검증 0.8587 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":7061.272157576,"data":"  ep13 학습 0.4307 검증 0.7646 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 0m52s\n"}
+,{"stream_name":"stdout","time":7084.835550082,"data":"  ep6 학습 0.4879 검증 0.7985 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":7116.546274338,"data":"  ep14 학습 0.4080 검증 0.7262 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":7120.924066958,"data":"  → 시험 lRMSE 0.8661 (같은 시험셋 ① CatBoost 0.8425), 14m14s\n"}
+,{"stream_name":"stdout","time":7120.979894887,"data":"끝 (14m14s)\n"}
+,{"stream_name":"stdout","time":7121.907330884,"data":"[GPU0] 작업 13/133 시작 (경과 1.97h): --task algae --model conn --sizes full --folds 2019 --seeds 2 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":7121.907372085,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2019 --seeds 2 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":7124.728082893,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":7145.560402398,"data":"[algae conn full lr0.001 fold2019 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":7147.730672705,"data":"  ep7 학습 0.4658 검증 0.7348 * (최고 ep7) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":7200.792313274,"data":"  ep0 학습 6.5411 검증 2.1530 * (최고 ep0) 0m54s/epoch, 이 run 최대 남은 9m02s\n"}
+,{"stream_name":"stdout","time":7210.539711558,"data":"  ep8 학습 0.4525 검증 0.7075 * (최고 ep8) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":7256.588416019,"data":"  ep1 학습 1.3667 검증 0.8467 * (최고 ep1) 0m53s/epoch, 이 run 최대 남은 8m57s\n"}
+,{"stream_name":"stdout","time":7272.173592498,"data":"  ep9 학습 0.4459 검증 0.8238 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":7311.801947146,"data":"  ep2 학습 1.0568 검증 1.1922 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":7333.855692177,"data":"  ep10 학습 0.4751 검증 0.8085 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":7367.011874207,"data":"  ep3 학습 0.9607 검증 1.1752 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 7m01s\n"}
+,{"stream_name":"stdout","time":7395.544980796,"data":"  ep11 학습 0.4979 검증 0.7476 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":7422.291998269,"data":"  ep4 학습 0.9016 검증 1.2190 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 6m09s\n"}
+,{"stream_name":"stdout","time":7457.202887293,"data":"  ep12 학습 0.4331 검증 0.7456 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 5m54s\n"}
+,{"stream_name":"stdout","time":7477.524055518,"data":"  ep5 학습 1.0145 검증 1.6332 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 5m16s\n"}
+,{"stream_name":"stdout","time":7518.920084925,"data":"  ep13 학습 0.4460 검증 0.7784 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 4m55s\n"}
+,{"stream_name":"stdout","time":7532.736498897,"data":"  ep6 학습 0.8601 검증 1.3844 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 4m23s\n"}
+,{"stream_name":"stdout","time":7580.555550201,"data":"  ep14 학습 0.4117 검증 0.7288 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 3m56s\n"}
+,{"stream_name":"stdout","time":7587.976771198,"data":"  ep7 학습 0.9280 검증 0.8934 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 3m30s\n"}
+,{"stream_name":"stdout","time":7643.340160164,"data":"  ep8 학습 1.1272 검증 1.5237 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 2m38s\n"}
+,{"stream_name":"stdout","time":7643.463943589,"data":"  ep15 학습 0.4002 검증 0.6862 * (최고 ep15) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":7698.931434265,"data":"  ep9 학습 1.0374 검증 1.0190 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 1m45s\n"}
+,{"stream_name":"stdout","time":7705.438367625,"data":"  ep16 학습 0.3974 검증 0.7021 (최고 ep15) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":7754.207557186,"data":"  ep10 학습 0.8170 검증 2.2160 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 0m52s\n"}
+,{"stream_name":"stdout","time":7768.960414929,"data":"  ep17 학습 0.4109 검증 0.7209 (최고 ep15) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":7809.445916568,"data":"  ep11 학습 0.8515 검증 1.0835 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":7813.844691552,"data":"  → 시험 lRMSE 1.0333 (같은 시험셋 ① CatBoost 0.8425), 11m29s\n"}
+,{"stream_name":"stdout","time":7813.90070128,"data":"끝 (11m29s)\n"}
+,{"stream_name":"stdout","time":7814.824147687,"data":"[GPU0] 작업 14/133 시작 (경과 2.17h): --task algae --model rewire --sizes full --folds 2019 --seeds 2 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":7814.824182874,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2019 --seeds 2 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":7817.735979645,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":7830.670448668,"data":"  ep18 학습 0.4400 검증 0.7861 (최고 ep15) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":7869.610980735,"data":"[algae rewire full lr0.001 fold2019 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 52s\n"}
+,{"stream_name":"stdout","time":7892.466684933,"data":"  ep19 학습 0.4347 검증 0.8145 (최고 ep15) 0m59s/epoch, 이 run 최대 남은 5m55s\n"}
+,{"stream_name":"stdout","time":7931.625402137,"data":"  ep0 학습 18.1714 검증 5.0134 * (최고 ep0) 1m00s/epoch, 이 run 최대 남은 10m09s\n"}
+,{"stream_name":"stdout","time":7955.374591101,"data":"  ep20 학습 0.4001 검증 0.6365 * (최고 ep20) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":7994.671024731,"data":"  ep1 학습 2.5655 검증 1.8165 * (최고 ep1) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":8017.113324674,"data":"  ep21 학습 0.3650 검증 0.7533 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":8057.066210399,"data":"  ep2 학습 1.4856 검증 1.8761 (최고 ep1) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":8078.822140007,"data":"  ep22 학습 0.3846 검증 0.7430 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":8120.574511574,"data":"  ep3 학습 1.1950 검증 1.7060 * (최고 ep3) 1m00s/epoch, 이 run 최대 남은 10m09s\n"}
+,{"stream_name":"stdout","time":8140.582138391,"data":"  ep23 학습 0.3757 검증 0.7305 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":8184.170062929,"data":"  ep4 학습 1.1110 검증 1.2823 * (최고 ep4) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":8202.325647288,"data":"  ep24 학습 0.3914 검증 0.7568 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 5m55s\n"}
+,{"stream_name":"stdout","time":8246.577235682,"data":"  ep5 학습 1.3513 검증 1.8573 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":8264.015496823,"data":"  ep25 학습 0.3751 검증 0.6997 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 4m55s\n"}
+,{"stream_name":"stdout","time":8308.932870178,"data":"  ep6 학습 1.2657 검증 2.2341 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 7m59s\n"}
+,{"stream_name":"stdout","time":8325.684503274,"data":"  ep26 학습 0.3696 검증 0.6541 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 3m56s\n"}
+,{"stream_name":"stdout","time":8371.312995062,"data":"  ep7 학습 1.5094 검증 2.1784 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 6m59s\n"}
+,{"stream_name":"stdout","time":8387.437674748,"data":"  ep27 학습 0.3678 검증 0.7004 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 2m57s\n"}
+,{"stream_name":"stdout","time":8433.693187304,"data":"  ep8 학습 1.3237 검증 1.6584 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 5m59s\n"}
+,{"stream_name":"stdout","time":8449.164947693,"data":"  ep28 학습 0.3773 검증 0.8170 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 1m58s\n"}
+,{"stream_name":"stdout","time":8496.03107643,"data":"  ep9 학습 1.5851 검증 2.1198 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 4m59s\n"}
+,{"stream_name":"stdout","time":8510.945509464,"data":"  ep29 학습 0.3796 검증 0.6909 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 0m59s\n"}
+,{"stream_name":"stdout","time":8558.411512316,"data":"  ep10 학습 1.3939 검증 2.0679 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 3m59s\n"}
+,{"stream_name":"stdout","time":8572.691182874,"data":"  ep30 학습 0.3540 검증 0.6950 (최고 ep20) 0m59s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":8577.239942749,"data":"  → 시험 lRMSE 0.9020 (같은 시험셋 ① CatBoost 0.8425), 32m52s\n"}
+,{"stream_name":"stdout","time":8577.292318661,"data":"끝 (32m52s)\n"}
+,{"stream_name":"stdout","time":8578.178682606,"data":"[GPU1] 작업 15/133 시작 (경과 2.38h): --task algae --model conn --sizes full --folds 2019 --seeds 2 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":8578.178723816,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2019 --seeds 2 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":8581.049455646,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":8601.918684018,"data":"[algae conn full lr0.0003 fold2019 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":8620.826538033,"data":"  ep11 학습 1.3613 검증 1.7651 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 2m59s\n"}
+,{"stream_name":"stdout","time":8656.583996474,"data":"  ep0 학습 1.0180 검증 0.9567 * (최고 ep0) 0m53s/epoch, 이 run 최대 남은 8m56s\n"}
+,{"stream_name":"stdout","time":8683.296145336,"data":"  ep12 학습 1.1589 검증 1.7643 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 1m59s\n"}
+,{"stream_name":"stdout","time":8711.76064324,"data":"  ep1 학습 0.7414 검증 0.8562 * (최고 ep1) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":8745.859765679,"data":"  ep13 학습 1.4173 검증 1.8235 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 0m59s\n"}
+,{"stream_name":"stdout","time":8766.349116061,"data":"  ep2 학습 0.6462 검증 1.1012 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":8808.286134166,"data":"  ep14 학습 1.1528 검증 4.5355 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":8812.970354272,"data":"  → 시험 lRMSE 1.1656 (같은 시험셋 ① CatBoost 0.8425), 16m35s\n"}
+,{"stream_name":"stdout","time":8813.028473901,"data":"끝 (16m35s)\n"}
+,{"stream_name":"stdout","time":8813.965248381,"data":"[GPU0] 작업 16/133 시작 (경과 2.44h): --task algae --model rewire --sizes full --folds 2019 --seeds 2 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":8813.965296835,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2019 --seeds 2 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":8816.918436896,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":8822.096399725,"data":"  ep3 학습 0.6268 검증 0.8428 * (최고 ep3) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":8869.064007195,"data":"[algae rewire full lr0.0003 fold2019 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 52s\n"}
+,{"stream_name":"stdout","time":8876.738953897,"data":"  ep4 학습 0.5512 검증 0.8988 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":8931.209308448,"data":"  ep0 학습 2.2501 검증 1.8156 * (최고 ep0) 1m01s/epoch, 이 run 최대 남은 10m11s\n"}
+,{"stream_name":"stdout","time":8931.283192157,"data":"  ep5 학습 0.5765 검증 0.9994 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 6m56s\n"}
+,{"stream_name":"stdout","time":8986.048343536,"data":"  ep6 학습 0.5266 검증 0.8558 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 6m04s\n"}
+,{"stream_name":"stdout","time":8994.228725893,"data":"  ep1 학습 1.0964 검증 1.0990 * (최고 ep1) 1m01s/epoch, 이 run 최대 남은 10m10s\n"}
+,{"stream_name":"stdout","time":9040.637779562,"data":"  ep7 학습 0.5342 검증 1.2038 (최고 ep3) 0m52s/epoch, 이 run 최대 남은 5m12s\n"}
+,{"stream_name":"stdout","time":9056.698571085,"data":"  ep2 학습 0.8285 검증 1.1710 (최고 ep1) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":9096.4324356,"data":"  ep8 학습 0.5860 검증 0.7729 * (최고 ep8) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":9120.378177331,"data":"  ep3 학습 0.6883 검증 0.8529 * (최고 ep3) 1m01s/epoch, 이 run 최대 남은 10m11s\n"}
+,{"stream_name":"stdout","time":9152.261844726,"data":"  ep9 학습 0.4783 검증 0.7644 * (최고 ep9) 0m53s/epoch, 이 run 최대 남은 8m53s\n"}
+,{"stream_name":"stdout","time":9182.851951843,"data":"  ep4 학습 0.6810 검증 0.9360 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":9206.883612675,"data":"  ep10 학습 0.4967 검증 0.8873 (최고 ep9) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":9245.255588223,"data":"  ep5 학습 0.8094 검증 1.1236 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 7m59s\n"}
+,{"stream_name":"stdout","time":9261.452588567,"data":"  ep11 학습 0.5041 검증 0.8864 (최고 ep9) 0m52s/epoch, 이 run 최대 남은 6m56s\n"}
+,{"stream_name":"stdout","time":9307.634505886,"data":"  ep6 학습 0.5754 검증 1.0129 (최고 ep3) 0m59s/epoch, 이 run 최대 남은 6m59s\n"}
+,{"stream_name":"stdout","time":9317.259930513,"data":"  ep12 학습 0.4623 검증 0.7139 * (최고 ep12) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":9371.23384821,"data":"  ep7 학습 0.6365 검증 0.7900 * (최고 ep7) 1m01s/epoch, 이 run 최대 남은 10m11s\n"}
+,{"stream_name":"stdout","time":9375.422042851,"data":"  ep13 학습 0.4642 검증 0.8615 (최고 ep12) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":9433.660826533,"data":"  ep8 학습 0.5330 검증 0.9782 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":9434.50399334,"data":"  ep14 학습 0.4624 검증 0.7108 * (최고 ep14) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":9488.92690696,"data":"  ep15 학습 0.4608 검증 0.7316 (최고 ep14) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":9496.321958609,"data":"  ep9 학습 0.5846 검증 0.8656 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 7m59s\n"}
+,{"stream_name":"stdout","time":9543.538766968,"data":"  ep16 학습 0.4460 검증 0.7126 (최고 ep14) 0m52s/epoch, 이 run 최대 남은 6m56s\n"}
+,{"stream_name":"stdout","time":9558.837824574,"data":"  ep10 학습 0.5225 검증 1.1224 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 6m59s\n"}
+,{"stream_name":"stdout","time":9598.135653409,"data":"  ep17 학습 0.4337 검증 0.7720 (최고 ep14) 0m52s/epoch, 이 run 최대 남은 6m04s\n"}
+,{"stream_name":"stdout","time":9621.278557518,"data":"  ep11 학습 0.6571 검증 0.9460 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 5m59s\n"}
+,{"stream_name":"stdout","time":9652.690805414,"data":"  ep18 학습 0.4339 검증 0.9046 (최고 ep14) 0m52s/epoch, 이 run 최대 남은 5m12s\n"}
+,{"stream_name":"stdout","time":9683.692698372,"data":"  ep12 학습 0.5726 검증 1.1262 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 4m59s\n"}
+,{"stream_name":"stdout","time":9708.469304509,"data":"  ep19 학습 0.4909 검증 0.6992 * (최고 ep19) 0m53s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":9746.13256309,"data":"  ep13 학습 0.4636 검증 0.9493 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 3m59s\n"}
+,{"stream_name":"stdout","time":9763.070037661,"data":"  ep20 학습 0.4392 검증 0.8157 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 7m48s\n"}
+,{"stream_name":"stdout","time":9808.539944546,"data":"  ep14 학습 0.4454 검증 0.8516 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 2m59s\n"}
+,{"stream_name":"stdout","time":9817.614091727,"data":"  ep21 학습 0.4129 검증 0.9645 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 6m56s\n"}
+,{"stream_name":"stdout","time":9870.9610653,"data":"  ep15 학습 0.4794 검증 1.0890 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 1m59s\n"}
+,{"stream_name":"stdout","time":9872.198049505,"data":"  ep22 학습 0.4898 검증 0.7452 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 6m04s\n"}
+,{"stream_name":"stdout","time":9926.572687339,"data":"  ep23 학습 0.3929 검증 0.8467 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 5m12s\n"}
+,{"stream_name":"stdout","time":9933.414660924,"data":"  ep16 학습 0.4437 검증 0.9519 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 0m59s\n"}
+,{"stream_name":"stdout","time":9981.175235435,"data":"  ep24 학습 0.3717 검증 0.7558 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 4m20s\n"}
+,{"stream_name":"stdout","time":9996.601489758,"data":"  ep17 학습 0.4107 검증 0.8614 (최고 ep7) 0m59s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":10001.272043652,"data":"  → 시험 lRMSE 1.0509 (같은 시험셋 ① CatBoost 0.8425), 19m44s\n"}
+,{"stream_name":"stdout","time":10001.333772281,"data":"끝 (19m44s)\n"}
+,{"stream_name":"stdout","time":10002.268096752,"data":"[GPU0] 작업 17/133 시작 (경과 2.77h): --task algae --model conn --sizes full --folds 2019 --seeds 2 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":10002.268267457,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2019 --seeds 2 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":10005.205037891,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":10026.120610603,"data":"[algae conn full lr0.0001 fold2019 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":10035.758772951,"data":"  ep25 학습 0.3654 검증 0.7389 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 3m28s\n"}
+,{"stream_name":"stdout","time":10081.475164701,"data":"  ep0 학습 0.5817 검증 0.7664 * (최고 ep0) 0m54s/epoch, 이 run 최대 남은 9m03s\n"}
+,{"stream_name":"stdout","time":10090.303582151,"data":"  ep26 학습 0.3805 검증 0.7718 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 2m36s\n"}
+,{"stream_name":"stdout","time":10137.216098512,"data":"  ep1 학습 0.5249 검증 0.7300 * (최고 ep1) 0m53s/epoch, 이 run 최대 남은 8m58s\n"}
+,{"stream_name":"stdout","time":10144.725407509,"data":"  ep27 학습 0.3952 검증 0.7533 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 1m44s\n"}
+,{"stream_name":"stdout","time":10198.237975052,"data":"  ep2 학습 0.5156 검증 0.7846 (최고 ep1) 0m52s/epoch, 이 run 최대 남은 7m55s\n"}
+,{"stream_name":"stdout","time":10199.942694656,"data":"  ep28 학습 0.3653 검증 0.7215 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 0m52s\n"}
+,{"stream_name":"stdout","time":10254.311294652,"data":"  ep29 학습 0.3741 검증 1.0246 (최고 ep19) 0m52s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":10254.56666176,"data":"  ep3 학습 0.5018 검증 0.7280 * (최고 ep3) 0m53s/epoch, 이 run 최대 남은 8m58s\n"}
+,{"stream_name":"stdout","time":10258.961459991,"data":"  → 시험 lRMSE 0.9150 (같은 시험셋 ① CatBoost 0.8425), 27m57s\n"}
+,{"stream_name":"stdout","time":10259.013190042,"data":"끝 (27m57s)\n"}
+,{"stream_name":"stdout","time":10259.886161856,"data":"[GPU1] 작업 18/133 시작 (경과 2.84h): --task algae --model rewire --sizes full --folds 2019 --seeds 2 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":10259.886202768,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2019 --seeds 2 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":10262.900874303,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":10311.234799848,"data":"  ep4 학습 0.4676 검증 0.6715 * (최고 ep4) 0m53s/epoch, 이 run 최대 남은 8m59s\n"}
+,{"stream_name":"stdout","time":10315.424285762,"data":"[algae rewire full lr0.0001 fold2019 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 618 검증 117 시험 116 | cuda | 준비 53s\n"}
+,{"stream_name":"stdout","time":10366.502594252,"data":"  ep5 학습 0.5352 검증 0.7101 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 7m54s\n"}
+,{"stream_name":"stdout","time":10376.974495938,"data":"  ep0 학습 0.6915 검증 0.7689 * (최고 ep0) 1m00s/epoch, 이 run 최대 남은 10m04s\n"}
+,{"stream_name":"stdout","time":10421.712850547,"data":"  ep6 학습 0.4800 검증 0.7273 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 7m01s\n"}
+,{"stream_name":"stdout","time":10438.134234023,"data":"  ep1 학습 0.6030 검증 0.8047 (최고 ep0) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":10477.031173343,"data":"  ep7 학습 0.4499 검증 0.8144 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 6m09s\n"}
+,{"stream_name":"stdout","time":10499.847698249,"data":"  ep2 학습 0.5910 검증 0.7914 (최고 ep0) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":10532.344389027,"data":"  ep8 학습 0.5016 검증 0.7587 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 5m16s\n"}
+,{"stream_name":"stdout","time":10561.620848199,"data":"  ep3 학습 0.5267 검증 0.8232 (최고 ep0) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":10587.61135088,"data":"  ep9 학습 0.4753 검증 0.7476 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 4m23s\n"}
+,{"stream_name":"stdout","time":10624.492969352,"data":"  ep4 학습 0.4890 검증 0.7350 * (최고 ep4) 1m00s/epoch, 이 run 최대 남은 10m03s\n"}
+,{"stream_name":"stdout","time":10642.900077084,"data":"  ep10 학습 0.4636 검증 0.8966 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 3m30s\n"}
+,{"stream_name":"stdout","time":10686.190687492,"data":"  ep5 학습 0.5139 검증 0.7352 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":10698.19411109,"data":"  ep11 학습 0.4412 검증 0.7370 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 2m38s\n"}
+,{"stream_name":"stdout","time":10747.901055999,"data":"  ep6 학습 0.5182 검증 0.7963 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":10753.530490113,"data":"  ep12 학습 0.4319 검증 0.6982 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 1m45s\n"}
+,{"stream_name":"stdout","time":10809.594832446,"data":"  ep7 학습 0.4735 검증 0.7938 (최고 ep4) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":10810.136807674,"data":"  ep13 학습 0.4420 검증 0.7321 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 0m52s\n"}
+,{"stream_name":"stdout","time":10865.442464604,"data":"  ep14 학습 0.4135 검증 0.6870 (최고 ep4) 0m52s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":10869.861125096,"data":"  → 시험 lRMSE 0.8848 (같은 시험셋 ① CatBoost 0.8425), 14m24s\n"}
+,{"stream_name":"stdout","time":10869.918787125,"data":"끝 (14m24s)\n"}
+,{"stream_name":"stdout","time":10870.856834351,"data":"[GPU0] 작업 19/133 시작 (경과 3.01h): --task algae --model conn --sizes full --folds 2020 --seeds 0 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":10870.856882976,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2020 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":10872.837056393,"data":"  ep8 학습 0.4863 검증 0.6589 * (최고 ep8) 1m00s/epoch, 이 run 최대 남은 10m04s\n"}
+,{"stream_name":"stdout","time":10873.827215954,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":10894.921954934,"data":"[algae conn full lr0.001 fold2020 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":10936.50375446,"data":"  ep9 학습 0.4464 검증 0.6928 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 8m52s\n"}
+,{"stream_name":"stdout","time":10966.409371093,"data":"  ep0 학습 6.0294 검증 3.1979 * (최고 ep0) 1m10s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":10998.246831366,"data":"  ep10 학습 0.4362 검증 0.7321 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 7m53s\n"}
+,{"stream_name":"stdout","time":11038.519714856,"data":"  ep1 학습 1.7364 검증 1.4330 * (최고 ep1) 1m10s/epoch, 이 run 최대 남은 11m41s\n"}
+,{"stream_name":"stdout","time":11060.004902298,"data":"  ep11 학습 0.4056 검증 0.8013 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":11111.237506125,"data":"  ep2 학습 0.9466 검증 1.4139 * (최고 ep2) 1m10s/epoch, 이 run 최대 남은 11m42s\n"}
+,{"stream_name":"stdout","time":11121.747290298,"data":"  ep12 학습 0.4121 검증 0.7443 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 5m55s\n"}
+,{"stream_name":"stdout","time":11182.745593623,"data":"  ep3 학습 1.1112 검증 1.4733 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":11183.434690612,"data":"  ep13 학습 0.4093 검증 0.7989 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 4m55s\n"}
+,{"stream_name":"stdout","time":11245.0278427,"data":"  ep14 학습 0.3794 검증 0.7351 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 3m56s\n"}
+,{"stream_name":"stdout","time":11254.483717721,"data":"  ep4 학습 1.1166 검증 1.4907 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":11306.685003437,"data":"  ep15 학습 0.3840 검증 0.7218 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 2m57s\n"}
+,{"stream_name":"stdout","time":11326.471933252,"data":"  ep5 학습 1.1293 검증 1.4168 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":11368.395541291,"data":"  ep16 학습 0.3836 검증 0.7096 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 1m58s\n"}
+,{"stream_name":"stdout","time":11398.056324869,"data":"  ep6 학습 0.9723 검증 1.4321 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":11430.073255048,"data":"  ep17 학습 0.3876 검증 0.7295 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 0m59s\n"}
+,{"stream_name":"stdout","time":11470.762110324,"data":"  ep7 학습 1.1176 검증 1.3521 * (최고 ep7) 1m10s/epoch, 이 run 최대 남은 11m41s\n"}
+,{"stream_name":"stdout","time":11491.820123432,"data":"  ep18 학습 0.3914 검증 0.7939 (최고 ep8) 0m59s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":11496.379433894,"data":"  → 시험 lRMSE 0.8963 (같은 시험셋 ① CatBoost 0.8425), 20m33s\n"}
+,{"stream_name":"stdout","time":11496.435273256,"data":"끝 (20m33s)\n"}
+,{"stream_name":"stdout","time":11497.322250568,"data":"[GPU1] 작업 20/133 시작 (경과 3.19h): --task algae --model rewire --sizes full --folds 2020 --seeds 0 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":11497.322349576,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2020 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":11500.215494743,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":11544.058265121,"data":"  ep8 학습 1.0812 검증 1.3057 * (최고 ep8) 1m10s/epoch, 이 run 최대 남은 11m47s\n"}
+,{"stream_name":"stdout","time":11565.958071983,"data":"[algae rewire full lr0.001 fold2020 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 66s\n"}
+,{"stream_name":"stdout","time":11616.795123237,"data":"  ep9 학습 0.9518 검증 1.3795 (최고 ep8) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":11645.689747451,"data":"  ep0 학습 17.6657 검증 4.8747 * (최고 ep0) 1m18s/epoch, 이 run 최대 남은 13m06s\n"}
+,{"stream_name":"stdout","time":11688.371592264,"data":"  ep10 학습 0.8418 검증 1.4390 (최고 ep8) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":11726.294384156,"data":"  ep1 학습 3.6192 검증 2.8245 * (최고 ep1) 1m18s/epoch, 이 run 최대 남은 13m06s\n"}
+,{"stream_name":"stdout","time":11761.351594953,"data":"  ep11 학습 0.8187 검증 1.0803 * (최고 ep11) 1m10s/epoch, 이 run 최대 남은 11m42s\n"}
+,{"stream_name":"stdout","time":11806.264753147,"data":"  ep2 학습 1.7782 검증 3.3651 (최고 ep1) 1m17s/epoch, 이 run 최대 남은 11m37s\n"}
+,{"stream_name":"stdout","time":11832.906587537,"data":"  ep12 학습 0.8787 검증 1.4586 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":11887.330099907,"data":"  ep3 학습 2.3509 검증 1.7265 * (최고 ep3) 1m18s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":11904.487052333,"data":"  ep13 학습 0.8732 검증 1.4838 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":11967.305291366,"data":"  ep4 학습 1.7321 검증 2.1025 (최고 ep3) 1m17s/epoch, 이 run 최대 남은 11m37s\n"}
+,{"stream_name":"stdout","time":11976.060380794,"data":"  ep14 학습 0.9354 검증 1.4771 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":12047.227648995,"data":"  ep5 학습 1.5656 검증 1.7987 (최고 ep3) 1m17s/epoch, 이 run 최대 남은 10m19s\n"}
+,{"stream_name":"stdout","time":12047.708611074,"data":"  ep15 학습 0.7976 검증 1.1455 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":12120.468773058,"data":"  ep16 학습 0.7907 검증 1.0413 * (최고 ep16) 1m10s/epoch, 이 run 최대 남은 11m42s\n"}
+,{"stream_name":"stdout","time":12128.650585747,"data":"  ep6 학습 1.2815 검증 1.6142 * (최고 ep6) 1m18s/epoch, 이 run 최대 남은 13m06s\n"}
+,{"stream_name":"stdout","time":12193.231259593,"data":"  ep17 학습 0.7049 검증 1.0062 * (최고 ep17) 1m10s/epoch, 이 run 최대 남은 11m42s\n"}
+,{"stream_name":"stdout","time":12208.770988546,"data":"  ep7 학습 1.8803 검증 2.5307 (최고 ep6) 1m17s/epoch, 이 run 최대 남은 11m37s\n"}
+,{"stream_name":"stdout","time":12264.796434232,"data":"  ep18 학습 0.7103 검증 1.4847 (최고 ep17) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":12288.760727217,"data":"  ep8 학습 1.5467 검증 1.7914 (최고 ep6) 1m17s/epoch, 이 run 최대 남은 10m19s\n"}
+,{"stream_name":"stdout","time":12336.401929951,"data":"  ep19 학습 0.7458 검증 1.3431 (최고 ep17) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":12368.795249839,"data":"  ep9 학습 1.4541 검증 1.6797 (최고 ep6) 1m17s/epoch, 이 run 최대 남은 9m02s\n"}
+,{"stream_name":"stdout","time":12408.043863596,"data":"  ep20 학습 0.6697 검증 1.1905 (최고 ep17) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":12448.791437779,"data":"  ep10 학습 1.3302 검증 1.9403 (최고 ep6) 1m17s/epoch, 이 run 최대 남은 7m44s\n"}
+,{"stream_name":"stdout","time":12479.606484223,"data":"  ep21 학습 0.7087 검증 1.0968 (최고 ep17) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":12529.993297876,"data":"  ep11 학습 1.3350 검증 1.3458 * (최고 ep11) 1m18s/epoch, 이 run 최대 남은 13m06s\n"}
+,{"stream_name":"stdout","time":12551.207233372,"data":"  ep22 학습 0.6094 검증 1.2269 (최고 ep17) 1m09s/epoch, 이 run 최대 남은 5m45s\n"}
+,{"stream_name":"stdout","time":12609.983175967,"data":"  ep12 학습 1.2623 검증 1.7117 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 11m36s\n"}
+,{"stream_name":"stdout","time":12623.959334869,"data":"  ep23 학습 0.6756 검증 0.9008 * (최고 ep23) 1m10s/epoch, 이 run 최대 남은 11m42s\n"}
+,{"stream_name":"stdout","time":12690.04282239,"data":"  ep13 학습 1.5554 검증 1.7270 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 10m19s\n"}
+,{"stream_name":"stdout","time":12695.552505588,"data":"  ep24 학습 0.6023 검증 1.2528 (최고 ep23) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":12767.169173376,"data":"  ep25 학습 0.5931 검증 0.9681 (최고 ep23) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":12770.063512889,"data":"  ep14 학습 1.2966 검증 2.3189 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 9m02s\n"}
+,{"stream_name":"stdout","time":12838.793605109,"data":"  ep26 학습 0.5758 검증 1.1645 (최고 ep23) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":12849.799816677,"data":"  ep15 학습 1.2929 검증 1.8720 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 7m44s\n"}
+,{"stream_name":"stdout","time":12910.391563308,"data":"  ep27 학습 0.6893 검증 1.4569 (최고 ep23) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":12929.778865517,"data":"  ep16 학습 1.3308 검증 1.5264 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 6m27s\n"}
+,{"stream_name":"stdout","time":12981.970940998,"data":"  ep28 학습 0.5955 검증 1.0105 (최고 ep23) 1m09s/epoch, 이 run 최대 남은 5m45s\n"}
+,{"stream_name":"stdout","time":13009.79172988,"data":"  ep17 학습 1.3203 검증 2.3369 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 5m09s\n"}
+,{"stream_name":"stdout","time":13053.526058197,"data":"  ep29 학습 0.5985 검증 1.0274 (최고 ep23) 1m09s/epoch, 이 run 최대 남은 4m36s\n"}
+,{"stream_name":"stdout","time":13089.7943576,"data":"  ep18 학습 1.0490 검증 1.9036 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 3m52s\n"}
+,{"stream_name":"stdout","time":13126.310902145,"data":"  ep30 학습 0.5753 검증 0.8472 * (최고 ep30) 1m10s/epoch, 이 run 최대 남은 11m42s\n"}
+,{"stream_name":"stdout","time":13169.815467216,"data":"  ep19 학습 1.0348 검증 1.6033 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 2m34s\n"}
+,{"stream_name":"stdout","time":13197.901189045,"data":"  ep31 학습 0.5727 검증 1.0720 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":13249.796577479,"data":"  ep20 학습 1.0030 검증 1.6661 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 1m17s\n"}
+,{"stream_name":"stdout","time":13269.467198933,"data":"  ep32 학습 0.4657 검증 1.1920 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":13329.80379392,"data":"  ep21 학습 1.0202 검증 1.3741 (최고 ep11) 1m17s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":13334.257636441,"data":"  → 시험 lRMSE 1.3186 (같은 시험셋 ① CatBoost 0.8321), 30m33s\n"}
+,{"stream_name":"stdout","time":13334.31250978,"data":"끝 (30m34s)\n"}
+,{"stream_name":"stdout","time":13335.220621259,"data":"[GPU1] 작업 21/133 시작 (경과 3.70h): --task algae --model conn --sizes full --folds 2020 --seeds 0 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":13335.220649848,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2020 --seeds 0 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":13338.134779592,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":13341.078955109,"data":"  ep33 학습 0.5476 검증 0.9198 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":13359.257999523,"data":"[algae conn full lr0.0003 fold2020 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":13413.530655214,"data":"  ep34 학습 0.5091 검증 1.3044 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":13430.168793057,"data":"  ep0 학습 1.0783 검증 1.2434 * (최고 ep0) 1m09s/epoch, 이 run 최대 남은 11m38s\n"}
+,{"stream_name":"stdout","time":13485.11127024,"data":"  ep35 학습 0.5392 검증 1.1880 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 5m45s\n"}
+,{"stream_name":"stdout","time":13501.6359073,"data":"  ep1 학습 0.8023 검증 1.1631 * (최고 ep1) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":13556.72373718,"data":"  ep36 학습 0.6195 검증 1.2926 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 4m36s\n"}
+,{"stream_name":"stdout","time":13573.612429861,"data":"  ep2 학습 0.7763 검증 0.9043 * (최고 ep2) 1m09s/epoch, 이 run 최대 남은 11m35s\n"}
+,{"stream_name":"stdout","time":13628.272166513,"data":"  ep37 학습 0.4301 검증 0.8553 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 3m27s\n"}
+,{"stream_name":"stdout","time":13644.433959941,"data":"  ep3 학습 0.6627 검증 1.0212 (최고 ep2) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":13699.846781386,"data":"  ep38 학습 0.5742 검증 0.9128 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 2m18s\n"}
+,{"stream_name":"stdout","time":13716.458601583,"data":"  ep4 학습 0.6916 검증 0.8084 * (최고 ep4) 1m09s/epoch, 이 run 최대 남은 11m35s\n"}
+,{"stream_name":"stdout","time":13771.421449668,"data":"  ep39 학습 0.4961 검증 0.8967 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 1m09s\n"}
+,{"stream_name":"stdout","time":13787.297465411,"data":"  ep5 학습 0.6058 검증 1.2184 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":13842.973194992,"data":"  ep40 학습 0.5438 검증 1.1186 (최고 ep30) 1m09s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":13847.283555697,"data":"  → 시험 lRMSE 0.9586 (같은 시험셋 ① CatBoost 0.8321), 49m33s\n"}
+,{"stream_name":"stdout","time":13847.337492123,"data":"끝 (49m33s)\n"}
+,{"stream_name":"stdout","time":13848.227340553,"data":"[GPU0] 작업 22/133 시작 (경과 3.84h): --task algae --model rewire --sizes full --folds 2020 --seeds 0 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":13848.227373128,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2020 --seeds 0 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":13851.160337717,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":13858.131342719,"data":"  ep6 학습 0.6037 검증 0.8630 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":13916.538964477,"data":"[algae rewire full lr0.0003 fold2020 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 65s\n"}
+,{"stream_name":"stdout","time":13929.009066752,"data":"  ep7 학습 0.5815 검증 0.9368 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 7m58s\n"}
+,{"stream_name":"stdout","time":13996.930696785,"data":"  ep0 학습 2.6390 검증 1.2217 * (최고 ep0) 1m19s/epoch, 이 run 최대 남은 13m13s\n"}
+,{"stream_name":"stdout","time":13999.822308014,"data":"  ep8 학습 0.5645 검증 0.8594 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":14070.620208869,"data":"  ep9 학습 0.5441 검증 0.8508 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 5m41s\n"}
+,{"stream_name":"stdout","time":14077.154557066,"data":"  ep1 학습 0.9324 검증 1.5174 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":14142.63819236,"data":"  ep10 학습 0.5193 검증 0.7884 * (최고 ep10) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":14158.920715257,"data":"  ep2 학습 0.7888 검증 1.2498 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":14213.458690953,"data":"  ep11 학습 0.5203 검증 0.9086 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":14239.704057144,"data":"  ep3 학습 0.8626 검증 1.3179 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":14284.332536575,"data":"  ep12 학습 0.5033 검증 1.0224 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 9m06s\n"}
+,{"stream_name":"stdout","time":14321.68861826,"data":"  ep4 학습 0.8398 검증 0.9430 * (최고 ep4) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":14355.235373108,"data":"  ep13 학습 0.5375 검증 1.0184 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 7m58s\n"}
+,{"stream_name":"stdout","time":14402.441398341,"data":"  ep5 학습 0.7295 검증 1.2311 (최고 ep4) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":14426.054545559,"data":"  ep14 학습 0.5903 검증 0.8992 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":14483.268932832,"data":"  ep6 학습 0.6452 검증 1.1065 (최고 ep4) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":14496.90556335,"data":"  ep15 학습 0.5563 검증 0.9331 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 5m41s\n"}
+,{"stream_name":"stdout","time":14564.06583234,"data":"  ep7 학습 0.6640 검증 1.0555 (최고 ep4) 1m18s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":14567.75978027,"data":"  ep16 학습 0.5550 검증 1.5433 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 4m33s\n"}
+,{"stream_name":"stdout","time":14638.384322855,"data":"  ep17 학습 0.5179 검증 0.8870 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 3m25s\n"}
+,{"stream_name":"stdout","time":14646.052247625,"data":"  ep8 학습 0.7462 검증 0.8791 * (최고 ep8) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":14709.329740939,"data":"  ep18 학습 0.5308 검증 0.8408 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 2m16s\n"}
+,{"stream_name":"stdout","time":14726.948265917,"data":"  ep9 학습 0.6427 검증 0.9381 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":14780.183901989,"data":"  ep19 학습 0.5037 검증 0.9655 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 1m08s\n"}
+,{"stream_name":"stdout","time":14807.748544188,"data":"  ep10 학습 0.5235 검증 1.0132 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":14851.085933751,"data":"  ep20 학습 0.4819 검증 0.8697 (최고 ep10) 1m08s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":14855.303062521,"data":"  → 시험 lRMSE 0.9011 (같은 시험셋 ① CatBoost 0.8321), 25m17s\n"}
+,{"stream_name":"stdout","time":14855.36053221,"data":"끝 (25m17s)\n"}
+,{"stream_name":"stdout","time":14856.287832016,"data":"[GPU1] 작업 23/133 시작 (경과 4.12h): --task algae --model conn --sizes full --folds 2020 --seeds 0 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":14856.287875325,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2020 --seeds 0 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":14859.099800681,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":14879.396657896,"data":"[algae conn full lr0.0001 fold2020 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 20s\n"}
+,{"stream_name":"stdout","time":14888.548464985,"data":"  ep11 학습 0.4822 검증 0.9488 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 9m08s\n"}
+,{"stream_name":"stdout","time":14950.142621323,"data":"  ep0 학습 0.7255 검증 0.8651 * (최고 ep0) 1m09s/epoch, 이 run 최대 남은 11m37s\n"}
+,{"stream_name":"stdout","time":14969.333502247,"data":"  ep12 학습 0.5441 검증 1.1381 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":15021.550935341,"data":"  ep1 학습 0.6662 검증 0.6883 * (최고 ep1) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":15050.158512597,"data":"  ep13 학습 0.6375 검증 1.1780 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 6m31s\n"}
+,{"stream_name":"stdout","time":15092.328733163,"data":"  ep2 학습 0.5778 검증 0.7698 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":15130.991904338,"data":"  ep14 학습 0.5723 검증 1.0134 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 5m12s\n"}
+,{"stream_name":"stdout","time":15163.167643883,"data":"  ep3 학습 0.5548 검증 0.7090 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 9m06s\n"}
+,{"stream_name":"stdout","time":15212.987292991,"data":"  ep15 학습 0.4894 검증 0.8361 * (최고 ep15) 1m19s/epoch, 이 run 최대 남은 13m13s\n"}
+,{"stream_name":"stdout","time":15234.002121868,"data":"  ep4 학습 0.5342 검증 0.7805 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 7m58s\n"}
+,{"stream_name":"stdout","time":15293.792900332,"data":"  ep16 학습 0.4987 검증 1.4799 (최고 ep15) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":15304.746274939,"data":"  ep5 학습 0.5352 검증 0.7615 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":15374.599987369,"data":"  ep17 학습 0.6383 검증 1.1755 (최고 ep15) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":15375.654859291,"data":"  ep6 학습 0.5210 검증 0.8444 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 5m41s\n"}
+,{"stream_name":"stdout","time":15446.09440453,"data":"  ep7 학습 0.5145 검증 0.7780 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 4m33s\n"}
+,{"stream_name":"stdout","time":15455.388660089,"data":"  ep18 학습 0.5297 검증 0.9225 (최고 ep15) 1m18s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":15516.91407616,"data":"  ep8 학습 0.5044 검증 0.7653 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 3m24s\n"}
+,{"stream_name":"stdout","time":15536.261580262,"data":"  ep19 학습 0.4794 검증 1.2121 (최고 ep15) 1m18s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":15587.761575629,"data":"  ep9 학습 0.4982 검증 0.7735 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 2m16s\n"}
+,{"stream_name":"stdout","time":15618.25692518,"data":"  ep20 학습 0.4526 검증 0.8131 * (최고 ep20) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":15658.596824393,"data":"  ep10 학습 0.4979 검증 0.8312 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 1m08s\n"}
+,{"stream_name":"stdout","time":15699.124269116,"data":"  ep21 학습 0.4496 검증 0.8447 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":15729.520646152,"data":"  ep11 학습 0.5039 검증 0.8491 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":15733.752883611,"data":"  → 시험 lRMSE 0.9558 (같은 시험셋 ① CatBoost 0.8321), 14m34s\n"}
+,{"stream_name":"stdout","time":15733.807611181,"data":"끝 (14m34s)\n"}
+,{"stream_name":"stdout","time":15734.686081975,"data":"[GPU1] 작업 24/133 시작 (경과 4.37h): --task algae --model rewire --sizes full --folds 2020 --seeds 0 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":15734.686122719,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2020 --seeds 0 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":15737.63769993,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":15779.906445885,"data":"  ep22 학습 0.3840 검증 1.0348 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":15803.162270808,"data":"[algae rewire full lr0.0001 fold2020 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 66s\n"}
+,{"stream_name":"stdout","time":15861.83505848,"data":"  ep23 학습 0.4636 검증 1.1240 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":15882.817812971,"data":"  ep0 학습 0.8526 검증 1.0326 * (최고 ep0) 1m18s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":15942.63491416,"data":"  ep24 학습 0.3952 검증 1.1343 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":15963.415080184,"data":"  ep1 학습 0.6847 검증 0.8465 * (최고 ep1) 1m18s/epoch, 이 run 최대 남은 13m06s\n"}
+,{"stream_name":"stdout","time":16023.438476914,"data":"  ep25 학습 0.4070 검증 1.2074 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 6m31s\n"}
+,{"stream_name":"stdout","time":16044.510980652,"data":"  ep2 학습 0.6390 검증 0.8292 * (최고 ep2) 1m18s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":16104.248382791,"data":"  ep26 학습 0.4164 검증 0.8830 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 5m13s\n"}
+,{"stream_name":"stdout","time":16125.63007576,"data":"  ep3 학습 0.5981 검증 0.7641 * (최고 ep3) 1m18s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":16185.105753033,"data":"  ep27 학습 0.4082 검증 0.9805 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 3m54s\n"}
+,{"stream_name":"stdout","time":16206.788931298,"data":"  ep4 학습 0.5510 검증 0.7376 * (최고 ep4) 1m18s/epoch, 이 run 최대 남은 13m06s\n"}
+,{"stream_name":"stdout","time":16265.921916488,"data":"  ep28 학습 0.4238 검증 0.9247 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 2m36s\n"}
+,{"stream_name":"stdout","time":16286.723527935,"data":"  ep5 학습 0.5385 검증 0.8046 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 11m36s\n"}
+,{"stream_name":"stdout","time":16346.658863415,"data":"  ep29 학습 0.3451 검증 1.2435 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 1m18s\n"}
+,{"stream_name":"stdout","time":16366.689207962,"data":"  ep6 학습 0.5067 검증 0.8342 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 10m19s\n"}
+,{"stream_name":"stdout","time":16427.414617527,"data":"  ep30 학습 0.4417 검증 1.0594 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":16431.893002577,"data":"  → 시험 lRMSE 1.0122 (같은 시험셋 ① CatBoost 0.8321), 43m00s\n"}
+,{"stream_name":"stdout","time":16431.948960553,"data":"끝 (43m00s)\n"}
+,{"stream_name":"stdout","time":16432.869626628,"data":"[GPU0] 작업 25/133 시작 (경과 4.56h): --task algae --model conn --sizes full --folds 2020 --seeds 1 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":16432.869666021,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2020 --seeds 1 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":16435.805787254,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":16446.650335751,"data":"  ep7 학습 0.5153 검증 0.8318 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 9m02s\n"}
+,{"stream_name":"stdout","time":16456.612648666,"data":"[algae conn full lr0.001 fold2020 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":16526.656408622,"data":"  ep8 학습 0.4811 검증 0.8096 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 7m44s\n"}
+,{"stream_name":"stdout","time":16528.249951683,"data":"  ep0 학습 6.4061 검증 1.5981 * (최고 ep0) 1m10s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":16600.476486981,"data":"  ep1 학습 1.3481 검증 1.5569 * (최고 ep1) 1m10s/epoch, 이 run 최대 남은 11m41s\n"}
+,{"stream_name":"stdout","time":16606.792675274,"data":"  ep9 학습 0.5015 검증 0.8243 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 6m27s\n"}
+,{"stream_name":"stdout","time":16673.208654501,"data":"  ep2 학습 1.2825 검증 1.1469 * (최고 ep2) 1m10s/epoch, 이 run 최대 남은 11m42s\n"}
+,{"stream_name":"stdout","time":16686.778497328,"data":"  ep10 학습 0.4863 검증 0.8694 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 5m09s\n"}
+,{"stream_name":"stdout","time":16744.775743824,"data":"  ep3 학습 1.0272 검증 1.6179 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":16766.712634008,"data":"  ep11 학습 0.4727 검증 0.7743 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 3m52s\n"}
+,{"stream_name":"stdout","time":16816.354887659,"data":"  ep4 학습 1.0163 검증 1.5920 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":16846.592382726,"data":"  ep12 학습 0.4698 검증 0.8060 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 2m34s\n"}
+,{"stream_name":"stdout","time":16887.948715349,"data":"  ep5 학습 0.9418 검증 1.6166 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":16926.529957163,"data":"  ep13 학습 0.4281 검증 0.8345 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 1m17s\n"}
+,{"stream_name":"stdout","time":16959.527672253,"data":"  ep6 학습 1.1332 검증 1.5001 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":17006.41774339,"data":"  ep14 학습 0.5047 검증 1.0251 (최고 ep4) 1m17s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":17010.769599636,"data":"  → 시험 lRMSE 0.9441 (같은 시험셋 ① CatBoost 0.8321), 21m13s\n"}
+,{"stream_name":"stdout","time":17010.822918687,"data":"끝 (21m13s)\n"}
+,{"stream_name":"stdout","time":17011.772177924,"data":"[GPU1] 작업 26/133 시작 (경과 4.72h): --task algae --model rewire --sizes full --folds 2020 --seeds 1 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":17011.772210903,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2020 --seeds 1 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":17014.618554518,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":17031.134606309,"data":"  ep7 학습 0.9430 검증 1.4150 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 5m45s\n"}
+,{"stream_name":"stdout","time":17062.964273027,"data":"[algae rewire full lr0.001 fold2020 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 48s\n"}
+,{"stream_name":"stdout","time":17102.727580196,"data":"  ep8 학습 0.8781 검증 1.2415 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 4m36s\n"}
+,{"stream_name":"stdout","time":17142.796521346,"data":"  ep0 학습 8.8079 검증 2.1239 * (최고 ep0) 1m18s/epoch, 이 run 최대 남은 13m07s\n"}
+,{"stream_name":"stdout","time":17175.416973173,"data":"  ep9 학습 0.9837 검증 1.1152 * (최고 ep9) 1m10s/epoch, 이 run 최대 남은 11m41s\n"}
+,{"stream_name":"stdout","time":17222.11908587,"data":"  ep1 학습 1.5083 검증 2.4198 (최고 ep0) 1m17s/epoch, 이 run 최대 남은 11m36s\n"}
+,{"stream_name":"stdout","time":17248.2919176,"data":"  ep10 학습 0.8755 검증 0.8555 * (최고 ep10) 1m10s/epoch, 이 run 최대 남은 11m42s\n"}
+,{"stream_name":"stdout","time":17303.16749557,"data":"  ep2 학습 1.2652 검증 2.0647 * (최고 ep2) 1m18s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":17319.828834405,"data":"  ep11 학습 1.0291 검증 1.7757 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":17384.185991424,"data":"  ep3 학습 1.4400 검증 1.1074 * (최고 ep3) 1m18s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":17391.425185878,"data":"  ep12 학습 0.8568 검증 1.1531 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":17463.134442783,"data":"  ep13 학습 0.9282 검증 1.3051 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":17464.119974707,"data":"  ep4 학습 0.9411 검증 1.4221 (최고 ep3) 1m17s/epoch, 이 run 최대 남은 11m36s\n"}
+,{"stream_name":"stdout","time":17534.66442832,"data":"  ep14 학습 0.8123 검증 1.0863 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":17544.873838702,"data":"  ep5 학습 1.0675 검증 1.0881 * (최고 ep5) 1m18s/epoch, 이 run 최대 남은 13m06s\n"}
+,{"stream_name":"stdout","time":17606.283607244,"data":"  ep15 학습 0.6991 검증 1.1863 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 5m45s\n"}
+,{"stream_name":"stdout","time":17624.792460514,"data":"  ep6 학습 1.2176 검증 1.9155 (최고 ep5) 1m17s/epoch, 이 run 최대 남은 11m36s\n"}
+,{"stream_name":"stdout","time":17677.844474155,"data":"  ep16 학습 0.7374 검증 1.5454 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 4m36s\n"}
+,{"stream_name":"stdout","time":17704.695765357,"data":"  ep7 학습 1.2506 검증 1.8627 (최고 ep5) 1m17s/epoch, 이 run 최대 남은 10m19s\n"}
+,{"stream_name":"stdout","time":17749.416051142,"data":"  ep17 학습 0.7792 검증 1.2151 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 3m27s\n"}
+,{"stream_name":"stdout","time":17784.637669404,"data":"  ep8 학습 1.0777 검증 1.5868 (최고 ep5) 1m17s/epoch, 이 run 최대 남은 9m01s\n"}
+,{"stream_name":"stdout","time":17821.009741895,"data":"  ep18 학습 0.7308 검증 1.0445 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 2m18s\n"}
+,{"stream_name":"stdout","time":17864.55224359,"data":"  ep9 학습 0.9674 검증 1.0980 (최고 ep5) 1m17s/epoch, 이 run 최대 남은 7m44s\n"}
+,{"stream_name":"stdout","time":17892.609198763,"data":"  ep19 학습 0.7499 검증 1.6753 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 1m09s\n"}
+,{"stream_name":"stdout","time":17945.612666112,"data":"  ep10 학습 0.9862 검증 1.0408 * (최고 ep10) 1m18s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":17964.176327203,"data":"  ep20 학습 0.6927 검증 1.2943 (최고 ep10) 1m09s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":17968.48103189,"data":"  → 시험 lRMSE 1.0724 (같은 시험셋 ① CatBoost 0.8321), 25m32s\n"}
+,{"stream_name":"stdout","time":17968.541137413,"data":"끝 (25m32s)\n"}
+,{"stream_name":"stdout","time":17969.473807913,"data":"[GPU0] 작업 27/133 시작 (경과 4.99h): --task algae --model conn --sizes full --folds 2020 --seeds 1 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":17969.47384516,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2020 --seeds 1 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":17972.538492747,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":17993.291897431,"data":"[algae conn full lr0.0003 fold2020 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":18025.548247068,"data":"  ep11 학습 1.0724 검증 1.0660 (최고 ep10) 1m17s/epoch, 이 run 최대 남은 11m36s\n"}
+,{"stream_name":"stdout","time":18064.772114903,"data":"  ep0 학습 1.2448 검증 0.8006 * (최고 ep0) 1m10s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":18105.496214075,"data":"  ep12 학습 0.9621 검증 1.2946 (최고 ep10) 1m17s/epoch, 이 run 최대 남은 10m19s\n"}
+,{"stream_name":"stdout","time":18135.732867615,"data":"  ep1 학습 0.6983 검증 1.3842 (최고 ep0) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":18185.599083972,"data":"  ep13 학습 0.8475 검증 1.4031 (최고 ep10) 1m17s/epoch, 이 run 최대 남은 9m01s\n"}
+,{"stream_name":"stdout","time":18208.433332757,"data":"  ep2 학습 0.6441 검증 0.7497 * (최고 ep2) 1m10s/epoch, 이 run 최대 남은 11m41s\n"}
+,{"stream_name":"stdout","time":18265.553891876,"data":"  ep14 학습 0.8061 검증 1.3325 (최고 ep10) 1m17s/epoch, 이 run 최대 남은 7m44s\n"}
+,{"stream_name":"stdout","time":18279.993386966,"data":"  ep3 학습 0.6243 검증 0.8945 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":18345.463076871,"data":"  ep15 학습 0.7760 검증 1.1070 (최고 ep10) 1m17s/epoch, 이 run 최대 남은 6m26s\n"}
+,{"stream_name":"stdout","time":18351.561768405,"data":"  ep4 학습 0.6410 검증 0.8148 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":18423.174223349,"data":"  ep5 학습 0.5971 검증 0.8084 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":18425.338668581,"data":"  ep16 학습 0.8254 검증 1.0797 (최고 ep10) 1m17s/epoch, 이 run 최대 남은 5m09s\n"}
+,{"stream_name":"stdout","time":18494.74976247,"data":"  ep6 학습 0.5885 검증 0.8189 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":18505.010835689,"data":"  ep17 학습 0.7895 검증 1.6288 (최고 ep10) 1m17s/epoch, 이 run 최대 남은 3m52s\n"}
+,{"stream_name":"stdout","time":18566.32571431,"data":"  ep7 학습 0.5428 검증 0.9663 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 5m45s\n"}
+,{"stream_name":"stdout","time":18584.982275308,"data":"  ep18 학습 0.8384 검증 1.2345 (최고 ep10) 1m17s/epoch, 이 run 최대 남은 2m34s\n"}
+,{"stream_name":"stdout","time":18637.929403973,"data":"  ep8 학습 0.5903 검증 0.8498 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 4m36s\n"}
+,{"stream_name":"stdout","time":18664.886531785,"data":"  ep19 학습 0.8542 검증 1.7548 (최고 ep10) 1m17s/epoch, 이 run 최대 남은 1m17s\n"}
+,{"stream_name":"stdout","time":18709.562907996,"data":"  ep9 학습 0.5908 검증 0.9282 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 3m27s\n"}
+,{"stream_name":"stdout","time":18745.987052713,"data":"  ep20 학습 0.8271 검증 0.9133 * (최고 ep20) 1m18s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":18781.134727663,"data":"  ep10 학습 0.5328 검증 0.9933 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 2m18s\n"}
+,{"stream_name":"stdout","time":18825.934129532,"data":"  ep21 학습 0.7119 검증 1.1045 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 11m36s\n"}
+,{"stream_name":"stdout","time":18852.730517765,"data":"  ep11 학습 0.6035 검증 1.1848 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 1m09s\n"}
+,{"stream_name":"stdout","time":18905.832047026,"data":"  ep22 학습 0.7596 검증 1.2317 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 10m19s\n"}
+,{"stream_name":"stdout","time":18924.378477462,"data":"  ep12 학습 0.6515 검증 1.0869 (최고 ep2) 1m09s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":18928.648205648,"data":"  → 시험 lRMSE 0.9210 (같은 시험셋 ① CatBoost 0.8321), 15m56s\n"}
+,{"stream_name":"stdout","time":18928.708767418,"data":"끝 (15m56s)\n"}
+,{"stream_name":"stdout","time":18929.641197645,"data":"[GPU0] 작업 28/133 시작 (경과 5.25h): --task algae --model rewire --sizes full --folds 2020 --seeds 1 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":18929.641249548,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2020 --seeds 1 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":18932.58433911,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":18980.060570608,"data":"[algae rewire full lr0.0003 fold2020 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 47s\n"}
+,{"stream_name":"stdout","time":18985.795990667,"data":"  ep23 학습 0.6774 검증 1.6620 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 9m01s\n"}
+,{"stream_name":"stdout","time":19060.560069853,"data":"  ep0 학습 1.4435 검증 0.8335 * (최고 ep0) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":19065.720593633,"data":"  ep24 학습 0.6528 검증 1.2940 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 7m44s\n"}
+,{"stream_name":"stdout","time":19140.765214326,"data":"  ep1 학습 0.8163 검증 1.1256 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 11m43s\n"}
+,{"stream_name":"stdout","time":19145.623209114,"data":"  ep25 학습 0.6635 검증 2.0134 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 6m26s\n"}
+,{"stream_name":"stdout","time":19221.548428825,"data":"  ep2 학습 0.6719 검증 0.8830 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":19225.69338158,"data":"  ep26 학습 0.6723 검증 1.1372 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 5m09s\n"}
+,{"stream_name":"stdout","time":19302.272978985,"data":"  ep3 학습 0.6853 검증 0.8702 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":19305.683668466,"data":"  ep27 학습 0.6325 검증 1.4589 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 3m52s\n"}
+,{"stream_name":"stdout","time":19383.003153791,"data":"  ep4 학습 0.6653 검증 0.8729 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":19385.797106117,"data":"  ep28 학습 0.6579 검증 1.0674 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 2m34s\n"}
+,{"stream_name":"stdout","time":19463.731513394,"data":"  ep5 학습 0.6508 검증 0.8627 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 6m31s\n"}
+,{"stream_name":"stdout","time":19465.504721399,"data":"  ep29 학습 0.6497 검증 1.3517 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 1m17s\n"}
+,{"stream_name":"stdout","time":19544.493474018,"data":"  ep6 학습 0.6749 검증 0.9163 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 5m12s\n"}
+,{"stream_name":"stdout","time":19545.186165,"data":"  ep30 학습 0.5869 검증 1.1038 (최고 ep20) 1m17s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":19549.366201488,"data":"  → 시험 lRMSE 1.1610 (같은 시험셋 ① CatBoost 0.8321), 42m14s\n"}
+,{"stream_name":"stdout","time":19549.420349522,"data":"끝 (42m14s)\n"}
+,{"stream_name":"stdout","time":19550.35883716,"data":"[GPU1] 작업 29/133 시작 (경과 5.43h): --task algae --model conn --sizes full --folds 2020 --seeds 1 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":19550.35886971,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2020 --seeds 1 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":19553.324831318,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":19574.821278733,"data":"[algae conn full lr0.0001 fold2020 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":19625.408643793,"data":"  ep7 학습 0.6143 검증 0.9678 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 3m54s\n"}
+,{"stream_name":"stdout","time":19645.622626244,"data":"  ep0 학습 0.6995 검증 0.7017 * (최고 ep0) 1m09s/epoch, 이 run 최대 남은 11m37s\n"}
+,{"stream_name":"stdout","time":19706.161758856,"data":"  ep8 학습 0.6381 검증 0.9541 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 2m36s\n"}
+,{"stream_name":"stdout","time":19715.772042062,"data":"  ep1 학습 0.6014 검증 0.7584 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 10m13s\n"}
+,{"stream_name":"stdout","time":19786.691954325,"data":"  ep2 학습 0.5724 검증 0.7406 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 9m06s\n"}
+,{"stream_name":"stdout","time":19786.911038909,"data":"  ep9 학습 0.6099 검증 0.8623 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 1m18s\n"}
+,{"stream_name":"stdout","time":19857.803904939,"data":"  ep3 학습 0.5484 검증 0.8438 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 7m57s\n"}
+,{"stream_name":"stdout","time":19867.979495563,"data":"  ep10 학습 0.5290 검증 0.9624 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":19872.583037367,"data":"  → 시험 lRMSE 1.0917 (같은 시험셋 ① CatBoost 0.8321), 15m39s\n"}
+,{"stream_name":"stdout","time":19872.639882745,"data":"끝 (15m40s)\n"}
+,{"stream_name":"stdout","time":19873.565807994,"data":"[GPU0] 작업 30/133 시작 (경과 5.51h): --task algae --model rewire --sizes full --folds 2020 --seeds 1 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":19873.56587582,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2020 --seeds 1 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":19876.45190105,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":19924.369054522,"data":"[algae rewire full lr0.0001 fold2020 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 48s\n"}
+,{"stream_name":"stdout","time":19928.578950388,"data":"  ep4 학습 0.5428 검증 0.8740 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":19999.364318975,"data":"  ep5 학습 0.5411 검증 0.7453 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 5m41s\n"}
+,{"stream_name":"stdout","time":20004.858588796,"data":"  ep0 학습 0.7346 검증 0.6965 * (최고 ep0) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":20070.204621043,"data":"  ep6 학습 0.5080 검증 0.7786 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 4m33s\n"}
+,{"stream_name":"stdout","time":20085.151250032,"data":"  ep1 학습 0.6111 검증 0.7931 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 11m43s\n"}
+,{"stream_name":"stdout","time":20141.030584891,"data":"  ep7 학습 0.4933 검증 0.8687 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 3m24s\n"}
+,{"stream_name":"stdout","time":20165.937393886,"data":"  ep2 학습 0.5865 검증 0.7146 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":20211.870632767,"data":"  ep8 학습 0.5063 검증 0.9210 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 2m16s\n"}
+,{"stream_name":"stdout","time":20246.685996856,"data":"  ep3 학습 0.5489 검증 0.8612 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":20282.614537666,"data":"  ep9 학습 0.5050 검증 0.8019 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 1m08s\n"}
+,{"stream_name":"stdout","time":20327.440553967,"data":"  ep4 학습 0.5440 검증 0.8054 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":20353.425370133,"data":"  ep10 학습 0.4784 검증 0.8063 (최고 ep0) 1m08s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":20357.650638436,"data":"  → 시험 lRMSE 0.8712 (같은 시험셋 ① CatBoost 0.8321), 13m24s\n"}
+,{"stream_name":"stdout","time":20357.704512575,"data":"끝 (13m24s)\n"}
+,{"stream_name":"stdout","time":20358.591421467,"data":"[GPU1] 작업 31/133 시작 (경과 5.65h): --task algae --model conn --sizes full --folds 2020 --seeds 2 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":20358.591456518,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2020 --seeds 2 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":20361.482133933,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":20382.315800289,"data":"[algae conn full lr0.001 fold2020 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":20408.250076707,"data":"  ep5 학습 0.5423 검증 0.7851 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 6m31s\n"}
+,{"stream_name":"stdout","time":20453.076262349,"data":"  ep0 학습 4.9541 검증 2.7629 * (최고 ep0) 1m09s/epoch, 이 run 최대 남은 11m37s\n"}
+,{"stream_name":"stdout","time":20489.094738686,"data":"  ep6 학습 0.5214 검증 0.8271 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 5m13s\n"}
+,{"stream_name":"stdout","time":20524.433360009,"data":"  ep1 학습 1.4887 검증 1.5692 * (최고 ep1) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":20570.066812858,"data":"  ep7 학습 0.5015 검증 0.9004 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 3m54s\n"}
+,{"stream_name":"stdout","time":20596.372653858,"data":"  ep2 학습 1.0803 검증 1.4197 * (최고 ep2) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":20650.895949229,"data":"  ep8 학습 0.5056 검증 0.8926 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 2m36s\n"}
+,{"stream_name":"stdout","time":20668.252383749,"data":"  ep3 학습 1.0977 검증 1.4089 * (최고 ep3) 1m09s/epoch, 이 run 최대 남은 11m33s\n"}
+,{"stream_name":"stdout","time":20731.704676346,"data":"  ep9 학습 0.4993 검증 0.7895 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 1m18s\n"}
+,{"stream_name":"stdout","time":20740.186286558,"data":"  ep4 학습 0.9805 검증 1.0794 * (최고 ep4) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":20811.125331966,"data":"  ep5 학습 1.0674 검증 1.2680 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":20812.492281155,"data":"  ep10 학습 0.4759 검증 0.8386 (최고 ep0) 1m18s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":20816.751988895,"data":"  → 시험 lRMSE 0.8643 (같은 시험셋 ① CatBoost 0.8321), 15m40s\n"}
+,{"stream_name":"stdout","time":20816.808775128,"data":"끝 (15m40s)\n"}
+,{"stream_name":"stdout","time":20817.726515626,"data":"[GPU0] 작업 32/133 시작 (경과 5.78h): --task algae --model rewire --sizes full --folds 2020 --seeds 2 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":20817.726549541,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2020 --seeds 2 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":20820.56272672,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":20872.293795583,"data":"[algae rewire full lr0.001 fold2020 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 52s\n"}
+,{"stream_name":"stdout","time":20881.908393457,"data":"  ep6 학습 1.1615 검증 1.7869 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 9m05s\n"}
+,{"stream_name":"stdout","time":20952.666420654,"data":"  ep7 학습 0.9443 검증 1.7819 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 7m57s\n"}
+,{"stream_name":"stdout","time":20952.725346893,"data":"  ep0 학습 14.3168 검증 5.8466 * (최고 ep0) 1m19s/epoch, 이 run 최대 남은 13m13s\n"}
+,{"stream_name":"stdout","time":21023.552320426,"data":"  ep8 학습 1.0047 검증 1.6602 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":21034.124438342,"data":"  ep1 학습 3.1357 검증 2.6278 * (최고 ep1) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":21094.315101886,"data":"  ep9 학습 0.8716 검증 1.3432 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 5m41s\n"}
+,{"stream_name":"stdout","time":21115.908656357,"data":"  ep2 학습 1.9925 검증 1.7897 * (최고 ep2) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":21165.042185307,"data":"  ep10 학습 0.8371 검증 1.2275 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 4m32s\n"}
+,{"stream_name":"stdout","time":21196.707624817,"data":"  ep3 학습 1.7251 검증 2.1013 (최고 ep2) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":21235.815587733,"data":"  ep11 학습 0.8525 검증 1.6205 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 3m24s\n"}
+,{"stream_name":"stdout","time":21277.447432502,"data":"  ep4 학습 1.4326 검증 2.3256 (최고 ep2) 1m18s/epoch, 이 run 최대 남은 10m25s\n"}
+,{"stream_name":"stdout","time":21306.581358744,"data":"  ep12 학습 0.8611 검증 1.3915 (최고 ep4) 1m08s/epoch, 이 run 최대 남은 2m16s\n"}
+,{"stream_name":"stdout","time":21358.238871245,"data":"  ep5 학습 1.2379 검증 2.3854 (최고 ep2) 1m18s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":21378.618419459,"data":"  ep13 학습 0.8444 검증 1.0629 * (최고 ep13) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":21440.192449169,"data":"  ep6 학습 1.3928 검증 1.6409 * (최고 ep6) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":21449.442968405,"data":"  ep14 학습 0.7384 검증 1.4224 (최고 ep13) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":21520.991177001,"data":"  ep7 학습 1.8509 검증 3.7637 (최고 ep6) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":21521.631004706,"data":"  ep15 학습 0.7874 검증 1.0296 * (최고 ep15) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":21592.359418623,"data":"  ep16 학습 0.6874 검증 1.0575 (최고 ep15) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":21603.341801531,"data":"  ep8 학습 1.6981 검증 1.4452 * (최고 ep8) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":21663.076400167,"data":"  ep17 학습 0.7086 검증 1.0664 (최고 ep15) 1m08s/epoch, 이 run 최대 남은 9m05s\n"}
+,{"stream_name":"stdout","time":21684.106975045,"data":"  ep9 학습 1.1800 검증 1.6603 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":21733.779072036,"data":"  ep18 학습 0.6543 검증 1.1140 (최고 ep15) 1m08s/epoch, 이 run 최대 남은 7m57s\n"}
+,{"stream_name":"stdout","time":21764.866790265,"data":"  ep10 학습 1.4063 검증 1.9406 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":21804.508887421,"data":"  ep19 학습 0.6351 검증 1.9272 (최고 ep15) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":21845.699697118,"data":"  ep11 학습 1.2415 검증 2.0019 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 9m08s\n"}
+,{"stream_name":"stdout","time":21876.521274477,"data":"  ep20 학습 0.8061 검증 0.9824 * (최고 ep20) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":21926.484068406,"data":"  ep12 학습 1.5309 검증 2.0829 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":21948.411047727,"data":"  ep21 학습 0.6173 검증 0.9481 * (최고 ep21) 1m09s/epoch, 이 run 최대 남은 11m33s\n"}
+,{"stream_name":"stdout","time":22007.209947546,"data":"  ep13 학습 1.3879 검증 2.1129 (최고 ep8) 1m18s/epoch, 이 run 최대 남은 6m31s\n"}
+,{"stream_name":"stdout","time":22020.207005495,"data":"  ep22 학습 0.6168 검증 0.9179 * (최고 ep22) 1m09s/epoch, 이 run 최대 남은 11m33s\n"}
+,{"stream_name":"stdout","time":22089.156419302,"data":"  ep14 학습 1.6699 검증 1.4250 * (최고 ep14) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":22090.974479591,"data":"  ep23 학습 0.5987 검증 1.3267 (최고 ep22) 1m08s/epoch, 이 run 최대 남은 10m13s\n"}
+,{"stream_name":"stdout","time":22161.435851777,"data":"  ep24 학습 0.6772 검증 1.1326 (최고 ep22) 1m08s/epoch, 이 run 최대 남은 9m05s\n"}
+,{"stream_name":"stdout","time":22171.188403686,"data":"  ep15 학습 1.2750 검증 1.3877 * (최고 ep15) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":22233.331316007,"data":"  ep25 학습 0.6347 검증 0.9162 * (최고 ep25) 1m09s/epoch, 이 run 최대 남은 11m33s\n"}
+,{"stream_name":"stdout","time":22252.046829034,"data":"  ep16 학습 1.0042 검증 1.5018 (최고 ep15) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":22304.108231828,"data":"  ep26 학습 0.5750 검증 1.1806 (최고 ep25) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":22332.774396604,"data":"  ep17 학습 0.8331 검증 1.9075 (최고 ep15) 1m18s/epoch, 이 run 최대 남은 10m25s\n"}
+,{"stream_name":"stdout","time":22374.864390381,"data":"  ep27 학습 0.6645 검증 1.2665 (최고 ep25) 1m08s/epoch, 이 run 최대 남은 9m05s\n"}
+,{"stream_name":"stdout","time":22413.547707919,"data":"  ep18 학습 0.8176 검증 1.6008 (최고 ep15) 1m18s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":22445.604694235,"data":"  ep28 학습 0.5961 검증 1.1536 (최고 ep25) 1m08s/epoch, 이 run 최대 남은 7m57s\n"}
+,{"stream_name":"stdout","time":22494.33034919,"data":"  ep19 학습 0.8675 검증 2.8034 (최고 ep15) 1m18s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":22517.582486445,"data":"  ep29 학습 0.5777 검증 0.8471 * (최고 ep29) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":22576.287348131,"data":"  ep20 학습 0.9628 검증 0.9747 * (최고 ep20) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":22588.360493932,"data":"  ep30 학습 0.6888 검증 0.9766 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":22657.099776231,"data":"  ep21 학습 0.6650 검증 1.8058 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":22659.176767505,"data":"  ep31 학습 0.5271 검증 1.1195 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 9m06s\n"}
+,{"stream_name":"stdout","time":22729.583314152,"data":"  ep32 학습 0.5238 검증 1.2345 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 7m57s\n"}
+,{"stream_name":"stdout","time":22737.870182686,"data":"  ep22 학습 0.7575 검증 2.4010 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 10m25s\n"}
+,{"stream_name":"stdout","time":22800.412512603,"data":"  ep33 학습 0.5656 검증 0.9115 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":22818.645958078,"data":"  ep23 학습 0.8294 검증 1.8919 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 9m07s\n"}
+,{"stream_name":"stdout","time":22871.228147444,"data":"  ep34 학습 0.5861 검증 1.5314 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 5m41s\n"}
+,{"stream_name":"stdout","time":22899.520851316,"data":"  ep24 학습 0.9321 검증 1.3193 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":22941.967323367,"data":"  ep35 학습 0.4870 검증 1.2454 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 4m33s\n"}
+,{"stream_name":"stdout","time":22980.381855055,"data":"  ep25 학습 0.7725 검증 1.8503 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 6m31s\n"}
+,{"stream_name":"stdout","time":23012.737068334,"data":"  ep36 학습 0.5110 검증 1.0530 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 3m24s\n"}
+,{"stream_name":"stdout","time":23061.200257255,"data":"  ep26 학습 0.6789 검증 1.4800 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 5m13s\n"}
+,{"stream_name":"stdout","time":23083.512756853,"data":"  ep37 학습 0.5471 검증 0.9727 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 2m16s\n"}
+,{"stream_name":"stdout","time":23141.971430205,"data":"  ep27 학습 0.7789 검증 1.8985 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 3m54s\n"}
+,{"stream_name":"stdout","time":23154.292184258,"data":"  ep38 학습 0.5067 검증 0.9376 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 1m08s\n"}
+,{"stream_name":"stdout","time":23222.781516321,"data":"  ep28 학습 0.6379 검증 1.9140 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 2m36s\n"}
+,{"stream_name":"stdout","time":23225.117185109,"data":"  ep39 학습 0.4581 검증 1.2463 (최고 ep29) 1m08s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":23228.954437917,"data":"  → 시험 lRMSE 1.1817 (같은 시험셋 ① CatBoost 0.8321), 47m47s\n"}
+,{"stream_name":"stdout","time":23229.012789208,"data":"끝 (47m47s)\n"}
+,{"stream_name":"stdout","time":23229.929792328,"data":"[GPU1] 작업 33/133 시작 (경과 6.45h): --task algae --model conn --sizes full --folds 2020 --seeds 2 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":23229.929825195,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2020 --seeds 2 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":23232.824392376,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":23254.03617767,"data":"[algae conn full lr0.0003 fold2020 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":23303.624637025,"data":"  ep29 학습 0.5073 검증 1.5732 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 1m18s\n"}
+,{"stream_name":"stdout","time":23324.776449458,"data":"  ep0 학습 1.0827 검증 1.0481 * (최고 ep0) 1m09s/epoch, 이 run 최대 남은 11m36s\n"}
+,{"stream_name":"stdout","time":23384.401496293,"data":"  ep30 학습 0.6764 검증 1.5389 (최고 ep20) 1m18s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":23388.872082491,"data":"  → 시험 lRMSE 1.2344 (같은 시험셋 ① CatBoost 0.8321), 42m48s\n"}
+,{"stream_name":"stdout","time":23388.935085625,"data":"끝 (42m48s)\n"}
+,{"stream_name":"stdout","time":23389.87735586,"data":"[GPU0] 작업 34/133 시작 (경과 6.49h): --task algae --model rewire --sizes full --folds 2020 --seeds 2 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":23389.877406596,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2020 --seeds 2 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":23392.886950547,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":23396.256447776,"data":"  ep1 학습 0.7667 검증 0.9153 * (최고 ep1) 1m09s/epoch, 이 run 최대 남은 11m35s\n"}
+,{"stream_name":"stdout","time":23444.570602711,"data":"[algae rewire full lr0.0003 fold2020 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 52s\n"}
+,{"stream_name":"stdout","time":23467.086623407,"data":"  ep2 학습 0.7054 검증 0.9412 (최고 ep1) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":23525.112393976,"data":"  ep0 학습 2.0469 검증 1.3987 * (최고 ep0) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":23539.073128715,"data":"  ep3 학습 0.7067 검증 0.8059 * (최고 ep3) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":23606.507360194,"data":"  ep1 학습 0.8937 검증 0.9289 * (최고 ep1) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":23609.589874936,"data":"  ep4 학습 0.6354 검증 0.8727 (최고 ep3) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":23680.120550518,"data":"  ep5 학습 0.6490 검증 0.8281 (최고 ep3) 1m08s/epoch, 이 run 최대 남은 9m06s\n"}
+,{"stream_name":"stdout","time":23687.294197315,"data":"  ep2 학습 0.7221 검증 1.0071 (최고 ep1) 1m18s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":23750.971869137,"data":"  ep6 학습 0.5669 검증 0.8787 (최고 ep3) 1m08s/epoch, 이 run 최대 남은 7m58s\n"}
+,{"stream_name":"stdout","time":23768.233665364,"data":"  ep3 학습 0.7849 검증 0.9289 (최고 ep1) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":23821.858482374,"data":"  ep7 학습 0.5524 검증 0.8931 (최고 ep3) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":23849.02274176,"data":"  ep4 학습 0.7224 검증 1.2301 (최고 ep1) 1m18s/epoch, 이 run 최대 남은 9m08s\n"}
+,{"stream_name":"stdout","time":23892.622715082,"data":"  ep8 학습 0.6191 검증 0.9528 (최고 ep3) 1m08s/epoch, 이 run 최대 남은 5m41s\n"}
+,{"stream_name":"stdout","time":23931.001701357,"data":"  ep5 학습 0.8075 검증 0.7796 * (최고 ep5) 1m19s/epoch, 이 run 최대 남은 13m14s\n"}
+,{"stream_name":"stdout","time":23963.499442329,"data":"  ep9 학습 0.5442 검증 1.1446 (최고 ep3) 1m08s/epoch, 이 run 최대 남은 4m33s\n"}
+,{"stream_name":"stdout","time":24011.848634614,"data":"  ep6 학습 0.6354 검증 1.3755 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 11m45s\n"}
+,{"stream_name":"stdout","time":24034.384359768,"data":"  ep10 학습 0.5673 검증 1.2341 (최고 ep3) 1m08s/epoch, 이 run 최대 남은 3m25s\n"}
+,{"stream_name":"stdout","time":24092.649071874,"data":"  ep7 학습 0.6307 검증 0.9339 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 10m26s\n"}
+,{"stream_name":"stdout","time":24105.153091812,"data":"  ep11 학습 0.5914 검증 0.8266 (최고 ep3) 1m08s/epoch, 이 run 최대 남은 2m16s\n"}
+,{"stream_name":"stdout","time":24173.453498277,"data":"  ep8 학습 0.6066 검증 1.1928 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 9m08s\n"}
+,{"stream_name":"stdout","time":24177.119564786,"data":"  ep12 학습 0.5163 검증 0.7735 * (최고 ep12) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":24247.697480263,"data":"  ep13 학습 0.5494 검증 0.8757 (최고 ep12) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":24254.261880232,"data":"  ep9 학습 0.6337 검증 1.7330 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 7m49s\n"}
+,{"stream_name":"stdout","time":24318.436839209,"data":"  ep14 학습 0.5621 검증 1.2377 (최고 ep12) 1m08s/epoch, 이 run 최대 남은 9m06s\n"}
+,{"stream_name":"stdout","time":24335.170828995,"data":"  ep10 학습 0.6210 검증 1.1682 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 6m31s\n"}
+,{"stream_name":"stdout","time":24389.25991062,"data":"  ep15 학습 0.5157 검증 1.1572 (최고 ep12) 1m08s/epoch, 이 run 최대 남은 7m58s\n"}
+,{"stream_name":"stdout","time":24415.973437411,"data":"  ep11 학습 0.6000 검증 0.8741 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 5m13s\n"}
+,{"stream_name":"stdout","time":24460.087437247,"data":"  ep16 학습 0.5480 검증 1.1158 (최고 ep12) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":24496.828276455,"data":"  ep12 학습 0.6586 검증 0.9031 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 3m54s\n"}
+,{"stream_name":"stdout","time":24532.086033081,"data":"  ep17 학습 0.5451 검증 0.7594 * (최고 ep17) 1m09s/epoch, 이 run 최대 남은 11m34s\n"}
+,{"stream_name":"stdout","time":24577.605688102,"data":"  ep13 학습 0.5311 검증 1.2150 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 2m36s\n"}
+,{"stream_name":"stdout","time":24602.872956397,"data":"  ep18 학습 0.4769 검증 0.9094 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 10m14s\n"}
+,{"stream_name":"stdout","time":24658.357961727,"data":"  ep14 학습 0.5108 검증 1.0077 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 1m18s\n"}
+,{"stream_name":"stdout","time":24673.682804327,"data":"  ep19 학습 0.5709 검증 0.9687 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 9m06s\n"}
+,{"stream_name":"stdout","time":24739.112101919,"data":"  ep15 학습 0.6166 검증 0.8724 (최고 ep5) 1m18s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":24743.622507757,"data":"  → 시험 lRMSE 1.0224 (같은 시험셋 ① CatBoost 0.8321), 22m30s\n"}
+,{"stream_name":"stdout","time":24743.682627069,"data":"끝 (22m30s)\n"}
+,{"stream_name":"stdout","time":24744.579808124,"data":"  ep20 학습 0.4892 검증 0.8871 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 7m58s\n"}
+,{"stream_name":"stdout","time":24744.610742227,"data":"[GPU0] 작업 35/133 시작 (경과 6.87h): --task algae --model conn --sizes full --folds 2020 --seeds 2 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":24744.610769019,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2020 --seeds 2 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":24747.66140342,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":24768.578286353,"data":"[algae conn full lr0.0001 fold2020 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":24815.58524899,"data":"  ep21 학습 0.4918 검증 1.0759 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 6m49s\n"}
+,{"stream_name":"stdout","time":24840.10838981,"data":"  ep0 학습 0.6999 검증 0.7823 * (최고 ep0) 1m10s/epoch, 이 run 최대 남은 11m44s\n"}
+,{"stream_name":"stdout","time":24886.44980292,"data":"  ep22 학습 0.4728 검증 0.9539 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 5m41s\n"}
+,{"stream_name":"stdout","time":24911.196916454,"data":"  ep1 학습 0.5767 검증 0.8061 (최고 ep0) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":24957.307174073,"data":"  ep23 학습 0.4721 검증 0.8559 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 4m33s\n"}
+,{"stream_name":"stdout","time":24983.963472899,"data":"  ep2 학습 0.5581 검증 0.7637 * (최고 ep2) 1m10s/epoch, 이 run 최대 남은 11m42s\n"}
+,{"stream_name":"stdout","time":25028.174951341,"data":"  ep24 학습 0.4715 검증 0.9045 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 3m25s\n"}
+,{"stream_name":"stdout","time":25056.637876605,"data":"  ep3 학습 0.5473 검증 0.7577 * (최고 ep3) 1m10s/epoch, 이 run 최대 남은 11m41s\n"}
+,{"stream_name":"stdout","time":25099.003700335,"data":"  ep25 학습 0.4411 검증 0.8485 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 2m16s\n"}
+,{"stream_name":"stdout","time":25128.241010569,"data":"  ep4 학습 0.5486 검증 0.7814 (최고 ep3) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":25169.854880658,"data":"  ep26 학습 0.4610 검증 0.8673 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 1m08s\n"}
+,{"stream_name":"stdout","time":25199.814598535,"data":"  ep5 학습 0.5370 검증 0.8190 (최고 ep3) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":25240.685609799,"data":"  ep27 학습 0.4249 검증 0.8814 (최고 ep17) 1m08s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":25244.930952434,"data":"  → 시험 lRMSE 1.0167 (같은 시험셋 ① CatBoost 0.8321), 33m32s\n"}
+,{"stream_name":"stdout","time":25244.989838304,"data":"끝 (33m32s)\n"}
+,{"stream_name":"stdout","time":25245.892920737,"data":"[GPU1] 작업 36/133 시작 (경과 7.01h): --task algae --model rewire --sizes full --folds 2020 --seeds 2 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":25245.892960376,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2020 --seeds 2 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":25248.813561037,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":25271.434802656,"data":"  ep6 학습 0.5000 검증 0.7664 (최고 ep3) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":25300.718363076,"data":"[algae rewire full lr0.0001 fold2020 seed2] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 816 검증 116 시험 124 | cuda | 준비 52s\n"}
+,{"stream_name":"stdout","time":25343.003702743,"data":"  ep7 학습 0.4985 검증 0.7804 (최고 ep3) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":25380.543718708,"data":"  ep0 학습 0.7990 검증 0.9120 * (최고 ep0) 1m18s/epoch, 이 run 최대 남은 13m07s\n"}
+,{"stream_name":"stdout","time":25414.606610719,"data":"  ep8 학습 0.5038 검증 0.8234 (최고 ep3) 1m09s/epoch, 이 run 최대 남은 5m45s\n"}
+,{"stream_name":"stdout","time":25461.147814821,"data":"  ep1 학습 0.6583 검증 0.8918 * (최고 ep1) 1m18s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":25486.382089838,"data":"  ep9 학습 0.5027 검증 0.8962 (최고 ep3) 1m09s/epoch, 이 run 최대 남은 4m36s\n"}
+,{"stream_name":"stdout","time":25542.295140406,"data":"  ep2 학습 0.6054 검증 0.7619 * (최고 ep2) 1m18s/epoch, 이 run 최대 남은 13m06s\n"}
+,{"stream_name":"stdout","time":25558.013239145,"data":"  ep10 학습 0.5127 검증 0.7847 (최고 ep3) 1m09s/epoch, 이 run 최대 남은 3m27s\n"}
+,{"stream_name":"stdout","time":25622.206804692,"data":"  ep3 학습 0.5630 검증 0.7953 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 11m36s\n"}
+,{"stream_name":"stdout","time":25630.919492864,"data":"  ep11 학습 0.4881 검증 0.7458 * (최고 ep11) 1m10s/epoch, 이 run 최대 남은 11m43s\n"}
+,{"stream_name":"stdout","time":25702.139396948,"data":"  ep4 학습 0.5460 검증 0.7848 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 10m19s\n"}
+,{"stream_name":"stdout","time":25702.584902426,"data":"  ep12 학습 0.4734 검증 0.7555 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 10m21s\n"}
+,{"stream_name":"stdout","time":25774.227382608,"data":"  ep13 학습 0.4717 검증 0.7717 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 9m12s\n"}
+,{"stream_name":"stdout","time":25782.256906074,"data":"  ep5 학습 0.5563 검증 0.7854 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 9m01s\n"}
+,{"stream_name":"stdout","time":25845.82091562,"data":"  ep14 학습 0.4801 검증 0.7772 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 8m03s\n"}
+,{"stream_name":"stdout","time":25862.295338588,"data":"  ep6 학습 0.5391 검증 0.9767 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 7m44s\n"}
+,{"stream_name":"stdout","time":25917.398467535,"data":"  ep15 학습 0.4716 검증 1.0274 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 6m54s\n"}
+,{"stream_name":"stdout","time":25942.244685198,"data":"  ep7 학습 0.5518 검증 0.7894 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 6m27s\n"}
+,{"stream_name":"stdout","time":25988.980847965,"data":"  ep16 학습 0.4762 검증 0.8476 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 5m45s\n"}
+,{"stream_name":"stdout","time":26022.195040903,"data":"  ep8 학습 0.5336 검증 0.8373 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 5m09s\n"}
+,{"stream_name":"stdout","time":26060.545048142,"data":"  ep17 학습 0.4539 검증 0.7516 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 4m36s\n"}
+,{"stream_name":"stdout","time":26102.095139612,"data":"  ep9 학습 0.5025 검증 1.1281 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 3m52s\n"}
+,{"stream_name":"stdout","time":26132.142440863,"data":"  ep18 학습 0.4416 검증 0.7648 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 3m27s\n"}
+,{"stream_name":"stdout","time":26181.994778616,"data":"  ep10 학습 0.5000 검증 0.9274 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 2m34s\n"}
+,{"stream_name":"stdout","time":26203.770552118,"data":"  ep19 학습 0.4666 검증 0.7801 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 2m18s\n"}
+,{"stream_name":"stdout","time":26261.932779657,"data":"  ep11 학습 0.4958 검증 0.8182 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 1m17s\n"}
+,{"stream_name":"stdout","time":26275.347078743,"data":"  ep20 학습 0.4403 검증 0.8704 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 1m09s\n"}
+,{"stream_name":"stdout","time":26341.849295771,"data":"  ep12 학습 0.4794 검증 0.8027 (최고 ep2) 1m17s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":26346.203029674,"data":"  → 시험 lRMSE 0.9201 (같은 시험셋 ① CatBoost 0.8321), 18m17s\n"}
+,{"stream_name":"stdout","time":26346.259957954,"data":"끝 (18m17s)\n"}
+,{"stream_name":"stdout","time":26346.885982161,"data":"  ep21 학습 0.4507 검증 0.8141 (최고 ep11) 1m09s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":26347.188424048,"data":"[GPU1] 작업 37/133 시작 (경과 7.31h): --task algae --model conn --sizes full --folds 2021 --seeds 0 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":26347.188461247,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2021 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":26350.148380962,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":26351.444576627,"data":"  → 시험 lRMSE 0.9120 (같은 시험셋 ① CatBoost 0.8321), 26m43s\n"}
+,{"stream_name":"stdout","time":26351.504566328,"data":"끝 (26m43s)\n"}
+,{"stream_name":"stdout","time":26352.639636332,"data":"[GPU0] 작업 38/133 시작 (경과 7.31h): --task algae --model rewire --sizes full --folds 2021 --seeds 0 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":26352.639721307,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2021 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":26356.651715656,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":26372.072173287,"data":"[algae conn full lr0.001 fold2021 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 1,028 검증 124 시험 134 | cuda | 준비 22s\n"}
+,{"stream_name":"stdout","time":26424.039863641,"data":"[algae rewire full lr0.001 fold2021 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 1,028 검증 124 시험 134 | cuda | 준비 67s\n"}
+,{"stream_name":"stdout","time":26460.515231544,"data":"  ep0 학습 5.4125 검증 1.8835 * (최고 ep0) 1m27s/epoch, 이 run 최대 남은 14m33s\n"}
+,{"stream_name":"stdout","time":26524.201736205,"data":"  ep0 학습 15.2931 검증 8.1084 * (최고 ep0) 1m39s/epoch, 이 run 최대 남은 16m31s\n"}
+,{"stream_name":"stdout","time":26549.517235589,"data":"  ep1 학습 1.2816 검증 0.9207 * (최고 ep1) 1m26s/epoch, 이 run 최대 남은 14m29s\n"}
+,{"stream_name":"stdout","time":26625.457612404,"data":"  ep1 학습 2.6551 검증 5.6349 * (최고 ep1) 1m39s/epoch, 이 run 최대 남은 16m32s\n"}
+,{"stream_name":"stdout","time":26638.084574111,"data":"  ep2 학습 1.0342 검증 2.4054 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 12m52s\n"}
+,{"stream_name":"stdout","time":26726.450276071,"data":"  ep3 학습 1.3162 검증 1.6563 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":26727.211148194,"data":"  ep2 학습 3.4181 검증 5.5147 * (최고 ep2) 1m39s/epoch, 이 run 최대 남은 16m32s\n"}
+,{"stream_name":"stdout","time":26815.101960004,"data":"  ep4 학습 1.1478 검증 2.5292 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 10m00s\n"}
+,{"stream_name":"stdout","time":26828.773092125,"data":"  ep3 학습 2.5703 검증 2.1042 * (최고 ep3) 1m39s/epoch, 이 run 최대 남은 16m31s\n"}
+,{"stream_name":"stdout","time":26903.445919741,"data":"  ep5 학습 1.0474 검증 1.2656 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 8m34s\n"}
+,{"stream_name":"stdout","time":26930.436911602,"data":"  ep4 학습 1.7040 검증 1.9591 * (최고 ep4) 1m39s/epoch, 이 run 최대 남은 16m31s\n"}
+,{"stream_name":"stdout","time":26991.776220608,"data":"  ep6 학습 0.9760 검증 2.1305 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 7m09s\n"}
+,{"stream_name":"stdout","time":27031.13891704,"data":"  ep5 학습 1.7999 검증 4.2120 (최고 ep4) 1m38s/epoch, 이 run 최대 남은 14m43s\n"}
+,{"stream_name":"stdout","time":27080.095129886,"data":"  ep7 학습 1.0610 검증 1.8231 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 5m43s\n"}
+,{"stream_name":"stdout","time":27131.818692711,"data":"  ep6 학습 1.7352 검증 2.5908 (최고 ep4) 1m38s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":27168.454384487,"data":"  ep8 학습 1.0578 검증 2.1437 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 4m17s\n"}
+,{"stream_name":"stdout","time":27232.46003605,"data":"  ep7 학습 1.5697 검증 3.0060 (최고 ep4) 1m38s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":27256.782283073,"data":"  ep9 학습 1.0945 검증 1.7054 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 2m51s\n"}
+,{"stream_name":"stdout","time":27333.126970352,"data":"  ep8 학습 1.6498 검증 3.9162 (최고 ep4) 1m38s/epoch, 이 run 최대 남은 9m48s\n"}
+,{"stream_name":"stdout","time":27345.071442437,"data":"  ep10 학습 0.8682 검증 1.8169 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 1m25s\n"}
+,{"stream_name":"stdout","time":27433.291240798,"data":"  ep11 학습 0.9351 검증 1.3923 (최고 ep1) 1m25s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":27433.669806138,"data":"  ep9 학습 1.4301 검증 2.1272 (최고 ep4) 1m38s/epoch, 이 run 최대 남은 8m10s\n"}
+,{"stream_name":"stdout","time":27438.054680964,"data":"  → 시험 lRMSE 1.0660 (같은 시험셋 ① CatBoost 0.7669), 18m07s\n"}
+,{"stream_name":"stdout","time":27438.111373212,"data":"끝 (18m07s)\n"}
+,{"stream_name":"stdout","time":27439.048920348,"data":"[GPU1] 작업 39/133 시작 (경과 7.62h): --task algae --model conn --sizes full --folds 2021 --seeds 0 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":27439.048973333,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2021 --seeds 0 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":27442.018187369,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":27463.236442356,"data":"[algae conn full lr0.0003 fold2021 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 1,028 검증 124 시험 134 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":27535.615692697,"data":"  ep10 학습 1.4857 검증 1.8012 * (최고 ep10) 1m39s/epoch, 이 run 최대 남은 16m33s\n"}
+,{"stream_name":"stdout","time":27551.429557907,"data":"  ep0 학습 1.2236 검증 2.0018 * (최고 ep0) 1m27s/epoch, 이 run 최대 남은 14m31s\n"}
+,{"stream_name":"stdout","time":27636.299619357,"data":"  ep11 학습 1.5131 검증 3.7314 (최고 ep10) 1m38s/epoch, 이 run 최대 남은 14m43s\n"}
+,{"stream_name":"stdout","time":27639.205530441,"data":"  ep1 학습 0.9726 검증 2.1412 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 12m52s\n"}
+,{"stream_name":"stdout","time":27728.623203698,"data":"  ep2 학습 0.8680 검증 1.0337 * (최고 ep2) 1m26s/epoch, 이 run 최대 남은 14m29s\n"}
+,{"stream_name":"stdout","time":27736.96668348,"data":"  ep12 학습 2.1033 검증 3.8086 (최고 ep10) 1m38s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":27818.047483928,"data":"  ep3 학습 0.7085 검증 0.9234 * (최고 ep3) 1m26s/epoch, 이 run 최대 남은 14m29s\n"}
+,{"stream_name":"stdout","time":27837.611462423,"data":"  ep13 학습 1.3958 검증 2.5203 (최고 ep10) 1m38s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":27906.370840333,"data":"  ep4 학습 0.6342 검증 0.9278 (최고 ep3) 1m25s/epoch, 이 run 최대 남은 12m52s\n"}
+,{"stream_name":"stdout","time":27938.219110486,"data":"  ep14 학습 1.1670 검증 3.5516 (최고 ep10) 1m38s/epoch, 이 run 최대 남은 9m48s\n"}
+,{"stream_name":"stdout","time":27994.665953502,"data":"  ep5 학습 0.6519 검증 1.0817 (최고 ep3) 1m25s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":28040.05044952,"data":"  ep15 학습 1.0240 검증 1.5253 * (최고 ep15) 1m39s/epoch, 이 run 최대 남은 16m32s\n"}
+,{"stream_name":"stdout","time":28083.000368513,"data":"  ep6 학습 0.6285 검증 1.0679 (최고 ep3) 1m25s/epoch, 이 run 최대 남은 10m00s\n"}
+,{"stream_name":"stdout","time":28140.770450594,"data":"  ep16 학습 1.2289 검증 2.3303 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 14m43s\n"}
+,{"stream_name":"stdout","time":28171.290000944,"data":"  ep7 학습 0.6466 검증 1.3782 (최고 ep3) 1m25s/epoch, 이 run 최대 남은 8m34s\n"}
+,{"stream_name":"stdout","time":28241.479894421,"data":"  ep17 학습 1.1227 검증 1.9472 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":28259.627400389,"data":"  ep8 학습 0.7002 검증 1.1024 (최고 ep3) 1m25s/epoch, 이 run 최대 남은 7m09s\n"}
+,{"stream_name":"stdout","time":28342.108900791,"data":"  ep18 학습 1.1360 검증 1.6238 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":28348.028757029,"data":"  ep9 학습 0.7221 검증 1.1118 (최고 ep3) 1m25s/epoch, 이 run 최대 남은 5m43s\n"}
+,{"stream_name":"stdout","time":28436.441201902,"data":"  ep10 학습 0.6737 검증 1.0227 (최고 ep3) 1m25s/epoch, 이 run 최대 남은 4m17s\n"}
+,{"stream_name":"stdout","time":28442.71588181,"data":"  ep19 학습 1.1234 검증 2.1452 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 9m48s\n"}
+,{"stream_name":"stdout","time":28525.935716064,"data":"  ep11 학습 0.6746 검증 0.7998 * (최고 ep11) 1m26s/epoch, 이 run 최대 남은 14m29s\n"}
+,{"stream_name":"stdout","time":28543.267710307,"data":"  ep20 학습 1.1348 검증 2.5610 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 8m10s\n"}
+,{"stream_name":"stdout","time":28614.286996067,"data":"  ep12 학습 0.6434 검증 1.0191 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 12m52s\n"}
+,{"stream_name":"stdout","time":28643.907096091,"data":"  ep21 학습 1.2902 검증 3.1380 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 6m32s\n"}
+,{"stream_name":"stdout","time":28702.615991001,"data":"  ep13 학습 0.5860 검증 1.4277 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":28744.575479077,"data":"  ep22 학습 0.8398 검증 1.6852 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 4m54s\n"}
+,{"stream_name":"stdout","time":28790.962234102,"data":"  ep14 학습 0.5762 검증 0.9172 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 10m00s\n"}
+,{"stream_name":"stdout","time":28845.227944332,"data":"  ep23 학습 0.8037 검증 1.6995 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 3m16s\n"}
+,{"stream_name":"stdout","time":28879.377922925,"data":"  ep15 학습 0.6340 검증 1.1476 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 8m35s\n"}
+,{"stream_name":"stdout","time":28945.900408215,"data":"  ep24 학습 0.7602 검증 1.7365 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 1m38s\n"}
+,{"stream_name":"stdout","time":28967.727460284,"data":"  ep16 학습 0.5817 검증 1.0448 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 7m09s\n"}
+,{"stream_name":"stdout","time":29046.563220051,"data":"  ep25 학습 0.8429 검증 1.8834 (최고 ep15) 1m38s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":29051.466377346,"data":"  → 시험 lRMSE 1.3809 (같은 시험셋 ① CatBoost 0.7669), 44m54s\n"}
+,{"stream_name":"stdout","time":29051.521198399,"data":"끝 (44m54s)\n"}
+,{"stream_name":"stdout","time":29052.396416765,"data":"[GPU0] 작업 40/133 시작 (경과 8.06h): --task algae --model rewire --sizes full --folds 2021 --seeds 0 --lrs 3e-4\n"}
+,{"stream_name":"stdout","time":29052.396456291,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2021 --seeds 0 --lrs 3e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":29055.325550901,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":29056.037652668,"data":"  ep17 학습 0.5965 검증 0.8188 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 5m43s\n"}
+,{"stream_name":"stdout","time":29120.906733976,"data":"[algae rewire full lr0.0003 fold2021 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 1,028 검증 124 시험 134 | cuda | 준비 66s\n"}
+,{"stream_name":"stdout","time":29144.479522267,"data":"  ep18 학습 0.5255 검증 1.3394 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 4m17s\n"}
+,{"stream_name":"stdout","time":29221.109985601,"data":"  ep0 학습 2.2926 검증 3.7293 * (최고 ep0) 1m39s/epoch, 이 run 최대 남은 16m31s\n"}
+,{"stream_name":"stdout","time":29232.846029094,"data":"  ep19 학습 0.5653 검증 1.2376 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 2m51s\n"}
+,{"stream_name":"stdout","time":29321.297967314,"data":"  ep20 학습 0.5581 검증 0.8287 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 1m25s\n"}
+,{"stream_name":"stdout","time":29322.30932982,"data":"  ep1 학습 1.1686 검증 2.0310 * (최고 ep1) 1m39s/epoch, 이 run 최대 남은 16m32s\n"}
+,{"stream_name":"stdout","time":29409.755077788,"data":"  ep21 학습 0.5564 검증 1.3172 (최고 ep11) 1m25s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":29414.273405888,"data":"  → 시험 lRMSE 0.8703 (같은 시험셋 ① CatBoost 0.7669), 32m52s\n"}
+,{"stream_name":"stdout","time":29414.330211345,"data":"끝 (32m52s)\n"}
+,{"stream_name":"stdout","time":29415.282377206,"data":"[GPU1] 작업 41/133 시작 (경과 8.17h): --task algae --model conn --sizes full --folds 2021 --seeds 0 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":29415.282416118,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2021 --seeds 0 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":29418.171210775,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":29424.34248814,"data":"  ep2 학습 0.9851 검증 1.2192 * (최고 ep2) 1m39s/epoch, 이 run 최대 남은 16m37s\n"}
+,{"stream_name":"stdout","time":29439.487076247,"data":"[algae conn full lr0.0001 fold2021 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 1,028 검증 124 시험 134 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":29526.362142627,"data":"  ep3 학습 1.0019 검증 2.4784 (최고 ep2) 1m38s/epoch, 이 run 최대 남은 14m42s\n"}
+,{"stream_name":"stdout","time":29527.895815617,"data":"  ep0 학습 0.7062 검증 0.7796 * (최고 ep0) 1m27s/epoch, 이 run 최대 남은 14m33s\n"}
+,{"stream_name":"stdout","time":29615.909076861,"data":"  ep1 학습 0.5965 검증 0.8718 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 12m52s\n"}
+,{"stream_name":"stdout","time":29628.167934605,"data":"  ep4 학습 1.1112 검증 1.2074 * (최고 ep4) 1m39s/epoch, 이 run 최대 남은 16m31s\n"}
+,{"stream_name":"stdout","time":29704.232654392,"data":"  ep2 학습 0.5958 검증 0.8125 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":29729.987340131,"data":"  ep5 학습 0.7389 검증 1.0535 * (최고 ep5) 1m39s/epoch, 이 run 최대 남은 16m32s\n"}
+,{"stream_name":"stdout","time":29792.609869896,"data":"  ep3 학습 0.5690 검증 0.8598 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 10m00s\n"}
+,{"stream_name":"stdout","time":29830.666679337,"data":"  ep6 학습 0.7651 검증 1.2904 (최고 ep5) 1m38s/epoch, 이 run 최대 남은 14m43s\n"}
+,{"stream_name":"stdout","time":29880.978664677,"data":"  ep4 학습 0.5514 검증 0.8189 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 8m35s\n"}
+,{"stream_name":"stdout","time":29931.358153957,"data":"  ep7 학습 0.9173 검증 2.1519 (최고 ep5) 1m38s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":29969.369426841,"data":"  ep5 학습 0.5448 검증 0.7894 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 7m09s\n"}
+,{"stream_name":"stdout","time":30031.969459376,"data":"  ep8 학습 1.0690 검증 1.3591 (최고 ep5) 1m38s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":30057.785858591,"data":"  ep6 학습 0.5570 검증 0.8505 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 5m43s\n"}
+,{"stream_name":"stdout","time":30132.607551925,"data":"  ep9 학습 0.7774 검증 1.5657 (최고 ep5) 1m38s/epoch, 이 run 최대 남은 9m48s\n"}
+,{"stream_name":"stdout","time":30146.206353649,"data":"  ep7 학습 0.5754 검증 0.9060 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 4m17s\n"}
+,{"stream_name":"stdout","time":30234.365671971,"data":"  ep10 학습 0.7406 검증 1.0448 * (최고 ep10) 1m39s/epoch, 이 run 최대 남은 16m32s\n"}
+,{"stream_name":"stdout","time":30234.591132536,"data":"  ep8 학습 0.5258 검증 0.9143 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 2m51s\n"}
+,{"stream_name":"stdout","time":30323.150107001,"data":"  ep9 학습 0.5268 검증 0.8574 (최고 ep0) 1m25s/epoch, 이 run 최대 남은 1m25s\n"}
+,{"stream_name":"stdout","time":30335.360285058,"data":"  ep11 학습 0.6913 검증 1.3320 (최고 ep10) 1m38s/epoch, 이 run 최대 남은 14m43s\n"}
+,{"stream_name":"stdout","time":30412.651263516,"data":"  ep10 학습 0.5190 검증 0.7589 * (최고 ep10) 1m26s/epoch, 이 run 최대 남은 14m29s\n"}
+,{"stream_name":"stdout","time":30436.021250365,"data":"  ep12 학습 0.7337 검증 1.3266 (최고 ep10) 1m38s/epoch, 이 run 최대 남은 13m04s\n"}
+,{"stream_name":"stdout","time":30500.982535494,"data":"  ep11 학습 0.5250 검증 0.9165 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 12m52s\n"}
+,{"stream_name":"stdout","time":30536.638733323,"data":"  ep13 학습 0.6492 검증 1.2524 (최고 ep10) 1m38s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":30589.369121004,"data":"  ep12 학습 0.5095 검증 0.8037 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":30638.372518176,"data":"  ep14 학습 0.6280 검증 0.8448 * (최고 ep14) 1m39s/epoch, 이 run 최대 남은 16m32s\n"}
+,{"stream_name":"stdout","time":30677.7801758,"data":"  ep13 학습 0.4977 검증 0.9042 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 10m00s\n"}
+,{"stream_name":"stdout","time":30739.03845383,"data":"  ep15 학습 0.5536 검증 1.3274 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 14m43s\n"}
+,{"stream_name":"stdout","time":30766.168612975,"data":"  ep14 학습 0.4919 검증 0.9110 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 8m35s\n"}
+,{"stream_name":"stdout","time":30839.717471102,"data":"  ep16 학습 0.6725 검증 1.3466 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 13m05s\n"}
+,{"stream_name":"stdout","time":30854.581101677,"data":"  ep15 학습 0.5146 검증 0.8336 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 7m09s\n"}
+,{"stream_name":"stdout","time":30940.417186934,"data":"  ep17 학습 0.5777 검증 0.9885 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 11m26s\n"}
+,{"stream_name":"stdout","time":30942.949156621,"data":"  ep16 학습 0.4759 검증 0.9880 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 5m43s\n"}
+,{"stream_name":"stdout","time":31030.990645223,"data":"  ep17 학습 0.5002 검증 0.9371 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 4m17s\n"}
+,{"stream_name":"stdout","time":31041.059977374,"data":"  ep18 학습 0.5685 검증 1.1825 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 9m48s\n"}
+,{"stream_name":"stdout","time":31119.374801123,"data":"  ep18 학습 0.4703 검증 1.0805 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 2m51s\n"}
+,{"stream_name":"stdout","time":31141.694854509,"data":"  ep19 학습 0.5287 검증 1.4349 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 8m10s\n"}
+,{"stream_name":"stdout","time":31207.826979563,"data":"  ep19 학습 0.4900 검증 1.0524 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 1m25s\n"}
+,{"stream_name":"stdout","time":31242.316645362,"data":"  ep20 학습 0.5735 검증 1.0555 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 6m32s\n"}
+,{"stream_name":"stdout","time":31296.215911128,"data":"  ep20 학습 0.4897 검증 0.9026 (최고 ep10) 1m25s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":31300.718235832,"data":"  → 시험 lRMSE 0.8121 (같은 시험셋 ① CatBoost 0.7669), 31m22s\n"}
+,{"stream_name":"stdout","time":31300.773961065,"data":"끝 (31m22s)\n"}
+,{"stream_name":"stdout","time":31301.706174896,"data":"[GPU1] 작업 42/133 시작 (경과 8.69h): --task algae --model rewire --sizes full --folds 2021 --seeds 0 --lrs 1e-4\n"}
+,{"stream_name":"stdout","time":31301.706218287,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes full --folds 2021 --seeds 0 --lrs 1e-4 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":31304.673631197,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":31342.989728615,"data":"  ep21 학습 0.5954 검증 1.0190 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 4m54s\n"}
+,{"stream_name":"stdout","time":31369.726716738,"data":"[algae rewire full lr0.0001 fold2021 seed0] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 1,028 검증 124 시험 134 | cuda | 준비 65s\n"}
+,{"stream_name":"stdout","time":31443.675651092,"data":"  ep22 학습 0.4201 검증 1.0417 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 3m16s\n"}
+,{"stream_name":"stdout","time":31469.016277025,"data":"  ep0 학습 0.8510 검증 1.0291 * (최고 ep0) 1m38s/epoch, 이 run 최대 남은 16m22s\n"}
+,{"stream_name":"stdout","time":31544.346717926,"data":"  ep23 학습 0.4111 검증 1.0704 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 1m38s\n"}
+,{"stream_name":"stdout","time":31567.997806484,"data":"  ep1 학습 0.6936 검증 1.3761 (최고 ep0) 1m37s/epoch, 이 run 최대 남은 14m33s\n"}
+,{"stream_name":"stdout","time":31644.994493414,"data":"  ep24 학습 0.5966 검증 1.5097 (최고 ep14) 1m38s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":31649.938237845,"data":"  → 시험 lRMSE 0.9307 (같은 시험셋 ① CatBoost 0.7669), 43m14s\n"}
+,{"stream_name":"stdout","time":31649.994761308,"data":"끝 (43m14s)\n"}
+,{"stream_name":"stdout","time":31650.886982829,"data":"[GPU0] 작업 43/133 시작 (경과 8.79h): --task algae --model conn --sizes full --folds 2021 --seeds 1 --lrs 1e-3\n"}
+,{"stream_name":"stdout","time":31650.887035912,"data":"$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes full --folds 2021 --seeds 1 --lrs 1e-3 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":31653.814544978,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":31668.703534788,"data":"  ep2 학습 0.7189 검증 0.8030 * (최고 ep2) 1m38s/epoch, 이 run 최대 남은 16m22s\n"}
+,{"stream_name":"stdout","time":31675.000274186,"data":"[algae conn full lr0.001 fold2021 seed1] 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 1,028 검증 124 시험 134 | cuda | 준비 21s\n"}
+,{"stream_name":"stdout","time":31764.156649376,"data":"  ep0 학습 6.5831 검증 3.1922 * (최고 ep0) 1m28s/epoch, 이 run 최대 남은 14m40s\n"}
+,{"stream_name":"stdout","time":31768.308450933,"data":"  ep3 학습 0.6575 검증 0.9560 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 14m33s\n"}
+,{"stream_name":"stdout","time":31854.033110216,"data":"  ep1 학습 1.4024 검증 0.9803 * (최고 ep1) 1m27s/epoch, 이 run 최대 남은 14m39s\n"}
+,{"stream_name":"stdout","time":31878.597585493,"data":"  ep4 학습 0.5891 검증 0.8203 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 12m57s\n"}
+,{"stream_name":"stdout","time":31943.321616934,"data":"  ep2 학습 0.9480 검증 1.6751 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 13m00s\n"}
+,{"stream_name":"stdout","time":31978.230983639,"data":"  ep5 학습 0.5499 검증 0.9697 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 11m19s\n"}
+,{"stream_name":"stdout","time":32032.568188566,"data":"  ep3 학습 1.1838 검증 2.4360 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 11m33s\n"}
+,{"stream_name":"stdout","time":32077.855480945,"data":"  ep6 학습 0.5899 검증 0.8685 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 9m42s\n"}
+,{"stream_name":"stdout","time":32121.83069926,"data":"  ep4 학습 0.9352 검증 1.2264 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 10m06s\n"}
+,{"stream_name":"stdout","time":32177.484679368,"data":"  ep7 학습 0.5406 검증 1.2158 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 8m05s\n"}
+,{"stream_name":"stdout","time":32211.071909438,"data":"  ep5 학습 1.0505 검증 1.7524 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 8m40s\n"}
+,{"stream_name":"stdout","time":32277.106130264,"data":"  ep8 학습 0.5914 검증 0.9696 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 6m28s\n"}
+,{"stream_name":"stdout","time":32300.316114701,"data":"  ep6 학습 1.0032 검증 1.6024 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 7m13s\n"}
+,{"stream_name":"stdout","time":32376.723860689,"data":"  ep9 학습 0.5541 검증 0.9569 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 4m51s\n"}
+,{"stream_name":"stdout","time":32389.552674175,"data":"  ep7 학습 1.0532 검증 1.5497 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 5m46s\n"}
+,{"stream_name":"stdout","time":32476.219322547,"data":"  ep10 학습 0.5231 검증 0.8567 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 3m14s\n"}
+,{"stream_name":"stdout","time":32478.797857312,"data":"  ep8 학습 0.8595 검증 2.2456 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 4m20s\n"}
+,{"stream_name":"stdout","time":32567.602640999,"data":"  ep9 학습 1.1103 검증 1.6726 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 2m53s\n"}
+,{"stream_name":"stdout","time":32575.82508834,"data":"  ep11 학습 0.6059 검증 0.8736 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 1m37s\n"}
+,{"stream_name":"stdout","time":32656.881089263,"data":"  ep10 학습 1.1022 검증 1.5380 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 1m26s\n"}
+,{"stream_name":"stdout","time":32675.505976262,"data":"  ep12 학습 0.4934 검증 0.8999 (최고 ep2) 1m37s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":32680.296501399,"data":"  → 시험 lRMSE 0.8706 (같은 시험셋 ① CatBoost 0.7669), 22m55s\n"}
+,{"stream_name":"stdout","time":32680.350624067,"data":"끝 (22m55s)\n"}
+,{"stream_name":"stdout","time":32681.275261092,"data":"[GPU1] 세션 상한 근접, 남은 작업 90개는 다음 커널로\n"}
+,{"stream_name":"stdout","time":32746.105088597,"data":"  ep11 학습 0.8674 검증 2.1356 (최고 ep1) 1m26s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":32750.700184824,"data":"  → 시험 lRMSE 1.1116 (같은 시험셋 ① CatBoost 0.7669), 18m16s\n"}
+,{"stream_name":"stdout","time":32750.754597318,"data":"끝 (18m16s)\n"}
+,{"stream_name":"stdout","time":32751.690994358,"data":"[GPU0] 세션 상한 근접, 남은 작업 90개는 다음 커널로\n"}
+,{"stream_name":"stdout","time":32751.691322059,"data":"끝: 9.09h\n"}
+,{"stream_name":"stderr","time":32754.561819831,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":32754.56184935,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":32755.006745647,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":32755.006772823,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":32758.257573271,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":32759.352925227,"data":"[NbConvertApp] Writing 297110 bytes to __results__.html\n"}
+]

@@ -1,0 +1,7 @@
+# 2026-11-16 어선 전체 회로 시드 0 남은 학습률 1e-4 (fold 2~4)
+--task vessel --model conn --sizes full --folds 2 --seeds 0 --lrs 1e-4 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 2 --seeds 0 --lrs 1e-4 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes full --folds 3 --seeds 0 --lrs 1e-4 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 3 --seeds 0 --lrs 1e-4 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes full --folds 4 --seeds 0 --lrs 1e-4 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 4 --seeds 0 --lrs 1e-4 --max_days 5 --max_days_test 20

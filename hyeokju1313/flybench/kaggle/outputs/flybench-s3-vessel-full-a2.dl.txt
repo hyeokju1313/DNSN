@@ -1,0 +1,22 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.3), please consider upgrading to the latest version (2.2.5)
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/__pycache__/fblib.cpython-313.pyc
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/__pycache__/kernel_main.cpython-313.pyc
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/__pycache__/tasks.cpython-313.pyc
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/bench_speed.py
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/fblib.py
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/kernel_main.py
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/report.py
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/selftest.py
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/tasks.py
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/flybench/train.py
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/env.txt
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/gpu0.log
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/gpu1.log
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/nvidia_smi_trace.csv
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/results/vessel/days5_test20/conn/full/lr0.0003/fold3_seed0.json
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/results/vessel/days5_test20/conn/full/lr0.0003/fold3_seed0_pred.npz
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/results/vessel/days5_test20/conn/full/lr0.0003/fold4_seed0.ckpt.pt
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/results/vessel/days5_test20/rewire/full/lr0.0003/fold2_seed0.json
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/results/vessel/days5_test20/rewire/full/lr0.0003/fold2_seed0_pred.npz
+Output file downloaded to outputs/flybench-s3-vessel-full-a2/out/results/vessel/days5_test20/rewire/full/lr0.0003/fold3_seed0.ckpt.pt
+Kernel log downloaded to outputs/flybench-s3-vessel-full-a2/flybench-s3-vessel-full-a2.log 

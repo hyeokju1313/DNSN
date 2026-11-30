@@ -1,0 +1,16 @@
+[1/1] 시작 (경과 0m00s)
+[algae gru_free h32 fold2025 seed0] 파라미터 10,977 {'hidden': 32} | 학습 2,022 검증 149 시험 151 | mps | 준비 0s
+  → 시험 lRMSE 0.6249 (같은 시험셋 ① CatBoost 0.5742), 0m03s
+끝 (0m03s)
+[1/1] 시작 (경과 0m00s)
+[algae gru_match k1500 fold2025 seed0] 파라미터 118,747 {'hidden': 162, 'target_params': 118644} | 학습 2,022 검증 149 시험 151 | mps | 준비 0s
+  → 시험 lRMSE 0.5925 (같은 시험셋 ① CatBoost 0.5742), 0m02s
+끝 (0m02s)
+[1/1] 시작 (경과 0m00s)
+[algae conn k1500 fold2025 seed0] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,022 검증 149 시험 151 | mps | 준비 0s
+  → 시험 lRMSE 0.6030 (같은 시험셋 ① CatBoost 0.5742), 0m03s
+끝 (0m03s)
+[1/1] 시작 (경과 0m00s)
+[algae rewire k1500 fold2025 seed0] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,022 검증 149 시험 151 | mps | 준비 0s
+  → 시험 lRMSE 0.5943 (같은 시험셋 ① CatBoost 0.5742), 0m03s
+끝 (0m03s)

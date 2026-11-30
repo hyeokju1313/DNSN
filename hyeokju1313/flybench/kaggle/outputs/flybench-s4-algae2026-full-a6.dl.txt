@@ -1,0 +1,273 @@
+Downloading fblib.cpython-313.pyc to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/__pycache__
+  0%|          | 0.00/22.8k [00:00<?, ?B/s]100%|██████████| 22.8k/22.8k [00:00<00:00, 1.12MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/__pycache__/fblib.cpython-313.pyc
+Downloading kernel_main.cpython-313.pyc to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/__pycache__
+  0%|          | 0.00/13.8k [00:00<?, ?B/s]100%|██████████| 13.8k/13.8k [00:00<00:00, 1.79MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/__pycache__/kernel_main.cpython-313.pyc
+Downloading tasks.cpython-313.pyc to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/__pycache__
+  0%|          | 0.00/15.5k [00:00<?, ?B/s]100%|██████████| 15.5k/15.5k [00:00<00:00, 2.74MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/__pycache__/tasks.cpython-313.pyc
+Downloading bench_speed.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench
+  0%|          | 0.00/2.84k [00:00<?, ?B/s]100%|██████████| 2.84k/2.84k [00:00<00:00, 6.68MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/bench_speed.py
+Downloading fblib.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench
+  0%|          | 0.00/12.9k [00:00<?, ?B/s]100%|██████████| 12.9k/12.9k [00:00<00:00, 704kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/fblib.py
+Downloading kernel_main.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench
+  0%|          | 0.00/8.59k [00:00<?, ?B/s]100%|██████████| 8.59k/8.59k [00:00<00:00, 13.1MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/kernel_main.py
+Downloading report.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench
+  0%|          | 0.00/9.14k [00:00<?, ?B/s]100%|██████████| 9.14k/9.14k [00:00<00:00, 15.2MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/report.py
+Downloading selftest.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench
+  0%|          | 0.00/2.86k [00:00<?, ?B/s]100%|██████████| 2.86k/2.86k [00:00<00:00, 5.69MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/selftest.py
+Downloading tasks.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench
+  0%|          | 0.00/7.15k [00:00<?, ?B/s]100%|██████████| 7.15k/7.15k [00:00<00:00, 12.6MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/tasks.py
+Downloading train.py to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench
+  0%|          | 0.00/11.2k [00:00<?, ?B/s]100%|██████████| 11.2k/11.2k [00:00<00:00, 7.30MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench/train.py
+Downloading env.txt to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out
+  0%|          | 0.00/2.96k [00:00<?, ?B/s]100%|██████████| 2.96k/2.96k [00:00<00:00, 5.24MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/env.txt
+Downloading gpu0.log to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out
+  0%|          | 0.00/32.4k [00:00<?, ?B/s]100%|██████████| 32.4k/32.4k [00:00<00:00, 1.13MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/gpu0.log
+Downloading gpu1.log to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out
+  0%|          | 0.00/25.6k [00:00<?, ?B/s]100%|██████████| 25.6k/25.6k [00:00<00:00, 3.75MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/gpu1.log
+Downloading nvidia_smi_trace.csv to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out
+  0%|          | 0.00/133k [00:00<?, ?B/s]100%|██████████| 133k/133k [00:00<00:00, 434kB/s]100%|██████████| 133k/133k [00:00<00:00, 433kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/nvidia_smi_trace.csv
+Downloading fold2026_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001
+  0%|          | 0.00/3.44k [00:00<?, ?B/s]100%|██████████| 3.44k/3.44k [00:00<00:00, 4.67MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001/fold2026_seed0.json
+Downloading fold2026_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 2.31MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001/fold2026_seed0_pred.npz
+Downloading fold2026_seed1.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001
+  0%|          | 0.00/2.96k [00:00<?, ?B/s]100%|██████████| 2.96k/2.96k [00:00<00:00, 4.50MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001/fold2026_seed1.json
+Downloading fold2026_seed1_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 2.36MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001/fold2026_seed1_pred.npz
+Downloading fold2026_seed2.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001
+  0%|          | 0.00/3.07k [00:00<?, ?B/s]100%|██████████| 3.07k/3.07k [00:00<00:00, 5.42MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001/fold2026_seed2.json
+Downloading fold2026_seed2_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 2.25MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0001/fold2026_seed2_pred.npz
+Downloading fold2026_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003
+  0%|          | 0.00/3.08k [00:00<?, ?B/s]100%|██████████| 3.08k/3.08k [00:00<00:00, 1.96MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003/fold2026_seed0.json
+Downloading fold2026_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 4.52MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003/fold2026_seed0_pred.npz
+Downloading fold2026_seed1.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003
+  0%|          | 0.00/4.55k [00:00<?, ?B/s]100%|██████████| 4.55k/4.55k [00:00<00:00, 8.54MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003/fold2026_seed1.json
+Downloading fold2026_seed1_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 4.00MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003/fold2026_seed1_pred.npz
+Downloading fold2026_seed2.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003
+  0%|          | 0.00/3.44k [00:00<?, ?B/s]100%|██████████| 3.44k/3.44k [00:00<00:00, 5.73MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003/fold2026_seed2.json
+Downloading fold2026_seed2_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 2.28MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.0003/fold2026_seed2_pred.npz
+Downloading fold2026_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001
+  0%|          | 0.00/2.58k [00:00<?, ?B/s]100%|██████████| 2.58k/2.58k [00:00<00:00, 20.2MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001/fold2026_seed0.json
+Downloading fold2026_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 2.00MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001/fold2026_seed0_pred.npz
+Downloading fold2026_seed1.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001
+  0%|          | 0.00/2.83k [00:00<?, ?B/s]100%|██████████| 2.83k/2.83k [00:00<00:00, 6.37MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001/fold2026_seed1.json
+Downloading fold2026_seed1_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 1.40MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001/fold2026_seed1_pred.npz
+Downloading fold2026_seed2.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001
+  0%|          | 0.00/6.88k [00:00<?, ?B/s]100%|██████████| 6.88k/6.88k [00:00<00:00, 10.5MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001/fold2026_seed2.json
+Downloading fold2026_seed2_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 2.58MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/conn/full/lr0.001/fold2026_seed2_pred.npz
+Downloading fold2026_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001
+  0%|          | 0.00/2.58k [00:00<?, ?B/s]100%|██████████| 2.58k/2.58k [00:00<00:00, 18.6MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001/fold2026_seed0.json
+Downloading fold2026_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 830kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001/fold2026_seed0_pred.npz
+Downloading fold2026_seed1.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001
+  0%|          | 0.00/2.57k [00:00<?, ?B/s]100%|██████████| 2.57k/2.57k [00:00<00:00, 5.57MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001/fold2026_seed1.json
+Downloading fold2026_seed1_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 1.75MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001/fold2026_seed1_pred.npz
+Downloading fold2026_seed2.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001
+  0%|          | 0.00/3.56k [00:00<?, ?B/s]100%|██████████| 3.56k/3.56k [00:00<00:00, 1.64MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001/fold2026_seed2.json
+Downloading fold2026_seed2_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 1.42MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0001/fold2026_seed2_pred.npz
+Downloading fold2026_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003
+  0%|          | 0.00/3.07k [00:00<?, ?B/s]100%|██████████| 3.07k/3.07k [00:00<00:00, 3.33MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003/fold2026_seed0.json
+Downloading fold2026_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 2.26MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003/fold2026_seed0_pred.npz
+Downloading fold2026_seed1.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003
+  0%|          | 0.00/2.46k [00:00<?, ?B/s]100%|██████████| 2.46k/2.46k [00:00<00:00, 4.20MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003/fold2026_seed1.json
+Downloading fold2026_seed1_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 2.59MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003/fold2026_seed1_pred.npz
+Downloading fold2026_seed2.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003
+  0%|          | 0.00/2.95k [00:00<?, ?B/s]100%|██████████| 2.95k/2.95k [00:00<00:00, 5.69MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003/fold2026_seed2.json
+Downloading fold2026_seed2_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 1.88MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.0003/fold2026_seed2_pred.npz
+Downloading fold2026_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001
+  0%|          | 0.00/2.45k [00:00<?, ?B/s]100%|██████████| 2.45k/2.45k [00:00<00:00, 4.31MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001/fold2026_seed0.json
+Downloading fold2026_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 7.80MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001/fold2026_seed0_pred.npz
+Downloading fold2026_seed1.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001
+  0%|          | 0.00/2.95k [00:00<?, ?B/s]100%|██████████| 2.95k/2.95k [00:00<00:00, 6.49MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001/fold2026_seed1.json
+Downloading fold2026_seed1_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 2.98MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001/fold2026_seed1_pred.npz
+Downloading fold2026_seed2.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001
+  0%|          | 0.00/2.33k [00:00<?, ?B/s]100%|██████████| 2.33k/2.33k [00:00<00:00, 4.26MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001/fold2026_seed2.json
+Downloading fold2026_seed2_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 1.74MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/gru_match/full/lr0.001/fold2026_seed2_pred.npz
+Downloading fold2026_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001
+  0%|          | 0.00/3.08k [00:00<?, ?B/s]100%|██████████| 3.08k/3.08k [00:00<00:00, 6.42MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001/fold2026_seed0.json
+Downloading fold2026_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 2.13MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001/fold2026_seed0_pred.npz
+Downloading fold2026_seed1.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001
+  0%|          | 0.00/3.57k [00:00<?, ?B/s]100%|██████████| 3.57k/3.57k [00:00<00:00, 5.33MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001/fold2026_seed1.json
+Downloading fold2026_seed1_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 582kB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001/fold2026_seed1_pred.npz
+Downloading fold2026_seed2.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001
+  0%|          | 0.00/2.35k [00:00<?, ?B/s]100%|██████████| 2.35k/2.35k [00:00<00:00, 4.97MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001/fold2026_seed2.json
+Downloading fold2026_seed2_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 2.35MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0001/fold2026_seed2_pred.npz
+Downloading fold2026_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003
+  0%|          | 0.00/4.55k [00:00<?, ?B/s]100%|██████████| 4.55k/4.55k [00:00<00:00, 3.63MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003/fold2026_seed0.json
+Downloading fold2026_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 2.26MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003/fold2026_seed0_pred.npz
+Downloading fold2026_seed1.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003
+  0%|          | 0.00/4.55k [00:00<?, ?B/s]100%|██████████| 4.55k/4.55k [00:00<00:00, 7.43MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003/fold2026_seed1.json
+Downloading fold2026_seed1_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 7.76MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003/fold2026_seed1_pred.npz
+Downloading fold2026_seed2.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003
+  0%|          | 0.00/3.20k [00:00<?, ?B/s]100%|██████████| 3.20k/3.20k [00:00<00:00, 6.42MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003/fold2026_seed2.json
+Downloading fold2026_seed2_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 1.34MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.0003/fold2026_seed2_pred.npz
+Downloading fold2026_seed0.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001
+  0%|          | 0.00/5.90k [00:00<?, ?B/s]100%|██████████| 5.90k/5.90k [00:00<00:00, 9.90MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001/fold2026_seed0.json
+Downloading fold2026_seed0_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 2.25MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001/fold2026_seed0_pred.npz
+Downloading fold2026_seed1.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001
+  0%|          | 0.00/4.79k [00:00<?, ?B/s]100%|██████████| 4.79k/4.79k [00:00<00:00, 8.33MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001/fold2026_seed1.json
+Downloading fold2026_seed1_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001
+  0%|          | 0.00/1.07k [00:00<?, ?B/s]100%|██████████| 1.07k/1.07k [00:00<00:00, 2.55MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001/fold2026_seed1_pred.npz
+Downloading fold2026_seed2.json to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001
+  0%|          | 0.00/2.34k [00:00<?, ?B/s]100%|██████████| 2.34k/2.34k [00:00<00:00, 5.12MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001/fold2026_seed2.json
+Downloading fold2026_seed2_pred.npz to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001
+  0%|          | 0.00/1.08k [00:00<?, ?B/s]100%|██████████| 1.08k/1.08k [00:00<00:00, 10.3MB/s]
+
+Output file downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/out/results/algae/y2026/rewire/full/lr0.001/fold2026_seed2_pred.npz
+Kernel log downloaded to /Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/kaggle/outputs/flybench-s4-algae2026-full-a6/flybench-s4-algae2026-full-a6.log 

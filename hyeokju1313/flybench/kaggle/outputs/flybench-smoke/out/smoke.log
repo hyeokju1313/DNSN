@@ -1,0 +1,195 @@
+
+$ /usr/bin/python3 -W ignore selftest.py --device cuda
+[cuda] θ 기울기 밀집 행렬곱 경로: 밀집 계산과 최대 차이 7.45e-09 통과
+[cuda] θ 기울기 연결 묶음 경로: 밀집 계산과 최대 차이 7.45e-09 통과
+재배선: 들어오는 연결 수 유지 True, 중복 연결 없음 True, 원래와 같은 연결 비율 0.001
+k1500 입력 42 출력 4: 커넥톰 111,747 ↔ GRU 은닉 172 = 112,148
+k1500 입력 80 출력 1: 커넥톰 118,644 ↔ GRU 은닉 162 = 118,747
+
+$ /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 3 --cases gru_free:h256,gru_match:k1500,conn:k1500,gru_match:k10000,conn:k10000,rewire:k10000,gru_match:full
+vessel gru_free:h256 파라미터 231,428 {'hidden': 256} | cuda 배치 128×24 | 0.005s/배치 | 메모리 0.08GB | 생성 1s
+vessel gru_match:k1500 파라미터 112,148 {'hidden': 172, 'target_params': 111747} | cuda 배치 128×24 | 0.007s/배치 | 메모리 0.09GB | 생성 0s
+vessel conn:k1500 파라미터 111,747 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | cuda 배치 128×24 | 0.058s/배치 | 메모리 0.11GB | 생성 0s
+vessel gru_match:k10000 파라미터 1,720,639 {'hidden': 735, 'target_params': 1719411} | cuda 배치 128×24 | 0.018s/배치 | 메모리 0.18GB | 생성 10s
+vessel conn:k10000 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | cuda 배치 128×24 | 0.632s/배치 | 메모리 1.00GB | 생성 1s
+vessel rewire:k10000 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | cuda 배치 128×24 | 0.641s/배치 | 메모리 1.00GB | 생성 3s
+vessel gru_match:full 파라미터 26,920,519 {'hidden': 2973, 'target_params': 26917448} | cuda 배치 128×24 | 0.159s/배치 | 메모리 1.02GB | 생성 24s
+
+$ /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 2 --batch 32 --cases conn:full
+vessel conn:full 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 32×24 | 7.346s/배치 | 메모리 3.95GB | 생성 20s
+
+$ /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 2 --batch 64 --cases conn:full
+vessel conn:full 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 64×24 | 16.923s/배치 | 메모리 5.18GB | 생성 19s
+
+$ /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 2 --batch 128 --cases conn:full
+vessel conn:full 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 128×24 | 36.435s/배치 | 메모리 7.62GB | 생성 19s
+
+$ /usr/bin/python3 -W ignore -u bench_speed.py --task algae --device cuda --reps 3 --cases conn:k1500,conn:k10000,gru_match:full,conn:full
+algae conn:k1500 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | cuda 배치 64×8 | 0.014s/배치 | 메모리 0.04GB | 생성 0s
+algae conn:k10000 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | cuda 배치 64×8 | 0.108s/배치 | 메모리 0.60GB | 생성 1s
+algae gru_match:full 파라미터 27,668,061 {'hidden': 2996, 'target_params': 27676991} | cuda 배치 64×8 | 0.036s/배치 | 메모리 0.66GB | 생성 1s
+algae conn:full 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 64×8 | 5.290s/배치 | 메모리 3.68GB | 생성 19s
+
+$ /usr/bin/python3 -W ignore -u train.py --task algae --model gru_free --sizes h32 --folds 2025 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results_smoke
+[1/1] 시작 (경과 0m00s)
+[algae gru_free h32 lr0.001 fold2025 seed0] 파라미터 10,977 {'hidden': 32} | 학습 2,022 검증 149 시험 151 | cuda | 준비 0s
+  ep0 학습 0.7509 검증 0.4483 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m11s
+  ep1 학습 0.6196 검증 0.4344 * (최고 ep1) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5881 검증 0.4200 * (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep3 학습 0.5642 검증 0.4203 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5521 검증 0.4395 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5360 검증 0.4442 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5225 검증 0.4580 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.5129 검증 0.4608 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.4997 검증 0.4651 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.4869 검증 0.4646 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep10 학습 0.4727 검증 0.5028 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep11 학습 0.4657 검증 0.4870 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.4536 검증 0.5091 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.4443 검증 0.5075 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.4288 검증 0.5414 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.4182 검증 0.5491 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.4070 검증 0.5739 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.3943 검증 0.5530 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.3830 검증 0.5771 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.3688 검증 0.5819 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.3590 검증 0.6209 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep21 학습 0.3467 검증 0.6186 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep22 학습 0.3353 검증 0.6074 (최고 ep2) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.6249 (같은 시험셋 ① CatBoost 0.5742), 0m03s
+끝 (0m03s)
+
+$ /usr/bin/python3 -W ignore -u train.py --task algae --model gru_match --sizes k1500 --folds 2025 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results_smoke
+[1/1] 시작 (경과 0m00s)
+[algae gru_match k1500 lr0.001 fold2025 seed0] 파라미터 118,747 {'hidden': 162, 'target_params': 118644} | 학습 2,022 검증 149 시험 151 | cuda | 준비 0s
+  ep0 학습 0.6751 검증 0.4074 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m08s
+  ep1 학습 0.6015 검증 0.4920 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep2 학습 0.5838 검증 0.4251 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep3 학습 0.5595 검증 0.4345 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep4 학습 0.5421 검증 0.4825 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep5 학습 0.5255 검증 0.4473 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep6 학습 0.5069 검증 0.5436 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep7 학습 0.4979 검증 0.5024 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep8 학습 0.4713 검증 0.4995 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep9 학습 0.4597 검증 0.5440 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep10 학습 0.4380 검증 0.5545 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep11 학습 0.4220 검증 0.5974 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep12 학습 0.4050 검증 0.5251 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep13 학습 0.3981 검증 0.5546 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep14 학습 0.3611 검증 0.5537 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep15 학습 0.3403 검증 0.5824 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep16 학습 0.3134 검증 0.6052 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep17 학습 0.3025 검증 0.6378 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.2775 검증 0.6140 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.2595 검증 0.5801 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.2393 검증 0.6787 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.5925 (같은 시험셋 ① CatBoost 0.5742), 0m03s
+끝 (0m03s)
+
+$ /usr/bin/python3 -W ignore -u train.py --task algae --model conn --sizes k1500 --folds 2025 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results_smoke
+[1/1] 시작 (경과 0m00s)
+[algae conn k1500 lr0.001 fold2025 seed0] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,022 검증 149 시험 151 | cuda | 준비 0s
+  ep0 학습 0.6745 검증 0.4057 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m17s
+  ep1 학습 0.6143 검증 0.4952 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m05s
+  ep2 학습 0.6072 검증 0.4239 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m05s
+  ep3 학습 0.5956 검증 0.4304 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep4 학습 0.5930 검증 0.4462 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep5 학습 0.5818 검증 0.4345 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep6 학습 0.5748 검증 0.4693 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep7 학습 0.5736 검증 0.4418 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep8 학습 0.5613 검증 0.4400 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep9 학습 0.5566 검증 0.4523 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep10 학습 0.5412 검증 0.5057 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep11 학습 0.5396 검증 0.4675 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep12 학습 0.5277 검증 0.4712 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep13 학습 0.5206 검증 0.4896 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep14 학습 0.5030 검증 0.4976 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.4988 검증 0.4915 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.4861 검증 0.5043 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.4790 검증 0.5156 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.4668 검증 0.5066 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.4555 검증 0.5274 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.4416 검증 0.5593 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.6030 (같은 시험셋 ① CatBoost 0.5742), 0m08s
+끝 (0m08s)
+
+$ /usr/bin/python3 -W ignore -u train.py --task algae --model rewire --sizes k1500 --folds 2025 --seeds 0 --lrs 1e-3 --out /kaggle/working/out/results_smoke
+[1/1] 시작 (경과 0m00s)
+[algae rewire k1500 lr0.001 fold2025 seed0] 파라미터 118,644 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | 학습 2,022 검증 149 시험 151 | cuda | 준비 0s
+  ep0 학습 0.6723 검증 0.4204 * (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m17s
+  ep1 학습 0.6160 검증 0.4746 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m05s
+  ep2 학습 0.6092 검증 0.4476 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m05s
+  ep3 학습 0.5975 검증 0.4295 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep4 학습 0.5894 검증 0.4829 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep5 학습 0.5778 검증 0.4509 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep6 학습 0.5659 검증 0.4799 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m04s
+  ep7 학습 0.5654 검증 0.4470 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep8 학습 0.5481 검증 0.4536 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep9 학습 0.5427 검증 0.4668 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep10 학습 0.5278 검증 0.4978 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m03s
+  ep11 학습 0.5202 검증 0.5133 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep12 학습 0.5080 검증 0.5015 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep13 학습 0.5027 검증 0.5000 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m02s
+  ep14 학습 0.4862 검증 0.5136 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep15 학습 0.4785 검증 0.4924 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep16 학습 0.4609 검증 0.5000 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m01s
+  ep17 학습 0.4546 검증 0.5274 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep18 학습 0.4375 검증 0.5064 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep19 학습 0.4233 검증 0.5318 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  ep20 학습 0.4104 검증 0.5742 (최고 ep0) 0m00s/epoch, 이 run 최대 남은 0m00s
+  → 시험 lRMSE 0.5943 (같은 시험셋 ① CatBoost 0.5742), 0m08s
+끝 (0m08s)
+
+$ /usr/bin/python3 -W ignore -u train.py --task vessel --model gru_match --sizes k10000 --folds 0 --seeds 0 --lrs 1e-3 --max_days 5 --max_days_test 20 --max_epochs 2 --out /kaggle/working/out/results_smoke
+[1/1] 시작 (경과 0m00s)
+[vessel gru_match k10000 lr0.001 fold0 seed0] 파라미터 1,720,639 {'hidden': 735, 'target_params': 1719411} | 학습 24,734 검증 2,712 시험 24,490 | cuda | 준비 4s
+    ep0 배치 38/194 손실 1.0969 41.17배치/s 이 epoch 남은 0m03s
+    ep0 배치 76/194 손실 1.0740 53.84배치/s 이 epoch 남은 0m02s
+    ep0 배치 114/194 손실 1.0644 59.86배치/s 이 epoch 남은 0m01s
+    ep0 배치 152/194 손실 1.0577 63.47배치/s 이 epoch 남은 0m00s
+    ep0 배치 190/194 손실 1.0533 65.79배치/s 이 epoch 남은 0m00s
+  ep0 학습 1.0528 검증 1.0284 * (최고 ep0) 0m03s/epoch, 이 run 최대 남은 0m03s
+    ep1 배치 38/194 손실 1.0367 78.31배치/s 이 epoch 남은 0m01s
+    ep1 배치 76/194 손실 1.0279 77.50배치/s 이 epoch 남은 0m01s
+    ep1 배치 114/194 손실 1.0207 77.34배치/s 이 epoch 남은 0m01s
+    ep1 배치 152/194 손실 1.0195 77.08배치/s 이 epoch 남은 0m00s
+    ep1 배치 190/194 손실 1.0161 77.02배치/s 이 epoch 남은 0m00s
+  ep1 학습 1.0158 검증 0.9984 * (최고 ep1) 0m02s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3945 (같은 시험셋 ① CatBoost 0.5412), 0m11s
+끝 (0m11s)
+
+$ /usr/bin/python3 -W ignore -u train.py --task vessel --model conn --sizes k10000 --folds 0 --seeds 0 --lrs 1e-3 --max_days 5 --max_days_test 20 --max_epochs 2 --out /kaggle/working/out/results_smoke
+[1/1] 시작 (경과 0m00s)
+[vessel conn k10000 lr0.001 fold0 seed0] 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 24,734 검증 2,712 시험 24,490 | cuda | 준비 5s
+    ep0 배치 38/194 손실 1.1062 1.46배치/s 이 epoch 남은 1m46s
+    ep0 배치 76/194 손실 1.0814 1.47배치/s 이 epoch 남은 1m20s
+    ep0 배치 114/194 손실 1.0712 1.48배치/s 이 epoch 남은 0m54s
+    ep0 배치 152/194 손실 1.0649 1.49배치/s 이 epoch 남은 0m28s
+    ep0 배치 190/194 손실 1.0615 1.49배치/s 이 epoch 남은 0m02s
+  ep0 학습 1.0612 검증 1.0443 * (최고 ep0) 2m14s/epoch, 이 run 최대 남은 2m14s
+    ep1 배치 38/194 손실 1.0604 1.51배치/s 이 epoch 남은 1m43s
+    ep1 배치 76/194 손실 1.0493 1.50배치/s 이 epoch 남은 1m18s
+    ep1 배치 114/194 손실 1.0427 1.50배치/s 이 epoch 남은 0m53s
+    ep1 배치 152/194 손실 1.0441 1.50배치/s 이 epoch 남은 0m27s
+    ep1 배치 190/194 손실 1.0426 1.50배치/s 이 epoch 남은 0m02s
+  ep1 학습 1.0425 검증 1.0426 * (최고 ep1) 2m13s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3612 (같은 시험셋 ① CatBoost 0.5412), 5m20s
+끝 (5m20s)
+
+$ /usr/bin/python3 -W ignore -u train.py --task vessel --model rewire --sizes k10000 --folds 0 --seeds 0 --lrs 1e-3 --max_days 5 --max_days_test 20 --max_epochs 2 --out /kaggle/working/out/results_smoke
+[1/1] 시작 (경과 0m00s)
+[vessel rewire k10000 lr0.001 fold0 seed0] 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | 학습 24,734 검증 2,712 시험 24,490 | cuda | 준비 8s
+    ep0 배치 38/194 손실 1.1104 1.49배치/s 이 epoch 남은 1m45s
+    ep0 배치 76/194 손실 1.0882 1.47배치/s 이 epoch 남은 1m20s
+    ep0 배치 114/194 손실 1.0790 1.48배치/s 이 epoch 남은 0m53s
+    ep0 배치 152/194 손실 1.0727 1.49배치/s 이 epoch 남은 0m28s
+    ep0 배치 190/194 손실 1.0673 1.49배치/s 이 epoch 남은 0m02s
+  ep0 학습 1.0667 검증 1.0534 * (최고 ep0) 2m14s/epoch, 이 run 최대 남은 2m14s
+    ep1 배치 38/194 손실 1.0638 1.50배치/s 이 epoch 남은 1m43s
+    ep1 배치 76/194 손실 1.0500 1.50배치/s 이 epoch 남은 1m18s
+    ep1 배치 114/194 손실 1.0403 1.50배치/s 이 epoch 남은 0m53s
+    ep1 배치 152/194 손실 1.0391 1.50배치/s 이 epoch 남은 0m27s
+    ep1 배치 190/194 손실 1.0345 1.50배치/s 이 epoch 남은 0m02s
+  ep1 학습 1.0340 검증 1.0304 * (최고 ep1) 2m13s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3521 (같은 시험셋 ① CatBoost 0.5412), 5m23s
+끝 (5m23s)

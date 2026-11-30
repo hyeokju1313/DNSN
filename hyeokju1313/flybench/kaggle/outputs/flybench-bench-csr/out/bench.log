@@ -1,0 +1,19 @@
+
+$ /usr/bin/python3 -W ignore selftest.py --device cuda
+[cuda] θ 기울기 밀집 행렬곱 경로: 밀집 계산과 최대 차이 7.45e-09 통과
+[cuda] θ 기울기 연결 묶음 경로: 밀집 계산과 최대 차이 7.45e-09 통과
+재배선: 들어오는 연결 수 유지 True, 중복 연결 없음 True, 원래와 같은 연결 비율 0.001
+k1500 입력 42 출력 4: 커넥톰 111,747 ↔ GRU 은닉 172 = 112,148
+k1500 입력 80 출력 1: 커넥톰 118,644 ↔ GRU 은닉 162 = 118,747
+
+$ /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 3 --cases conn:k1500,conn:k10000,rewire:k10000
+vessel conn:k1500 파라미터 111,747 {'neurons': 1500, 'edges': 90143, 'input_neurons': 300} | cuda 배치 128×24 | 0.022s/배치 | 메모리 0.10GB | 생성 1s
+vessel conn:k10000 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | cuda 배치 128×24 | 0.241s/배치 | 메모리 0.99GB | 생성 6s
+vessel rewire:k10000 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | cuda 배치 128×24 | 0.242s/배치 | 메모리 0.99GB | 생성 3s
+
+$ /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 2 --batch 128 --cases conn:full
+vessel conn:full 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 128×24 | 29.606s/배치 | 메모리 6.81GB | 생성 32s
+
+$ /usr/bin/python3 -W ignore -u bench_speed.py --task algae --device cuda --reps 3 --cases conn:k10000,conn:full
+algae conn:k10000 파라미터 1,765,408 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | cuda 배치 64×8 | 0.049s/배치 | 메모리 0.58GB | 생성 1s
+algae conn:full 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 64×8 | 4.165s/배치 | 메모리 2.65GB | 생성 20s

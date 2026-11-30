@@ -1,0 +1,163 @@
+{
+ "task": "algae",
+ "model": "rewire_frozen",
+ "size": "k10000",
+ "fold": 2026,
+ "seed": 2,
+ "params": 10001,
+ "info": {
+  "neurons": 10000,
+  "edges": 1575407,
+  "input_neurons": 2000,
+  "readout_only": true
+ },
+ "config": {
+  "wd": 0.0001,
+  "max_epochs": 100,
+  "patience": 10,
+  "max_days": null,
+  "max_days_test": null,
+  "lr": 0.0003,
+  "batch": 64,
+  "T": 8
+ },
+ "n_train": 2310,
+ "n_val": 256,
+ "n_test": 124,
+ "best_epoch": 10,
+ "epochs_run": 21,
+ "val_loss": 0.5913650393486023,
+ "test_loss": 0.608152449131012,
+ "test": {
+  "n": 124,
+  "lRMSE": 0.7798413074188957,
+  "lMAE": 0.5785436020082524,
+  "NSE": 0.1690109709055564,
+  "R2corr": 0.18902300449963752,
+  "F1": 0.8391608391608392
+ },
+ "catboost_test": {
+  "n": 124,
+  "lRMSE": NaN,
+  "lMAE": NaN,
+  "NSE": NaN,
+  "R2corr": NaN,
+  "F1": 0.0
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "train_loss": 0.8212864243622983,
+   "val_loss": 0.6510161757469177
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.6890502953942204,
+   "val_loss": 0.7664566040039062
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6726355752903662,
+   "val_loss": 0.7216780781745911
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.6553305118114917,
+   "val_loss": 0.615135908126831
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.6920879496640457,
+   "val_loss": 0.7724961042404175
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.6567748959833409,
+   "val_loss": 0.7020736932754517
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.6460218181857815,
+   "val_loss": 0.6339578628540039
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.6382088190033323,
+   "val_loss": 0.8300909996032715
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.6553557053530887,
+   "val_loss": 0.6155381202697754
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.6216287417587264,
+   "val_loss": 0.6932930946350098
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.6334065260825219,
+   "val_loss": 0.5913650393486023
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.6189601073017368,
+   "val_loss": 0.6261464357376099
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.5902325670440476,
+   "val_loss": 0.6105585098266602
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.6313883802333435,
+   "val_loss": 0.6013714075088501
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.6063842705833964,
+   "val_loss": 0.6307305097579956
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.6115991110667521,
+   "val_loss": 0.596123218536377
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.5807756568704333,
+   "val_loss": 0.8123487830162048
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.6075667787423897,
+   "val_loss": 0.6086446046829224
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.6014521182099463,
+   "val_loss": 0.6169781684875488
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.6022531244145843,
+   "val_loss": 0.7831072211265564
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.583925398035999,
+   "val_loss": 0.6075384616851807
+  }
+ ],
+ "seconds": 3.4518370628356934,
+ "state_seconds": 2.275885820388794,
+ "peak_mem_gb": 1.203470336,
+ "env": {
+  "python": "3.14.3",
+  "torch": "2.11.0",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "device": "mps"
+ }
+}

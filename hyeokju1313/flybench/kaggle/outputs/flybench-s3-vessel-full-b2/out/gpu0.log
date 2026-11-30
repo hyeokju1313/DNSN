@@ -1,0 +1,48 @@
+
+$ /usr/bin/python3 -W ignore -u train.py --task vessel --model conn --sizes full --folds 4 --seeds 0 --lrs 1e-3 --max_days 5 --max_days_test 20 --out /kaggle/working/out/results
+[1/1] 시작 (경과 0m00s)
+[vessel conn full lr0.001 fold4 seed0] 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 24,745 검증 2,755 시험 23,987 | cuda | 준비 40s
+  체크포인트에서 이어서: epoch 11 배치 120
+    ep11 배치 152/194 손실 1.0025 0.24배치/s 이 epoch 남은 2m55s
+    ep11 배치 190/194 손실 1.0003 0.26배치/s 이 epoch 남은 0m15s
+  ep11 학습 0.9997 검증 0.9926 * (최고 ep11) 5m16s/epoch, 이 run 최대 남은 15m49s
+    ep12 배치 38/194 손실 0.9820 0.27배치/s 이 epoch 남은 9m35s
+    ep12 배치 76/194 손실 0.9989 0.27배치/s 이 epoch 남은 7m16s
+    ep12 배치 114/194 손실 1.0056 0.27배치/s 이 epoch 남은 4m56s
+    ep12 배치 152/194 손실 1.0063 0.27배치/s 이 epoch 남은 2m35s
+    ep12 배치 190/194 손실 1.0030 0.27배치/s 이 epoch 남은 0m14s
+  ep12 학습 1.0023 검증 0.9915 * (최고 ep12) 12m26s/epoch, 이 run 최대 남은 37m18s
+    ep13 배치 38/194 손실 0.9904 0.27배치/s 이 epoch 남은 9m37s
+    ep13 배치 76/194 손실 0.9926 0.27배치/s 이 epoch 남은 7m17s
+    ep13 배치 114/194 손실 0.9973 0.27배치/s 이 epoch 남은 4m57s
+    ep13 배치 152/194 손실 1.0030 0.27배치/s 이 epoch 남은 2m36s
+    ep13 배치 190/194 손실 0.9984 0.27배치/s 이 epoch 남은 0m14s
+  ep13 학습 0.9988 검증 1.0060 (최고 ep12) 12m27s/epoch, 이 run 최대 남은 24m54s
+    ep14 배치 38/194 손실 1.0038 0.27배치/s 이 epoch 남은 9m36s
+    ep14 배치 76/194 손실 0.9940 0.27배치/s 이 epoch 남은 7m18s
+    ep14 배치 114/194 손실 1.0024 0.27배치/s 이 epoch 남은 4m57s
+    ep14 배치 152/194 손실 0.9988 0.27배치/s 이 epoch 남은 2m36s
+    ep14 배치 190/194 손실 1.0024 0.27배치/s 이 epoch 남은 0m14s
+  ep14 학습 1.0015 검증 1.0157 (최고 ep12) 12m27s/epoch, 이 run 최대 남은 12m27s
+    ep15 배치 38/194 손실 1.0043 0.27배치/s 이 epoch 남은 9m39s
+    ep15 배치 76/194 손실 0.9994 0.27배치/s 이 epoch 남은 7m19s
+    ep15 배치 114/194 손실 0.9997 0.27배치/s 이 epoch 남은 4m57s
+    ep15 배치 152/194 손실 0.9971 0.27배치/s 이 epoch 남은 2m36s
+    ep15 배치 190/194 손실 0.9983 0.27배치/s 이 epoch 남은 0m14s
+  ep15 학습 0.9976 검증 1.0143 (최고 ep12) 12m28s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3827 (같은 시험셋 ① CatBoost 0.5082), 3h21m
+끝 (59m35s)
+
+$ /usr/bin/python3 -W ignore -u train.py --task vessel --model rewire --sizes full --folds 0 --seeds 1 --lrs 1e-3 --max_days 5 --max_days_test 20 --out /kaggle/working/out/results
+[1/1] 시작 (경과 0m00s)
+[vessel rewire full lr0.001 fold0 seed1] 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 24,734 검증 2,712 시험 24,490 | cuda | 준비 54s
+    ep0 배치 38/194 손실 1.3975 0.25배치/s 이 epoch 남은 10m22s
+    ep0 배치 76/194 손실 1.2948 0.25배치/s 이 epoch 남은 7m48s
+    ep0 배치 114/194 손실 1.2739 0.25배치/s 이 epoch 남은 5m18s
+    ep0 배치 152/194 손실 1.2501 0.25배치/s 이 epoch 남은 2m47s
+    ep0 배치 190/194 손실 1.2330 0.25배치/s 이 epoch 남은 0m16s
+  ep0 학습 1.2331 검증 1.1809 * (최고 ep0) 13m23s/epoch, 이 run 최대 남은 40m11s
+    ep1 배치 38/194 손실 1.1581 0.25배치/s 이 epoch 남은 10m27s
+    ep1 배치 76/194 손실 1.1565 0.25배치/s 이 epoch 남은 7m55s
+    ep1 배치 114/194 손실 1.1574 0.25배치/s 이 epoch 남은 5m22s
+  세션 마감 전 중단: epoch 1 배치 124/194에서 체크포인트 저장 → /kaggle/working/out/results/vessel/days5_test20/rewire/full/lr0.001/fold0_seed1.ckpt.pt

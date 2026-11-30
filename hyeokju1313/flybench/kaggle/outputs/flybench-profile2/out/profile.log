@@ -1,0 +1,23 @@
+
+$ /usr/bin/python3 -W ignore selftest.py --device cuda
+[cuda] θ 기울기 밀집 행렬곱 경로: 밀집 계산과 최대 차이 7.45e-09 통과
+[cuda] θ 기울기 연결 묶음 경로: 밀집 계산과 최대 차이 7.45e-09 통과
+재배선: 들어오는 연결 수 유지 True, 중복 연결 없음 True, 원래와 같은 연결 비율 0.001
+k1500 입력 42 출력 4: 커넥톰 111,747 ↔ GRU 은닉 172 = 112,148
+k1500 입력 80 출력 1: 커넥톰 118,644 ↔ GRU 은닉 162 = 118,747
+
+$ FLYBENCH_SDDMM=fused /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 3 --batch 128 --profile --cases conn:full
+vessel conn:full 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 128×24 | 3.596s/배치 | 메모리 6.81GB | 생성 21s
+    순전파 1.172s · 역전파 1.294s · 연결 기울기 1.121s · 최적화 0.010s
+
+$ FLYBENCH_SDDMM=fused /usr/bin/python3 -W ignore -u bench_speed.py --task algae --device cuda --reps 3 --profile --cases conn:full
+algae conn:full 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 64×8 | 0.557s/배치 | 메모리 2.65GB | 생성 20s
+    순전파 0.202s · 역전파 0.187s · 연결 기울기 0.158s · 최적화 0.010s
+
+$ FLYBENCH_SDDMM=gather /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 3 --batch 128 --profile --cases conn:full
+vessel conn:full 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 128×24 | 10.795s/배치 | 메모리 6.81GB | 생성 20s
+    순전파 1.173s · 역전파 1.294s · 연결 기울기 8.318s · 최적화 0.010s
+
+$ FLYBENCH_SDDMM=gather /usr/bin/python3 -W ignore -u bench_speed.py --task algae --device cuda --reps 3 --profile --cases conn:full
+algae conn:full 파라미터 27,676,991 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 64×8 | 1.974s/배치 | 메모리 3.24GB | 생성 20s
+    순전파 0.203s · 역전파 0.191s · 연결 기울기 1.570s · 최적화 0.010s

@@ -1,0 +1,12 @@
+
+$ FLYBENCH_SDDMM=cusparse /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 2 --batch 128 --profile --cases conn:k10000,conn:full
+vessel conn:k10000 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | cuda 배치 128×24 | 0.228s/배치 | 메모리 0.99GB | 생성 2s
+    순전파 0.034s · 역전파 0.047s · 연결 기울기 0.146s · 최적화 0.001s
+vessel conn:full 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 128×24 | 29.763s/배치 | 메모리 6.81GB | 생성 21s
+    순전파 1.176s · 역전파 1.298s · 연결 기울기 27.279s · 최적화 0.010s
+
+$ FLYBENCH_SDDMM=gather /usr/bin/python3 -W ignore -u bench_speed.py --task vessel --device cuda --reps 2 --batch 128 --profile --cases conn:k10000,conn:full
+vessel conn:k10000 파라미터 1,719,411 {'neurons': 10000, 'edges': 1575407, 'input_neurons': 2000} | cuda 배치 128×24 | 0.254s/배치 | 메모리 0.99GB | 생성 1s
+    순전파 0.035s · 역전파 0.050s · 연결 기울기 0.168s · 최적화 0.001s
+vessel conn:full 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | cuda 배치 128×24 | 10.949s/배치 | 메모리 6.81GB | 생성 20s
+    순전파 1.180s · 역전파 1.301s · 연결 기울기 8.458s · 최적화 0.010s

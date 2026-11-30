@@ -1,0 +1,116 @@
+[{"stream_name":"stdout","time":94.121725743,"data":"$ date -u; nvidia-smi 2\u003e/dev/null; nproc; free -g; df -h /kaggle/working; /usr/bin/python3 -c \"import sys,torch,numpy,scipy,sklearn;print(sys.version);print('torch',torch.__version__,'cuda',torch.version.cuda,torch.cuda.device_count(),[torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())]);print('numpy',numpy.__version__,'scipy',scipy.__version__,'sklearn',sklearn.__version__)\"; cat /etc/os-release | head -2\n"}
+,{"stream_name":"stdout","time":94.147195447,"data":"Thu Oct 22 10:05:25 PM UTC 2026\n"}
+,{"stream_name":"stdout","time":94.181571023,"data":"Thu Oct 22 22:05:25 2026       \n"}
+,{"stream_name":"stdout","time":94.181590515,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":94.181595598,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":94.181600029,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":94.181603772,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":94.181608446,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":94.181619784,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":94.181623339,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":94.25106659,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":94.251087397,"data":"| N/A   40C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":94.251095042,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":94.251099479,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":94.251103529,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":94.251111928,"data":"| N/A   40C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":94.251114945,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":94.251117718,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":94.251831431,"data":"\n"}
+,{"stream_name":"stdout","time":94.251849387,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":94.251856013,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":94.251861542,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":94.251867359,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":94.251873108,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":94.253392303,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":94.253413788,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":94.582159095,"data":"4\n"}
+,{"stream_name":"stdout","time":94.631334406,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":94.631361042,"data":"Mem:              31           0          26           0           4          30\n"}
+,{"stream_name":"stdout","time":94.63136501,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":94.635843955,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":94.635860656,"data":"/dev/loop2       20G  220K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":108.087782602,"data":"3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":108.087825492,"data":"torch 2.11.0+cu128 cuda 12.8 2 ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stdout","time":108.087830354,"data":"numpy 2.1.3 scipy 1.16.3 sklearn 1.6.1\n"}
+,{"stream_name":"stdout","time":111.855523905,"data":"PRETTY_NAME=\"Ubuntu 24.04.1 LTS\"\n"}
+,{"stream_name":"stdout","time":111.855553752,"data":"NAME=\"Ubuntu\"\n"}
+,{"stream_name":"stdout","time":111.985320196,"data":"이어 돌릴 체크포인트 0개 복원\n"}
+,{"stream_name":"stdout","time":113.587810079,"data":"[GPU0] 작업 1/15 시작 (경과 0.00h): --task vessel --model rewire --sizes full --folds 2 --seeds 0 --lrs 3e-4 --max_days 5 --max_days_test 20\n"}
+,{"stream_name":"stdout","time":113.588317337,"data":"$ /usr/bin/python3 -W ignore -u train.py --task vessel --model rewire --sizes full --folds 2 --seeds 0 --lrs 3e-4 --max_days 5 --max_days_test 20 --out /kaggle/working/out/results[GPU1] 작업 2/15 시작 (경과 0.00h): --task vessel --model conn --sizes full --folds 3 --seeds 0 --lrs 3e-4 --max_days 5 --max_days_test 20\n"}
+,{"stream_name":"stdout","time":113.590318448,"data":"$ /usr/bin/python3 -W ignore -u train.py --task vessel --model conn --sizes full --folds 3 --seeds 0 --lrs 3e-4 --max_days 5 --max_days_test 20 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":113.590333972,"data":"\n"}
+,{"stream_name":"stdout","time":161.230625243,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":161.233035843,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":207.529975536,"data":"[vessel conn full lr0.0003 fold3 seed0] 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 24,677 검증 2,753 시험 24,360 | cuda | 준비 46s\n"}
+,{"stream_name":"stdout","time":257.093938361,"data":"[vessel rewire full lr0.0003 fold2 seed0] 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 24,749 검증 2,746 시험 24,072 | cuda | 준비 96s\n"}
+,{"stream_name":"stdout","time":964.206561039,"data":"  ep0 학습 1.1010 검증 1.0801 * (최고 ep0) 12m30s/epoch, 이 run 최대 남은 37m32s\n"}
+,{"stream_name":"stdout","time":1063.741649429,"data":"  ep0 학습 1.1470 검증 1.1287 * (최고 ep0) 13m25s/epoch, 이 run 최대 남은 40m16s\n"}
+,{"stream_name":"stdout","time":1689.437022085,"data":"  ep1 학습 1.0718 검증 1.0818 (최고 ep0) 12m04s/epoch, 이 run 최대 남은 24m08s\n"}
+,{"stream_name":"stdout","time":1871.132584865,"data":"  ep1 학습 1.0830 검증 1.1188 * (최고 ep1) 13m26s/epoch, 이 run 최대 남은 40m19s\n"}
+,{"stream_name":"stdout","time":2414.935721447,"data":"  ep2 학습 1.0638 검증 1.0672 * (최고 ep2) 12m04s/epoch, 이 run 최대 남은 36m14s\n"}
+,{"stream_name":"stdout","time":2679.01567481,"data":"  ep2 학습 1.0636 검증 1.1544 (최고 ep1) 13m27s/epoch, 이 run 최대 남은 26m54s\n"}
+,{"stream_name":"stdout","time":3140.257757841,"data":"  ep3 학습 1.0583 검증 1.0762 (최고 ep2) 12m04s/epoch, 이 run 최대 남은 24m09s\n"}
+,{"stream_name":"stdout","time":3489.119558843,"data":"  ep3 학습 1.0522 검증 1.1077 * (최고 ep3) 13m29s/epoch, 이 run 최대 남은 40m28s\n"}
+,{"stream_name":"stdout","time":3865.643817359,"data":"  ep4 학습 1.0531 검증 1.1037 (최고 ep2) 12m04s/epoch, 이 run 최대 남은 12m04s\n"}
+,{"stream_name":"stdout","time":4304.457560831,"data":"  ep4 학습 1.0242 검증 1.0864 * (최고 ep4) 13m34s/epoch, 이 run 최대 남은 40m43s\n"}
+,{"stream_name":"stdout","time":4591.040671727,"data":"  ep5 학습 1.0460 검증 1.0440 * (최고 ep5) 12m04s/epoch, 이 run 최대 남은 36m13s\n"}
+,{"stream_name":"stdout","time":5118.124718841,"data":"  ep5 학습 1.0208 검증 1.0495 * (최고 ep5) 13m32s/epoch, 이 run 최대 남은 40m38s\n"}
+,{"stream_name":"stdout","time":5316.513609638,"data":"  ep6 학습 1.0368 검증 1.0343 * (최고 ep6) 12m04s/epoch, 이 run 최대 남은 36m14s\n"}
+,{"stream_name":"stdout","time":5931.575528862,"data":"  ep6 학습 1.0121 검증 1.1447 (최고 ep5) 13m32s/epoch, 이 run 최대 남은 27m05s\n"}
+,{"stream_name":"stdout","time":6042.020252913,"data":"  ep7 학습 1.0265 검증 1.0234 * (최고 ep7) 12m04s/epoch, 이 run 최대 남은 36m14s\n"}
+,{"stream_name":"stdout","time":6740.24837229,"data":"  ep7 학습 1.0034 검증 1.0497 (최고 ep5) 13m27s/epoch, 이 run 최대 남은 13m27s\n"}
+,{"stream_name":"stdout","time":6767.458237098,"data":"  ep8 학습 1.0104 검증 1.0224 * (최고 ep8) 12m04s/epoch, 이 run 최대 남은 36m14s\n"}
+,{"stream_name":"stdout","time":7493.018801724,"data":"  ep9 학습 1.0100 검증 1.0201 * (최고 ep9) 12m04s/epoch, 이 run 최대 남은 36m14s\n"}
+,{"stream_name":"stdout","time":7547.559441168,"data":"  ep8 학습 0.9849 검증 1.0400 * (최고 ep8) 13m26s/epoch, 이 run 최대 남은 40m19s\n"}
+,{"stream_name":"stdout","time":8218.446968908,"data":"  ep10 학습 1.0030 검증 1.0220 (최고 ep9) 12m04s/epoch, 이 run 최대 남은 24m09s\n"}
+,{"stream_name":"stdout","time":8354.025914688,"data":"  ep9 학습 0.9789 검증 1.0282 * (최고 ep9) 13m25s/epoch, 이 run 최대 남은 40m17s\n"}
+,{"stream_name":"stdout","time":8943.811937196,"data":"  ep11 학습 0.9965 검증 1.0583 (최고 ep9) 12m04s/epoch, 이 run 최대 남은 12m04s\n"}
+,{"stream_name":"stdout","time":9160.286707885,"data":"  ep10 학습 0.9749 검증 1.0870 (최고 ep9) 13m25s/epoch, 이 run 최대 남은 26m50s\n"}
+,{"stream_name":"stdout","time":9669.317657977,"data":"  ep12 학습 0.9921 검증 1.0027 * (최고 ep12) 12m04s/epoch, 이 run 최대 남은 36m14s\n"}
+,{"stream_name":"stdout","time":9967.411355355,"data":"  ep11 학습 0.9616 검증 1.0394 (최고 ep9) 13m26s/epoch, 이 run 최대 남은 13m26s\n"}
+,{"stream_name":"stdout","time":10394.650704651,"data":"  ep13 학습 0.9847 검증 1.0154 (최고 ep12) 12m04s/epoch, 이 run 최대 남은 24m09s\n"}
+,{"stream_name":"stdout","time":10774.399612068,"data":"  ep12 학습 0.9598 검증 1.0292 (최고 ep9) 13m26s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":11019.376554329,"data":"  → 시험 macro_f1 0.3919 (같은 시험셋 ① CatBoost 0.4901), 3h00m\n"}
+,{"stream_name":"stdout","time":11019.384239548,"data":"끝 (3h00m)\n"}
+,{"stream_name":"stdout","time":11024.834771608,"data":"[GPU0] 작업 3/15 시작 (경과 3.03h): --task vessel --model rewire --sizes full --folds 3 --seeds 0 --lrs 3e-4 --max_days 5 --max_days_test 20\n"}
+,{"stream_name":"stdout","time":11024.834808803,"data":"$ /usr/bin/python3 -W ignore -u train.py --task vessel --model rewire --sizes full --folds 3 --seeds 0 --lrs 3e-4 --max_days 5 --max_days_test 20 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":11111.073190567,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":11119.816894985,"data":"  ep14 학습 0.9815 검증 1.0446 (최고 ep12) 12m04s/epoch, 이 run 최대 남은 12m04s\n"}
+,{"stream_name":"stdout","time":11199.930773582,"data":"[vessel rewire full lr0.0003 fold3 seed0] 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 24,677 검증 2,753 시험 24,360 | cuda | 준비 89s\n"}
+,{"stream_name":"stdout","time":11844.89257609,"data":"  ep15 학습 0.9760 검증 1.0065 (최고 ep12) 12m04s/epoch, 이 run 최대 남은 0m00s\n"}
+,{"stream_name":"stdout","time":12001.179562618,"data":"  ep0 학습 1.1537 검증 1.1558 * (최고 ep0) 13m20s/epoch, 이 run 최대 남은 40m00s\n"}
+,{"stream_name":"stdout","time":12069.045987467,"data":"  → 시험 macro_f1 0.3987 (같은 시험셋 ① CatBoost 0.5173), 3h18m\n"}
+,{"stream_name":"stdout","time":12069.053550284,"data":"끝 (3h18m)\n"}
+,{"stream_name":"stdout","time":12071.16905969,"data":"[GPU1] 작업 4/15 시작 (경과 3.32h): --task vessel --model conn --sizes full --folds 4 --seeds 0 --lrs 3e-4 --max_days 5 --max_days_test 20\n"}
+,{"stream_name":"stdout","time":12071.169119217,"data":"$ /usr/bin/python3 -W ignore -u train.py --task vessel --model conn --sizes full --folds 4 --seeds 0 --lrs 3e-4 --max_days 5 --max_days_test 20 --out /kaggle/working/out/results\n"}
+,{"stream_name":"stdout","time":12077.645693211,"data":"[1/1] 시작 (경과 0m00s)\n"}
+,{"stream_name":"stdout","time":12103.47964527,"data":"[vessel conn full lr0.0003 fold4 seed0] 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 24,745 검증 2,755 시험 23,987 | cuda | 준비 26s\n"}
+,{"stream_name":"stdout","time":12831.373639997,"data":"  ep1 학습 1.0914 검증 1.1193 * (최고 ep1) 13m49s/epoch, 이 run 최대 남은 41m28s\n"}
+,{"stream_name":"stdout","time":12835.455325724,"data":"  ep0 학습 1.1057 검증 1.0432 * (최고 ep0) 12m10s/epoch, 이 run 최대 남은 36m32s\n"}
+,{"stream_name":"stdout","time":13562.534402687,"data":"  ep1 학습 1.0664 검증 1.0566 (최고 ep0) 12m06s/epoch, 이 run 최대 남은 24m12s\n"}
+,{"stream_name":"stdout","time":13637.342211426,"data":"  ep2 학습 1.0669 검증 1.0942 * (최고 ep2) 13m25s/epoch, 이 run 최대 남은 40m15s\n"}
+,{"stream_name":"stdout","time":14289.721911751,"data":"  ep2 학습 1.0605 검증 1.0248 * (최고 ep2) 12m06s/epoch, 이 run 최대 남은 36m19s\n"}
+,{"stream_name":"stdout","time":14442.731842167,"data":"  ep3 학습 1.0613 검증 1.0970 (최고 ep2) 13m24s/epoch, 이 run 최대 남은 26m49s\n"}
+,{"stream_name":"stdout","time":15016.727651354,"data":"  ep3 학습 1.0529 검증 1.0453 (최고 ep2) 12m06s/epoch, 이 run 최대 남은 24m12s\n"}
+,{"stream_name":"stdout","time":15247.832839077,"data":"  ep4 학습 1.0403 검증 1.0718 * (최고 ep4) 13m24s/epoch, 이 run 최대 남은 40m13s\n"}
+,{"stream_name":"stdout","time":15743.723107583,"data":"  ep4 학습 1.0470 검증 1.0474 (최고 ep2) 12m06s/epoch, 이 run 최대 남은 12m06s\n"}
+,{"stream_name":"stdout","time":16054.767173978,"data":"  ep5 학습 1.0302 검증 1.0407 * (최고 ep5) 13m26s/epoch, 이 run 최대 남은 40m18s\n"}
+,{"stream_name":"stdout","time":16470.844010285,"data":"  ep5 학습 1.0415 검증 1.0175 * (최고 ep5) 12m06s/epoch, 이 run 최대 남은 36m19s\n"}
+,{"stream_name":"stdout","time":16862.130984851,"data":"  ep6 학습 1.0191 검증 1.0245 * (최고 ep6) 13m26s/epoch, 이 run 최대 남은 40m19s\n"}
+,{"stream_name":"stdout","time":17198.079223553,"data":"  ep6 학습 1.0304 검증 1.0096 * (최고 ep6) 12m06s/epoch, 이 run 최대 남은 36m19s\n"}
+,{"stream_name":"stdout","time":17668.402799336,"data":"  ep7 학습 1.0106 검증 1.0623 (최고 ep6) 13m25s/epoch, 이 run 최대 남은 26m51s\n"}
+,{"stream_name":"stdout","time":17924.954317723,"data":"  ep7 학습 1.0222 검증 1.0131 (최고 ep6) 12m06s/epoch, 이 run 최대 남은 24m12s\n"}
+,{"stream_name":"stdout","time":18475.058578821,"data":"  ep8 학습 0.9923 검증 1.0143 * (최고 ep8) 13m25s/epoch, 이 run 최대 남은 40m17s\n"}
+,{"stream_name":"stdout","time":18652.029364414,"data":"  ep8 학습 1.0162 검증 1.0260 (최고 ep6) 12m06s/epoch, 이 run 최대 남은 12m06s\n"}
+,{"stream_name":"stdout","time":19280.485929061,"data":"  ep9 학습 0.9915 검증 1.0242 (최고 ep8) 13m24s/epoch, 이 run 최대 남은 26m49s\n"}
+,{"stream_name":"stdout","time":19299.4125233,"data":"[GPU1] 세션 마감으로 중단(체크포인트 저장), 이 GPU는 여기서 멈춘다\n"}
+,{"stream_name":"stdout","time":19300.051136213,"data":"[GPU0] 세션 마감으로 중단(체크포인트 저장), 이 GPU는 여기서 멈춘다\n"}
+,{"stream_name":"stdout","time":19300.051345151,"data":"끝: 5.33h\n"}
+,{"stream_name":"stderr","time":19303.196690325,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19303.196722587,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19303.680553349,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19303.68058062,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19304.71654092,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19305.772667222,"data":"[NbConvertApp] Writing 283292 bytes to __results__.html\n"}
+]

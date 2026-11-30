@@ -1,0 +1,11 @@
+# 2026-11-30 어선 전체 회로 시드 1 (lr 1e-3 f4, 3e-4 f0~f2) + 시드 2 채움
+--task vessel --model conn --sizes full --folds 4 --seeds 1 --lrs 1e-3 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 4 --seeds 1 --lrs 1e-3 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes full --folds 0 --seeds 1 --lrs 3e-4 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 0 --seeds 1 --lrs 3e-4 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes full --folds 1 --seeds 1 --lrs 3e-4 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 1 --seeds 1 --lrs 3e-4 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes full --folds 2 --seeds 1 --lrs 3e-4 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 2 --seeds 1 --lrs 3e-4 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes full --folds 2 --seeds 2 --lrs 1e-3 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 2 --seeds 2 --lrs 1e-3 --max_days 5 --max_days_test 20

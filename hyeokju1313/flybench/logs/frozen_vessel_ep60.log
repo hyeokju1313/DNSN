@@ -1,0 +1,244 @@
+/Users/hyeokju1313/Desktop/2026-2/AI+X/competition/flybench/fblib.py:171: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/Context.cpp:767.)
+  A = torch.sparse_coo_tensor(idx, vd, shape, is_coalesced=True, check_invariants=False)
+[vessel conn_frozen k1500 fold0 seed0] 상태 1500차원 계산 0m02s | 학습 파라미터 6,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.0702 (ep8/12) 시험 macro_f1 0.3922 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.0642 (ep20/24) 시험 macro_f1 0.3660 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.0539 (ep58/60) 시험 macro_f1 0.3717 (① CatBoost 0.5412)
+[vessel rewire_frozen k1500 fold0 seed0] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.0642 (ep8/12) 시험 macro_f1 0.3949 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.0573 (ep20/24) 시험 macro_f1 0.3819 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.0480 (ep58/60) 시험 macro_f1 0.3782 (① CatBoost 0.5412)
+[vessel conn_frozen k1500 fold0 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.0852 (ep5/9) 시험 macro_f1 0.3826 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.0868 (ep14/18) 시험 macro_f1 0.3786 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.0760 (ep45/49) 시험 macro_f1 0.3876 (① CatBoost 0.5412)
+[vessel rewire_frozen k1500 fold0 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.0526 (ep14/18) 시험 macro_f1 0.3827 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.0307 (ep27/31) 시험 macro_f1 0.3794 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.0445 (ep57/60) 시험 macro_f1 0.3891 (① CatBoost 0.5412)
+[vessel conn_frozen k1500 fold0 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.0674 (ep7/11) 시험 macro_f1 0.3735 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.0496 (ep23/27) 시험 macro_f1 0.3808 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.0641 (ep52/56) 시험 macro_f1 0.3769 (① CatBoost 0.5412)
+[vessel rewire_frozen k1500 fold0 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.0668 (ep7/11) 시험 macro_f1 0.3829 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.0431 (ep23/27) 시험 macro_f1 0.3870 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.0484 (ep59/60) 시험 macro_f1 0.3841 (① CatBoost 0.5412)
+[vessel conn_frozen k1500 fold1 seed0] 상태 1500차원 계산 0m02s | 학습 파라미터 6,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.0836 (ep15/19) 시험 macro_f1 0.3445 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.0738 (ep32/36) 시험 macro_f1 0.3568 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.0863 (ep56/60) 시험 macro_f1 0.3505 (① CatBoost 0.5147)
+[vessel rewire_frozen k1500 fold1 seed0] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.0824 (ep15/19) 시험 macro_f1 0.3568 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.0724 (ep30/34) 시험 macro_f1 0.3591 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.0884 (ep56/60) 시험 macro_f1 0.3606 (① CatBoost 0.5147)
+[vessel conn_frozen k1500 fold1 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.0995 (ep8/12) 시험 macro_f1 0.3654 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.0822 (ep21/25) 시험 macro_f1 0.3672 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.0814 (ep59/60) 시험 macro_f1 0.3368 (① CatBoost 0.5147)
+[vessel rewire_frozen k1500 fold1 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.1108 (ep8/12) 시험 macro_f1 0.3606 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.0837 (ep24/28) 시험 macro_f1 0.3506 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.0815 (ep59/60) 시험 macro_f1 0.3482 (① CatBoost 0.5147)
+[vessel conn_frozen k1500 fold1 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.0895 (ep9/13) 시험 macro_f1 0.3535 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.0892 (ep20/24) 시험 macro_f1 0.3593 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.0836 (ep59/60) 시험 macro_f1 0.3493 (① CatBoost 0.5147)
+[vessel rewire_frozen k1500 fold1 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.1002 (ep9/13) 시험 macro_f1 0.3570 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.0849 (ep21/25) 시험 macro_f1 0.3571 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.0798 (ep59/60) 시험 macro_f1 0.3533 (① CatBoost 0.5147)
+[vessel conn_frozen k1500 fold2 seed0] 상태 1500차원 계산 0m02s | 학습 파라미터 6,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.0777 (ep8/12) 시험 macro_f1 0.3459 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.0700 (ep23/27) 시험 macro_f1 0.3558 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.0733 (ep52/56) 시험 macro_f1 0.3476 (① CatBoost 0.4901)
+[vessel rewire_frozen k1500 fold2 seed0] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.0629 (ep9/13) 시험 macro_f1 0.3398 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.0573 (ep26/30) 시험 macro_f1 0.3368 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.0633 (ep52/56) 시험 macro_f1 0.3532 (① CatBoost 0.4901)
+[vessel conn_frozen k1500 fold2 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.0794 (ep13/17) 시험 macro_f1 0.3268 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.0514 (ep32/36) 시험 macro_f1 0.3437 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.0696 (ep59/60) 시험 macro_f1 0.3492 (① CatBoost 0.4901)
+[vessel rewire_frozen k1500 fold2 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.0713 (ep10/14) 시험 macro_f1 0.3789 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.0430 (ep32/36) 시험 macro_f1 0.3564 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.0659 (ep55/59) 시험 macro_f1 0.3562 (① CatBoost 0.4901)
+[vessel conn_frozen k1500 fold2 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.0956 (ep6/10) 시험 macro_f1 0.3447 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.0640 (ep25/29) 시험 macro_f1 0.3356 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.1056 (ep38/42) 시험 macro_f1 0.3508 (① CatBoost 0.4901)
+[vessel rewire_frozen k1500 fold2 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.0869 (ep6/10) 시험 macro_f1 0.3445 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.0512 (ep29/33) 시험 macro_f1 0.3532 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.0614 (ep58/60) 시험 macro_f1 0.3486 (① CatBoost 0.4901)
+[vessel conn_frozen k1500 fold3 seed0] 상태 1500차원 계산 0m02s | 학습 파라미터 6,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.0659 (ep9/13) 시험 macro_f1 0.3585 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.0537 (ep21/25) 시험 macro_f1 0.3460 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.0439 (ep57/60) 시험 macro_f1 0.3500 (① CatBoost 0.5173)
+[vessel rewire_frozen k1500 fold3 seed0] 상태 1500차원 계산 0m02s | 학습 파라미터 6,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.0913 (ep5/9) 시험 macro_f1 0.3463 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.0499 (ep21/25) 시험 macro_f1 0.3500 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.0406 (ep57/60) 시험 macro_f1 0.3532 (① CatBoost 0.5173)
+[vessel conn_frozen k1500 fold3 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.0672 (ep9/13) 시험 macro_f1 0.3106 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.0409 (ep28/32) 시험 macro_f1 0.3351 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.0530 (ep59/60) 시험 macro_f1 0.3454 (① CatBoost 0.5173)
+[vessel rewire_frozen k1500 fold3 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.0625 (ep8/12) 시험 macro_f1 0.3455 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.0335 (ep37/41) 시험 macro_f1 0.3563 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.0505 (ep59/60) 시험 macro_f1 0.3551 (① CatBoost 0.5173)
+[vessel conn_frozen k1500 fold3 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.0784 (ep5/9) 시험 macro_f1 0.3599 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.0212 (ep36/40) 시험 macro_f1 0.3430 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.0460 (ep58/60) 시험 macro_f1 0.3452 (① CatBoost 0.5173)
+[vessel rewire_frozen k1500 fold3 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.0773 (ep5/9) 시험 macro_f1 0.3701 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.0191 (ep36/40) 시험 macro_f1 0.3552 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.0445 (ep59/60) 시험 macro_f1 0.3543 (① CatBoost 0.5173)
+[vessel conn_frozen k1500 fold4 seed0] 상태 1500차원 계산 0m02s | 학습 파라미터 6,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.0385 (ep11/15) 시험 macro_f1 0.3122 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.0256 (ep27/31) 시험 macro_f1 0.3455 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.0382 (ep59/60) 시험 macro_f1 0.3387 (① CatBoost 0.5082)
+[vessel rewire_frozen k1500 fold4 seed0] 상태 1500차원 계산 0m02s | 학습 파라미터 6,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.0435 (ep11/15) 시험 macro_f1 0.3209 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.0260 (ep27/31) 시험 macro_f1 0.3535 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.0362 (ep59/60) 시험 macro_f1 0.3508 (① CatBoost 0.5082)
+[vessel conn_frozen k1500 fold4 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.0472 (ep9/13) 시험 macro_f1 0.3145 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.0124 (ep28/32) 시험 macro_f1 0.3557 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.0288 (ep58/60) 시험 macro_f1 0.3522 (① CatBoost 0.5082)
+[vessel rewire_frozen k1500 fold4 seed1] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.0654 (ep5/9) 시험 macro_f1 0.3398 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.0095 (ep28/32) 시험 macro_f1 0.3595 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.0287 (ep58/60) 시험 macro_f1 0.3655 (① CatBoost 0.5082)
+[vessel conn_frozen k1500 fold4 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.0278 (ep12/16) 시험 macro_f1 0.3557 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.0104 (ep31/35) 시험 macro_f1 0.3426 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.0345 (ep59/60) 시험 macro_f1 0.3426 (① CatBoost 0.5082)
+[vessel rewire_frozen k1500 fold4 seed2] 상태 1500차원 계산 0m01s | 학습 파라미터 6,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.0223 (ep12/16) 시험 macro_f1 0.3669 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.0041 (ep31/35) 시험 macro_f1 0.3486 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.0307 (ep59/60) 시험 macro_f1 0.3551 (① CatBoost 0.5082)
+[vessel conn_frozen k10000 fold0 seed0] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.3064 (ep8/12) 시험 macro_f1 0.4134 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.3449 (ep1/5) 시험 macro_f1 0.3788 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.1675 (ep20/24) 시험 macro_f1 0.4230 (① CatBoost 0.5412)
+[vessel rewire_frozen k10000 fold0 seed0] 상태 10000차원 계산 0m20s | 학습 파라미터 40,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.3007 (ep6/10) 시험 macro_f1 0.3740 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.1246 (ep14/18) 시험 macro_f1 0.4160 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.1517 (ep20/24) 시험 macro_f1 0.4515 (① CatBoost 0.5412)
+[vessel conn_frozen k10000 fold0 seed1] 상태 10000차원 계산 0m18s | 학습 파라미터 40,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.2231 (ep11/15) 시험 macro_f1 0.4151 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.0755 (ep20/24) 시험 macro_f1 0.4022 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.1990 (ep14/18) 시험 macro_f1 0.3881 (① CatBoost 0.5412)
+[vessel rewire_frozen k10000 fold0 seed1] 상태 10000차원 계산 0m20s | 학습 파라미터 40,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.3482 (ep4/8) 시험 macro_f1 0.3869 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.0563 (ep20/24) 시험 macro_f1 0.4177 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.1795 (ep14/18) 시험 macro_f1 0.4154 (① CatBoost 0.5412)
+[vessel conn_frozen k10000 fold0 seed2] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.4165 (ep1/5) 시험 macro_f1 0.3524 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.1539 (ep13/17) 시험 macro_f1 0.3932 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.1433 (ep23/27) 시험 macro_f1 0.4131 (① CatBoost 0.5412)
+[vessel rewire_frozen k10000 fold0 seed2] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,734 검증 2,712 시험 24,490 | mps
+  lr0.001: 검증 1.2749 (ep8/12) 시험 macro_f1 0.3165 (① CatBoost 0.5412)
+  lr0.0003: 검증 1.1875 (ep7/11) 시험 macro_f1 0.4052 (① CatBoost 0.5412)
+  lr0.0001: 검증 1.1309 (ep23/27) 시험 macro_f1 0.4327 (① CatBoost 0.5412)
+[vessel conn_frozen k10000 fold1 seed0] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.3514 (ep2/6) 시험 macro_f1 0.3420 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.1750 (ep15/19) 시험 macro_f1 0.3643 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.1903 (ep23/27) 시험 macro_f1 0.3988 (① CatBoost 0.5147)
+[vessel rewire_frozen k10000 fold1 seed0] 상태 10000차원 계산 0m20s | 학습 파라미터 40,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.3504 (ep4/8) 시험 macro_f1 0.3805 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.1618 (ep14/18) 시험 macro_f1 0.3983 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.1765 (ep21/25) 시험 macro_f1 0.4046 (① CatBoost 0.5147)
+[vessel conn_frozen k10000 fold1 seed1] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.3734 (ep4/8) 시험 macro_f1 0.3728 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.2520 (ep8/12) 시험 macro_f1 0.3711 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.1936 (ep21/25) 시험 macro_f1 0.4065 (① CatBoost 0.5147)
+[vessel rewire_frozen k10000 fold1 seed1] 상태 10000차원 계산 0m20s | 학습 파라미터 40,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.4301 (ep3/7) 시험 macro_f1 0.3757 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.2218 (ep8/12) 시험 macro_f1 0.3739 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.1398 (ep31/35) 시험 macro_f1 0.4081 (① CatBoost 0.5147)
+[vessel conn_frozen k10000 fold1 seed2] 상태 10000차원 계산 0m18s | 학습 파라미터 40,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.3909 (ep4/8) 시험 macro_f1 0.3475 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.1589 (ep18/22) 시험 macro_f1 0.3363 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.2434 (ep13/17) 시험 macro_f1 0.3726 (① CatBoost 0.5147)
+[vessel rewire_frozen k10000 fold1 seed2] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,779 검증 2,754 시험 23,883 | mps
+  lr0.001: 검증 1.2984 (ep4/8) 시험 macro_f1 0.3405 (① CatBoost 0.5147)
+  lr0.0003: 검증 1.1280 (ep24/28) 시험 macro_f1 0.3977 (① CatBoost 0.5147)
+  lr0.0001: 검증 1.1469 (ep29/33) 시험 macro_f1 0.4108 (① CatBoost 0.5147)
+[vessel conn_frozen k10000 fold2 seed0] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.3513 (ep4/8) 시험 macro_f1 0.3158 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.1780 (ep8/12) 시험 macro_f1 0.3655 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.2586 (ep8/12) 시험 macro_f1 0.3601 (① CatBoost 0.4901)
+[vessel rewire_frozen k10000 fold2 seed0] 상태 10000차원 계산 0m20s | 학습 파라미터 40,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.3235 (ep5/9) 시험 macro_f1 0.3637 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.1041 (ep17/21) 시험 macro_f1 0.3796 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.0930 (ep33/37) 시험 macro_f1 0.4015 (① CatBoost 0.4901)
+[vessel conn_frozen k10000 fold2 seed1] 상태 10000차원 계산 0m18s | 학습 파라미터 40,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.2716 (ep4/8) 시험 macro_f1 0.3140 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.1427 (ep15/19) 시험 macro_f1 0.3671 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.1851 (ep19/23) 시험 macro_f1 0.3807 (① CatBoost 0.4901)
+[vessel rewire_frozen k10000 fold2 seed1] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.2784 (ep5/9) 시험 macro_f1 0.3192 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.1319 (ep15/19) 시험 macro_f1 0.3722 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.2267 (ep12/16) 시험 macro_f1 0.3567 (① CatBoost 0.4901)
+[vessel conn_frozen k10000 fold2 seed2] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.3872 (ep5/9) 시험 macro_f1 0.3334 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.2650 (ep5/9) 시험 macro_f1 0.3321 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.1160 (ep34/38) 시험 macro_f1 0.3643 (① CatBoost 0.4901)
+[vessel rewire_frozen k10000 fold2 seed2] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,749 검증 2,746 시험 24,072 | mps
+  lr0.001: 검증 1.3074 (ep8/12) 시험 macro_f1 0.3745 (① CatBoost 0.4901)
+  lr0.0003: 검증 1.0975 (ep14/18) 시험 macro_f1 0.3871 (① CatBoost 0.4901)
+  lr0.0001: 검증 1.2002 (ep13/17) 시험 macro_f1 0.3494 (① CatBoost 0.4901)
+[vessel conn_frozen k10000 fold3 seed0] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.3459 (ep6/10) 시험 macro_f1 0.3446 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.1647 (ep10/14) 시험 macro_f1 0.3752 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.2260 (ep13/17) 시험 macro_f1 0.3859 (① CatBoost 0.5173)
+[vessel rewire_frozen k10000 fold3 seed0] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.4393 (ep2/6) 시험 macro_f1 0.3225 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.1511 (ep11/15) 시험 macro_f1 0.4042 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.2199 (ep13/17) 시험 macro_f1 0.3937 (① CatBoost 0.5173)
+[vessel conn_frozen k10000 fold3 seed1] 상태 10000차원 계산 0m18s | 학습 파라미터 40,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.2107 (ep7/11) 시험 macro_f1 0.3546 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.1935 (ep9/13) 시험 macro_f1 0.3649 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.1378 (ep30/34) 시험 macro_f1 0.3954 (① CatBoost 0.5173)
+[vessel rewire_frozen k10000 fold3 seed1] 상태 10000차원 계산 0m21s | 학습 파라미터 40,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.2329 (ep7/11) 시험 macro_f1 0.3637 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.2030 (ep8/12) 시험 macro_f1 0.3950 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.0704 (ep45/49) 시험 macro_f1 0.4029 (① CatBoost 0.5173)
+[vessel conn_frozen k10000 fold3 seed2] 상태 10000차원 계산 0m18s | 학습 파라미터 40,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.4687 (ep1/5) 시험 macro_f1 0.2910 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.2272 (ep5/9) 시험 macro_f1 0.3282 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.1485 (ep25/29) 시험 macro_f1 0.3763 (① CatBoost 0.5173)
+[vessel rewire_frozen k10000 fold3 seed2] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,677 검증 2,753 시험 24,360 | mps
+  lr0.001: 검증 1.2720 (ep8/12) 시험 macro_f1 0.3044 (① CatBoost 0.5173)
+  lr0.0003: 검증 1.2126 (ep6/10) 시험 macro_f1 0.3448 (① CatBoost 0.5173)
+  lr0.0001: 검증 1.1726 (ep19/23) 시험 macro_f1 0.4131 (① CatBoost 0.5173)
+[vessel conn_frozen k10000 fold4 seed0] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.2786 (ep5/9) 시험 macro_f1 0.3182 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.1365 (ep13/17) 시험 macro_f1 0.3383 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.1512 (ep21/25) 시험 macro_f1 0.3845 (① CatBoost 0.5082)
+[vessel rewire_frozen k10000 fold4 seed0] 상태 10000차원 계산 0m20s | 학습 파라미터 40,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.2732 (ep7/11) 시험 macro_f1 0.3630 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.1852 (ep6/10) 시험 macro_f1 0.3766 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.0633 (ep44/48) 시험 macro_f1 0.4071 (① CatBoost 0.5082)
+[vessel conn_frozen k10000 fold4 seed1] 상태 10000차원 계산 0m18s | 학습 파라미터 40,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.3214 (ep6/10) 시험 macro_f1 0.3046 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.1041 (ep17/21) 시험 macro_f1 0.3731 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.1765 (ep16/20) 시험 macro_f1 0.3685 (① CatBoost 0.5082)
+[vessel rewire_frozen k10000 fold4 seed1] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.3674 (ep4/8) 시험 macro_f1 0.3368 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.2414 (ep6/10) 시험 macro_f1 0.3789 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.1746 (ep16/20) 시험 macro_f1 0.3973 (① CatBoost 0.5082)
+[vessel conn_frozen k10000 fold4 seed2] 상태 10000차원 계산 0m18s | 학습 파라미터 40,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.4483 (ep1/5) 시험 macro_f1 0.3453 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.0953 (ep14/18) 시험 macro_f1 0.3803 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.1180 (ep30/34) 시험 macro_f1 0.3887 (① CatBoost 0.5082)
+[vessel rewire_frozen k10000 fold4 seed2] 상태 10000차원 계산 0m19s | 학습 파라미터 40,004 | 학습 24,745 검증 2,755 시험 23,987 | mps
+  lr0.001: 검증 1.2672 (ep6/10) 시험 macro_f1 0.3147 (① CatBoost 0.5082)
+  lr0.0003: 검증 1.1007 (ep14/18) 시험 macro_f1 0.3782 (① CatBoost 0.5082)
+  lr0.0001: 검증 1.1107 (ep30/34) 시험 macro_f1 0.3969 (① CatBoost 0.5082)
+끝 (27m32s)
+DONE
