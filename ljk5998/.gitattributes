@@ -1,0 +1,7 @@
+# Preserve the byte-level fingerprints of the archived run across checkouts.
+flybench-24h/runs/main/** -text
+flybench-24h/diagnostics/** -text
+*.npz binary
+*.pt binary
+*.cbm binary
+*.png binary

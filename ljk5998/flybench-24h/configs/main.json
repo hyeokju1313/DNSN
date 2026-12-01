@@ -1,0 +1,53 @@
+{
+  "protocol": "METRICS_24h_nonlinear_800_1000_v1",
+  "tasks": [
+    "fishing",
+    "algae"
+  ],
+  "models": [
+    "catboost",
+    "gru",
+    "matched_gru",
+    "connectome",
+    "rewired"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "batch_size": 1,
+  "eval_graph_batch": 128,
+  "eval_other_batch": 512,
+  "checkpoint_tokens": 0,
+  "max_epochs": 5,
+  "max_train_batches_per_epoch": 200,
+  "ensure_full_train_pass": true,
+  "min_epochs": 5,
+  "patience": 8,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "cpu_threads": 4,
+  "device": "cuda",
+  "graph_path": "data/graph/graph.npz",
+  "control_cache": "data/controls",
+  "max_train_days": 1,
+  "max_valid_days": 1,
+  "selection_seed": 20261116,
+  "catboost_iterations": 3000,
+  "catboost_depth": 6,
+  "catboost_learning_rate": 0.05,
+  "catboost_early_stopping": 100,
+  "phase_lock_path": "runs/reproduction/official_2026_lock.json",
+  "bootstrap_repeats": 5000,
+  "bootstrap_seed": 20261116,
+  "bootstrap_confidence": 0.9,
+  "min_gpu_free_mib": 1800,
+  "epoch_definition": "Five validation rounds of 200 batch-one updates. Shared stratified training pool of at most 800 rows. Eligible checkpoints have seen the entire selected pool.",
+  "fishing_primary": "vessel accuracy=microF1; external1103v2 weighted mock reported separately",
+  "algae_target": "log10(cells+1) minus causal ly_k0; inverse add ly_k0 and lowerclip0",
+  "test_b": "not evaluated: no verified accident-match labels or hourly anomaly task in available sources",
+  "prior_test_exposure": "2026 targets were evaluated in older projects; this restarted final assessment is exploratory despite new freeze/once-only inference guard",
+  "max_train_examples": 800
+}

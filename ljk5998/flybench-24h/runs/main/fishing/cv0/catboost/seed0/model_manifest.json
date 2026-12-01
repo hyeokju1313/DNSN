@@ -1,0 +1,17 @@
+{
+  "model": "catboost",
+  "core": "CatBoostClassifier",
+  "fit_parameters": {
+    "iterations": 3000,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "random_seed": 0,
+    "thread_count": 4,
+    "allow_writing_files": false,
+    "loss_function": "MultiClass",
+    "verbose": false
+  },
+  "input": "same fold-scaled sequences, summarized as last/mean/std/min/max per feature",
+  "summary_features": 150,
+  "early_stopping_uses": "validation only"
+}

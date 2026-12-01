@@ -1,0 +1,3098 @@
+{
+  "status": "pass",
+  "completed": 195,
+  "expected": 195,
+  "failures": [],
+  "missing": [],
+  "cases": [
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9784792045628197,
+        "lMAE": 0.6689461616141541,
+        "NSE": 0.39320563150021914,
+        "R2": 0.4176175869133664,
+        "F1": 0.6
+      },
+      "n_test_rows": 116,
+      "identity_hash": "a71893ad52d3ba63054f8181196cf93b5b15b73b47bc8d391c574e7ea99d3db7"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9926509482040092,
+        "lMAE": 0.6726441520465286,
+        "NSE": 0.4268126259996493,
+        "R2": 0.45603187418940794,
+        "F1": 0.5853658536585366
+      },
+      "n_test_rows": 116,
+      "identity_hash": "356375b70fb9787d57f693377e8cdacf9e983fba4981e943a65618134eeee567",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "c5365d6d694f2bd079c073f7a5fcd14822dab8503abbc465bebb8a34046bbff4",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.5294915254237288,
+        "micro_f1": 0.5294915254237288,
+        "macro_f1": 0.24000064057395426,
+        "mock": 0.5419074656641211,
+        "mock_se": 0.020976055594535258,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "fb37c8ecaae8bbb9d4a9300beeff4347d6503708364c5902935c0d1130025adf"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.5315254237288135,
+        "micro_f1": 0.5315254237288135,
+        "macro_f1": 0.24295982503078947,
+        "mock": 0.5516886417149073,
+        "mock_se": 0.02093120893733588,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "800721c1e8f13890fe3eb1460bc527f498c25c79831b0eb8f132843153d8d6f8"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.5294915254237288,
+        "micro_f1": 0.5294915254237288,
+        "macro_f1": 0.23951966152314585,
+        "mock": 0.5566309128362323,
+        "mock_se": 0.020873895859515882,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "733a4a68602ce8faf4e2948e8a3627cab93081866fc0e6e261c5e2f2fcde7f36"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.5193220338983051,
+        "micro_f1": 0.5193220338983051,
+        "macro_f1": 0.2388050103450204,
+        "mock": 0.5147852636718551,
+        "mock_se": 0.020936453010613972,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "a237dafff8fc941fa5015b06b3b40ad049f51bbf0011e79a4a9a2f5dc74c2efc"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.52,
+        "micro_f1": 0.52,
+        "macro_f1": 0.2412473794549266,
+        "mock": 0.5099990335601594,
+        "mock_se": 0.021073396930172555,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "e769a38355d237f378ac9acb26591190153dfa9b2efc89a99140e97d9156380d"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.5220338983050847,
+        "micro_f1": 0.5220338983050847,
+        "macro_f1": 0.23729807727813712,
+        "mock": 0.527399056567422,
+        "mock_se": 0.02127608367699453,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "d12b9495e52fa74b630d2bea7a0fe604f4583dc4135eba1db0f3a29ee8b21e9e"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.5288135593220339,
+        "micro_f1": 0.5288135593220339,
+        "macro_f1": 0.24264536732084044,
+        "mock": 0.5493472781148513,
+        "mock_se": 0.0220692392192701,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "9a7bef74e1b77f15bf26cbce5bbd31a6a0df097f56f5fd1127fcbd16baa13b47"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.535593220338983,
+        "micro_f1": 0.535593220338983,
+        "macro_f1": 0.2527964833520389,
+        "mock": 0.5362144748150487,
+        "mock_se": 0.022082818358387973,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "69c6d8ba1c2487b190ac86fb204c1d13ebdb73cb6453ecab34fb80d9f9a4b6dd"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.535593220338983,
+        "micro_f1": 0.535593220338983,
+        "macro_f1": 0.2513166163901458,
+        "mock": 0.5467531092743175,
+        "mock_se": 0.022106061630591888,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "67dc954e9c58600fd5f43017c4c1bbaf1654db971553f4cc8fa9f6c74eea320d"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.5244233378561737,
+        "micro_f1": 0.5244233378561737,
+        "macro_f1": 0.2416542381131616,
+        "mock": 0.5475013969916136,
+        "mock_se": 0.022311893461104286,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "83c8f6a6506e2e4114b01286f00cde3416ea0082914e2c3758235ffa6d5a27c8"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.5284938941655359,
+        "micro_f1": 0.5284938941655359,
+        "macro_f1": 0.24605319474595233,
+        "mock": 0.5512531560023914,
+        "mock_se": 0.02250358638336424,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "3b6a6260b175cae8019d591f2003c4ff78db8888089cd05732be04f2a83113c9"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.5284938941655359,
+        "micro_f1": 0.5284938941655359,
+        "macro_f1": 0.2439742559460869,
+        "mock": 0.5513709015956859,
+        "mock_se": 0.022372796598112393,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "837dacbc4feeb5e935671055765d954135019f5b2eb208a959b48c37a3d0d1c8"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.5295315682281059,
+        "micro_f1": 0.5295315682281059,
+        "macro_f1": 0.24875519695002712,
+        "mock": 0.5270654494593767,
+        "mock_se": 0.023837532841523696,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "916fbc4702cea722f5833ef7489f0640f6f66a11c599909d3526ccc8a9baa8f7"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.5315682281059063,
+        "micro_f1": 0.5315682281059063,
+        "macro_f1": 0.24587175562648542,
+        "mock": 0.5530738259806639,
+        "mock_se": 0.023621234598071028,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "7c259fa949b65772fb1046b236af0d7953bd9843151a605342dc3d1492fdee9a"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.5315682281059063,
+        "micro_f1": 0.5315682281059063,
+        "macro_f1": 0.24462756127072063,
+        "mock": 0.531167710517553,
+        "mock_se": 0.023771008980850206,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "5f944f19af71a2b88c47f806ace5d33e4cba16fc2535237eae78515c250f2871"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.8820604602174353,
+        "lMAE": 0.6482269676056,
+        "NSE": 0.5006515327375543,
+        "R2": 0.5214540957421496,
+        "F1": 0.631578947368421
+      },
+      "n_test_rows": 116,
+      "identity_hash": "9749acdcebc5f7450a8d869c84c41a3af0ac0ed40c6308a7f72e01040d66739d"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.882768569616632,
+        "lMAE": 0.6469254141966325,
+        "NSE": 0.47880942561039463,
+        "R2": 0.49289883458177136,
+        "F1": 0.6666666666666666
+      },
+      "n_test_rows": 116,
+      "identity_hash": "38d481a66e85f0ece26973c38a064e429f3f9954515deb2ef3d97440d1d8d9d3"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.8835808766907173,
+        "lMAE": 0.650867235974812,
+        "NSE": 0.4789089373020914,
+        "R2": 0.49578199988550414,
+        "F1": 0.6190476190476191
+      },
+      "n_test_rows": 116,
+      "identity_hash": "bfa43f5356b00b6aa29c2fd3850459e1b07d8c57ca4ff7dd485ed5153d9cc195"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.8547580445199026,
+        "lMAE": 0.6027516651875672,
+        "NSE": -0.126902063484861,
+        "R2": 0.020472881369302517,
+        "F1": 0.5
+      },
+      "n_test_rows": 124,
+      "identity_hash": "c0c0fe2f7c67da2f0fa67baf1917d61b3b466ac6956e13146cd1987509cec1b1"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8563172879268472,
+        "lMAE": 0.613887386296238,
+        "NSE": -0.04430600792545958,
+        "R2": 0.031070212038491106,
+        "F1": 0.5
+      },
+      "n_test_rows": 124,
+      "identity_hash": "0e6dfb370cf50d4240aaea1ba974ab1fc74c7a5c078f124d5f26529135363af5"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.8461201052017355,
+        "lMAE": 0.5996972312309803,
+        "NSE": -0.03702780709322484,
+        "R2": 0.03223868906968757,
+        "F1": 0.5
+      },
+      "n_test_rows": 124,
+      "identity_hash": "73dc82594f164583b33e2cfee7679fffc68e6f6da538b52168b352fa13060856"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.8040666617064975,
+        "lMAE": 0.6140611696399116,
+        "NSE": 0.2267007313730005,
+        "R2": 0.25636898696250277,
+        "F1": 0.2222222222222222
+      },
+      "n_test_rows": 134,
+      "identity_hash": "b6054bdea4f6a6a6ae7c84d546a8a735125f7344751f73f128f4041b383270a1"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8172140520926344,
+        "lMAE": 0.6259553000607504,
+        "NSE": 0.2778612639451358,
+        "R2": 0.31055649089997356,
+        "F1": 0.3157894736842105
+      },
+      "n_test_rows": 134,
+      "identity_hash": "0f81bc62489c0d95cf97505f313b4bf2f94798d9880c66d7b50b83fb4eec0664"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.8169450732171363,
+        "lMAE": 0.6195971713067578,
+        "NSE": 0.1825786168296013,
+        "R2": 0.2104865609340956,
+        "F1": 0.2
+      },
+      "n_test_rows": 134,
+      "identity_hash": "5e57f3a000d7201358cdd6639f732d79b95cef61b15a25f02fd3832c6f00677e"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.7762796837663042,
+        "lMAE": 0.615824554225863,
+        "NSE": 0.04570634202374302,
+        "R2": 0.12776695625657697,
+        "F1": 0.7252747252747253
+      },
+      "n_test_rows": 162,
+      "identity_hash": "92efe22eb642f7cc3cff55586361f3f384af6cd8b450d0079781eda428e3f9d2"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.7746326443984538,
+        "lMAE": 0.6053549963086567,
+        "NSE": -0.016874203103187213,
+        "R2": 0.09089034950431508,
+        "F1": 0.7311827956989247
+      },
+      "n_test_rows": 162,
+      "identity_hash": "77e6c9252491b31ae55ed1faeb4993807f7d8e301dec197a92ab90cef014a699"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.7613411165484343,
+        "lMAE": 0.5988766509473175,
+        "NSE": 0.05613714454794749,
+        "R2": 0.13239091380970386,
+        "F1": 0.7526881720430108
+      },
+      "n_test_rows": 162,
+      "identity_hash": "355b85c453d63d58754b5508a09df63ebb348d9665c9f8749f2d2638b49b797b"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.8484804489492331,
+        "lMAE": 0.6367040639175294,
+        "NSE": -0.7341411743947903,
+        "R2": 0.00436785031087731,
+        "F1": 0.23529411764705882
+      },
+      "n_test_rows": 132,
+      "identity_hash": "ac9e91b0185c5d55420b201d82cde433fa56c721d755734510bc5907655d204d"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8397087082119162,
+        "lMAE": 0.6261039940911028,
+        "NSE": -0.5163777530383471,
+        "R2": 0.006876276333178115,
+        "F1": 0.25
+      },
+      "n_test_rows": 132,
+      "identity_hash": "6d223c25e19db8e955e95acf762db494f57974b8479b63550fca193721da4b4c"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.8412319529029973,
+        "lMAE": 0.6250311710013491,
+        "NSE": -0.7038398268993173,
+        "R2": 0.004764586213760008,
+        "F1": 0.26666666666666666
+      },
+      "n_test_rows": 132,
+      "identity_hash": "ff0a1f1986a2d4e88798725e464d288b1e9505fc6df6ffc5f60d8542f839ff1d"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.6792569536293608,
+        "lMAE": 0.5299242950276577,
+        "NSE": 0.22267982274304343,
+        "R2": 0.4463777211521609,
+        "F1": 0.7368421052631579
+      },
+      "n_test_rows": 149,
+      "identity_hash": "70f41b87dfd2c2ef45134a95b4e74ff0a6f7516c2e2e0db836a96942add4e807"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.6594744642843855,
+        "lMAE": 0.5048773674977519,
+        "NSE": 0.267822874253818,
+        "R2": 0.4850074801954472,
+        "F1": 0.7435897435897436
+      },
+      "n_test_rows": 149,
+      "identity_hash": "22d8800a17c247e871fc6c0c248a5293d2812d3c61985bb2fa4dcabf0bfcc117"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.657162839394846,
+        "lMAE": 0.5035719865822104,
+        "NSE": 0.3123627316854479,
+        "R2": 0.5070809003861297,
+        "F1": 0.7435897435897436
+      },
+      "n_test_rows": 149,
+      "identity_hash": "f017a90a3963007b812a9e13b144607c15740ac08b2c91312088944eeb4729db"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.6065906722080376,
+        "lMAE": 0.44541905521928143,
+        "NSE": -0.09289864099630818,
+        "R2": 0.08650721798067139,
+        "F1": 0.6966292134831461
+      },
+      "n_test_rows": 151,
+      "identity_hash": "d9a81e4ee2900f7ab5dc61e1445d4d9665ad7dff63f9d5cb8fe5b6899959f333"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.610223959790993,
+        "lMAE": 0.4529779301722833,
+        "NSE": -0.07230744166376324,
+        "R2": 0.09741519634131587,
+        "F1": 0.7111111111111111
+      },
+      "n_test_rows": 151,
+      "identity_hash": "8db1a6e5a917dfdb63be4269f56b1c6a39f5d8c1f012f0668c31c645ddb4ca1b"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.6247812187620728,
+        "lMAE": 0.4595203426374204,
+        "NSE": -0.15169718713332614,
+        "R2": 0.07286534342793209,
+        "F1": 0.6896551724137931
+      },
+      "n_test_rows": 151,
+      "identity_hash": "f3904af7fc9a9d855b9e9fcc4cabd0aad17d98a2ac993b89c4b7c0b8da5324af"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "9c3ce171a48aaa5ed7db9c96b7613c0c7f8215af33c6b9c45457a6ff60da0b93"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.16560798548094374,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "c7644627ddbebbdab8eb3f2606acf6e097cf463a7ae1d136f0988c01014e7529"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "e3cc19f5d8e3dfa21d0e4c670df9fce1cf441caf5b1fe4d8c565637f7041a9ce"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "b5a4fa4f571e9e8b447b70d4b5e338516c8673326fcc1704bd26b63cffc53bcf"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "a8d8d34e25d4292aa79eaf850a614816a0962f5b28fed16835fe5ae25e020133"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "a86d4c3e31849dc33d6e12ae219afab81214712ae15d35782357786eeaeee53f"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49559322033898306,
+        "micro_f1": 0.49559322033898306,
+        "macro_f1": 0.18083467447970397,
+        "mock": 0.5155033203292544,
+        "mock_se": 0.021023755244511153,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "d06d35215bd8619e6c3c24ca6fe6e07dc11572870da79e9d8a3e5d8efeb7b766",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "b8978bf7f25d4911e3a9270ee13093d705bc48723f7492b77e95edd76b6868d3",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "3b6d1ca3ef54b77443528f7ee4b0cfffbc3440b23a45906398711f2cbfe66a44",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49559322033898306,
+        "micro_f1": 0.49559322033898306,
+        "macro_f1": 0.18083467447970397,
+        "mock": 0.5155033203292544,
+        "mock_se": 0.021023755244511153,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "95d3eb6274247c2d48c0fa6f99cca8efab95bc01fa11ca64346257b3a2c24cc6",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv0",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5140327320939602,
+        "mock_se": 0.021035349685451826,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 78518,
+      "identity_hash": "9490105069290486d9699d0cc34e0986c92066a24c96d934924dbae6ac6f121b",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.16575840145322435,
+        "mock": 0.5207527395869185,
+        "mock_se": 0.021612497116943262,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "dfcb8d8194a793f2b9a4a87c49a16b9dcce44eeac7688512ebdde42c7fe8d088"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49627118644067797,
+        "micro_f1": 0.49627118644067797,
+        "macro_f1": 0.1703176839383294,
+        "mock": 0.520383274310411,
+        "mock_se": 0.021617227042907094,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "c46360e521bde4f70d39d80381a0a38e14604570d9d4adcacee6fd4cca785626"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.179695885509839,
+        "mock": 0.519837882421598,
+        "mock_se": 0.02161675095655618,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "1388acd3d07dfb3786c885622b22c460052b18fe1f8f3bda21d0d6123c88692b"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5207527395869185,
+        "mock_se": 0.021612497116943262,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "53a335c7194ff6d46281d097a2cf994950c9c19b0e7ba3c38f11f6d9516be42b"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49627118644067797,
+        "micro_f1": 0.49627118644067797,
+        "macro_f1": 0.16773078804099556,
+        "mock": 0.5211527395869184,
+        "mock_se": 0.02161278398610139,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "081c61ceff2b839ddbad90985c1bf5ff302d337e5d7b8ae705a45d9ecbb82a36"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.4969491525423729,
+        "micro_f1": 0.4969491525423729,
+        "macro_f1": 0.1917825891945682,
+        "mock": 0.5184832842208938,
+        "mock_se": 0.021632901893617593,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "0172f5af782711c9d88f5c4beb4b82191a35324e632672d8821dd58b2a5e4c20"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.4942372881355932,
+        "micro_f1": 0.4942372881355932,
+        "macro_f1": 0.16575716234652116,
+        "mock": 0.5197668240939607,
+        "mock_se": 0.021616930850397342,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "9e0bd5b610fc9c3efef184949edf2d25a8dfb62a83527b7708debee7c9b14c59",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.4976271186440678,
+        "micro_f1": 0.4976271186440678,
+        "macro_f1": 0.20780987475699067,
+        "mock": 0.5218928740138951,
+        "mock_se": 0.021612971090025097,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "0e02e6e93c4a84a577fa14e7e1e4116d37a4b2d2f1563e7f030fff6a1fd1655a",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.16590909090909092,
+        "mock": 0.5207527395869185,
+        "mock_se": 0.021612497116943262,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "7f7d122be6f7e0354991242ab7b6ade8c68411214f342d07a37f8d575dd45fda",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.4942372881355932,
+        "micro_f1": 0.4942372881355932,
+        "macro_f1": 0.16575716234652116,
+        "mock": 0.5197668240939607,
+        "mock_se": 0.021616930850397342,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "dcb783d45bac736a1cdbea3b6aa224a8bcab325632245e47e41658bc83f12183",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.4976271186440678,
+        "micro_f1": 0.4976271186440678,
+        "macro_f1": 0.20780987475699067,
+        "mock": 0.5218928740138951,
+        "mock_se": 0.021612971090025097,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "90437470ecfd325d3f162f9d6397dcd1c2c442d9f85979d59959b71ac39bb82a",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv1",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.16590909090909092,
+        "mock": 0.5207527395869185,
+        "mock_se": 0.021612497116943262,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 81691,
+      "identity_hash": "e9739498469e4b5d0c23b34c85910a57d611007131a16cc3eaaa4e91271701eb",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5403014914260784,
+        "mock_se": 0.021991669732531333,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "c87d25eef8c66296cf39c92f92fd8c8f1eb21ee70568f82a49127ade0a02b058"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49627118644067797,
+        "micro_f1": 0.49627118644067797,
+        "macro_f1": 0.19421617092287782,
+        "mock": 0.5408698458348566,
+        "mock_se": 0.021991948429873422,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "0823630fd750fa766c8f9b1e4cc5cb4d8e1b93fcd10ab65321b31f1b2ae35c05"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.4976271186440678,
+        "micro_f1": 0.4976271186440678,
+        "macro_f1": 0.21976438252260921,
+        "mock": 0.5412876004040473,
+        "mock_se": 0.021992202242671895,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "ebf939745da43c47cea452d935b36ca990aa60dd6c6b54bfd30ac14371de8a1c"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5403014914260784,
+        "mock_se": 0.021991669732531333,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "1a17a0fdcdcb6cfc93397aa5d70550daa6309bc804ee597023be5a10ff0aaa43"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5403014914260784,
+        "mock_se": 0.021991669732531333,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "60f12d138005c837ebdc1d6c752b5f1239b0bfbd480afa6b4da6a646ca873ff4"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49491525423728816,
+        "micro_f1": 0.49491525423728816,
+        "macro_f1": 0.1655328798185941,
+        "mock": 0.5403014914260784,
+        "mock_se": 0.021991669732531333,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "22fc4bfe3f3efefcfc9b7cbf8c7195d11ace401915eae49eeeb93ec80d8cf653"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49559322033898306,
+        "micro_f1": 0.49559322033898306,
+        "macro_f1": 0.16674850046312534,
+        "mock": 0.5405103687106737,
+        "mock_se": 0.021991804410781628,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "39401921cb68d87a0da90deb426d2a170284bd75fcfd31b5e3973c4ebfda8dee",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49830508474576274,
+        "micro_f1": 0.49830508474576274,
+        "macro_f1": 0.2208030335757314,
+        "mock": 0.5418953431007778,
+        "mock_se": 0.02199171403925813,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "70bb84b1d2646a4f1f3036e937d73d6d93d7fb588ffa3226157eef636b23e96c",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.4976271186440678,
+        "micro_f1": 0.4976271186440678,
+        "macro_f1": 0.21729635358601274,
+        "mock": 0.5412604224658573,
+        "mock_se": 0.0219905501524699,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "5d9323f5678c0314a3b07550f8f46adca44b77c4f83a95d420f151fb04e1a934",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49559322033898306,
+        "micro_f1": 0.49559322033898306,
+        "macro_f1": 0.16674850046312534,
+        "mock": 0.5405103687106737,
+        "mock_se": 0.021991804410781628,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "ffb11d15219b375716da4e50acd7175042910c6321914e0c579a4618de2a25e3",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49830508474576274,
+        "micro_f1": 0.49830508474576274,
+        "macro_f1": 0.2208030335757314,
+        "mock": 0.5418953431007778,
+        "mock_se": 0.02199171403925813,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "1ded9356c5f4d1751bfdc15663766bd147ace9430ea459af05c160c3e6e98584",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv2",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.4976271186440678,
+        "micro_f1": 0.4976271186440678,
+        "macro_f1": 0.21729635358601274,
+        "mock": 0.5412604224658573,
+        "mock_se": 0.0219905501524699,
+        "n_vessels": 1475
+      },
+      "n_test_rows": 79214,
+      "identity_hash": "66e48c93f0e23b4c264e12f0284057da97526fdc571d6b530aef95d399f99054",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.4972862957937585,
+        "micro_f1": 0.4972862957937585,
+        "macro_f1": 0.20437924669101765,
+        "mock": 0.5384449690026009,
+        "mock_se": 0.022375327966858805,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "086887b1d318671a49a708a9a0d807463d9a316538ab0afefa3981aea0e34c71"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49592944369063774,
+        "micro_f1": 0.49592944369063774,
+        "macro_f1": 0.18027025271227182,
+        "mock": 0.5383444516337907,
+        "mock_se": 0.022374362699685773,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "dedc9cbf3828bc1901cc4f9ccb438ba11e51a2c8b17db824c528999e3436bde5"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49592944369063774,
+        "micro_f1": 0.49592944369063774,
+        "macro_f1": 0.18034576888080073,
+        "mock": 0.5383444516337907,
+        "mock_se": 0.022374362699685773,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "0f1aadac2b6b0f15c2f0513da463478b1581cd6542b4696114da4538ebabacf0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.49525101763907736,
+        "micro_f1": 0.49525101763907736,
+        "macro_f1": 0.16560798548094374,
+        "mock": 0.5381493296825712,
+        "mock_se": 0.022374223664767386,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "d3faf3ff985fb034f856f73fbb6d555f3e97d9eb248038e87f3943899733a007"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.49525101763907736,
+        "micro_f1": 0.49525101763907736,
+        "macro_f1": 0.16575840145322435,
+        "mock": 0.5381493296825712,
+        "mock_se": 0.022374223664767386,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "4ad12918f6560aa1a41098e40010c669d462ac83c5d24de70b2e4d5c51b793c5"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49525101763907736,
+        "micro_f1": 0.49525101763907736,
+        "macro_f1": 0.16560798548094374,
+        "mock": 0.5381493296825712,
+        "mock_se": 0.022374223664767386,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "11e4b694ad2e384f3a5ea8f98e5a364ef56d2fb893912e19bf235bf7ecd7c1c9"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.4966078697421981,
+        "micro_f1": 0.4966078697421981,
+        "macro_f1": 0.19136280765724703,
+        "mock": 0.5385395735850103,
+        "mock_se": 0.02237449758348243,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "43b023cbef4e68157c0f87354029c4fc2e5a70ba84648fcdca9051fd48176052",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.4972862957937585,
+        "micro_f1": 0.4972862957937585,
+        "macro_f1": 0.19291814059625692,
+        "mock": 0.5392292287574241,
+        "mock_se": 0.022375780322500715,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "0f72dacc7d639fcda85f670e4302de5a889bd1fc28446c23c2aa4f5019477c84",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49592944369063774,
+        "micro_f1": 0.49592944369063774,
+        "macro_f1": 0.1917002511535541,
+        "mock": 0.5383472658927027,
+        "mock_se": 0.022374551619716465,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "3acc232aa97edafd9d74b3c9608a3e7c1885732af27803e83a4502b374f8be2b",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.4966078697421981,
+        "micro_f1": 0.4966078697421981,
+        "macro_f1": 0.19136280765724703,
+        "mock": 0.5385395735850103,
+        "mock_se": 0.02237449758348243,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "a7cc9454bbc639bc3ebd8c161eff67f56858575b4228dabe2c249b40b194c5fd",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.4972862957937585,
+        "micro_f1": 0.4972862957937585,
+        "macro_f1": 0.19291814059625692,
+        "mock": 0.5392292287574241,
+        "mock_se": 0.022375780322500715,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "2d615b41491ef60bbcc426d45ec9aacedf931a9e0a145a1b2048a4f6fb33d1ea",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv3",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.49592944369063774,
+        "micro_f1": 0.49592944369063774,
+        "macro_f1": 0.1917002511535541,
+        "mock": 0.5383472658927027,
+        "mock_se": 0.022374551619716465,
+        "n_vessels": 1474
+      },
+      "n_test_rows": 78938,
+      "identity_hash": "dccd9546c647e04173edf9c5b36e8d3240770672dda4883337ea48e24dda7ff2",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.4955872369314325,
+        "micro_f1": 0.4955872369314325,
+        "macro_f1": 0.18019377072631512,
+        "mock": 0.514497855705695,
+        "mock_se": 0.023886043690868514,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "0cfca3e4a430726e5e735bb4a82533c17a660985d6c496597c8ec6b9197a4158"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.4942294636795655,
+        "micro_f1": 0.4942294636795655,
+        "macro_f1": 0.17094648040066332,
+        "mock": 0.5128832763720717,
+        "mock_se": 0.02388959612431923,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "dbb81c540ea3329c31f874b36c2d6239df5a9feec9f553cf0e2fcc910a19f126"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.4969450101832994,
+        "micro_f1": 0.4969450101832994,
+        "macro_f1": 0.20022887203661954,
+        "mock": 0.5127142872001293,
+        "mock_se": 0.023891414633924194,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "8659ba9776090850ecd0c0102cb58ebc1176633db96d699c2e0ef5b9250f0201"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.4955872369314325,
+        "micro_f1": 0.4955872369314325,
+        "macro_f1": 0.16568315932818883,
+        "mock": 0.5154314200111398,
+        "mock_se": 0.023886937305554235,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "d3d19bb0f789950c138a159489312a82dfe1cd53f650d1d57201b1d7c491e5d3"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.4955872369314325,
+        "micro_f1": 0.4955872369314325,
+        "macro_f1": 0.16568315932818883,
+        "mock": 0.5154314200111398,
+        "mock_se": 0.023886937305554235,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "dd8eb2cc6ac786b7b0dd192d15298109197439b4e1a49a1ac6783467d6187539"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.4955872369314325,
+        "micro_f1": 0.4955872369314325,
+        "macro_f1": 0.16948568492665297,
+        "mock": 0.51544266525979,
+        "mock_se": 0.023887094508788384,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "d1f707fed1dcbb4f6ab9a8bbcd3b7aa4a451c7d6b92dd6d9b99c25c39eaaa100"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.4969450101832994,
+        "micro_f1": 0.4969450101832994,
+        "macro_f1": 0.19554122842269123,
+        "mock": 0.5148948780382011,
+        "mock_se": 0.02388626884569229,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "62978fe343fa2e5053ebbd48b07edb14175280a19607f6bc60fed0d5d7ed93a6",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.4955872369314325,
+        "micro_f1": 0.4955872369314325,
+        "macro_f1": 0.18203700787584604,
+        "mock": 0.514497855705695,
+        "mock_se": 0.023886043690868514,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "26aef6229a24d6d52bbe4f9d6f8b3d573cedd7ced268a7cb2ba0bc2c47ad85fb",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.4969450101832994,
+        "micro_f1": 0.4969450101832994,
+        "macro_f1": 0.18602505639698302,
+        "mock": 0.5150949175965857,
+        "mock_se": 0.023886122174138,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "52ea1739ced138088b1b4973f6f435ad879c17490efaf93cffaa246dc26cf2fc",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "acc": 0.4969450101832994,
+        "micro_f1": 0.4969450101832994,
+        "macro_f1": 0.19554122842269123,
+        "mock": 0.5148948780382011,
+        "mock_se": 0.02388626884569229,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "5f02b8e86e85a54547f4de5a690737d76c70773234e97470e38234aba4ce1e00",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "acc": 0.4955872369314325,
+        "micro_f1": 0.4955872369314325,
+        "macro_f1": 0.18203700787584604,
+        "mock": 0.514497855705695,
+        "mock_se": 0.023886043690868514,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "6af4c6b3b560bfeb0eef19c748ac3a54571dd26a4b64b349c42ebe83b297fcd7",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "fishing",
+      "fold": "cv4",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "acc": 0.4969450101832994,
+        "micro_f1": 0.4969450101832994,
+        "macro_f1": 0.18602505639698302,
+        "mock": 0.5150949175965857,
+        "mock_se": 0.023886122174138,
+        "n_vessels": 1473
+      },
+      "n_test_rows": 80664,
+      "identity_hash": "faa7f500b977899ee10c123b6eb2d6818839e76a18fed70b8118c29cba42c95e",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9905541725459057,
+        "lMAE": 0.6753718801018918,
+        "NSE": 0.423046215797647,
+        "R2": 0.44637201195198434,
+        "F1": 0.5641025641025641
+      },
+      "n_test_rows": 116,
+      "identity_hash": "a89638e27e03211ab814d902cb582cba0d7fcefe2e1c3113b9ace1fd6c3d8f7a"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9802712776736702,
+        "lMAE": 0.6973043850989621,
+        "NSE": 0.3089499774542783,
+        "R2": 0.3920648673196564,
+        "F1": 0.4375
+      },
+      "n_test_rows": 116,
+      "identity_hash": "4d3a8b4e32768f26a60ac7e72a9a58b511ec0fb35590c76569992923e89f7a9f"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 1.0004548994028244,
+        "lMAE": 0.6668250396890636,
+        "NSE": 0.15569153443409933,
+        "R2": 0.4484582544360955,
+        "F1": 0.6530612244897959
+      },
+      "n_test_rows": 116,
+      "identity_hash": "8855c3f3e687ce4bb23ec2edb6d860a806b64022f878551b52ed83b64fabca29"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9979277525538418,
+        "lMAE": 0.6755403005001166,
+        "NSE": 0.41238840045897207,
+        "R2": 0.43827835820236916,
+        "F1": 0.5853658536585366
+      },
+      "n_test_rows": 116,
+      "identity_hash": "9b9d8c2cc49328e632a5754ccdfe8b5cd85d752b24cc9e417f3ffc9d73ca55bf"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 1.0021140504573218,
+        "lMAE": 0.6682579616238783,
+        "NSE": 0.3417963501226069,
+        "R2": 0.4477896430784065,
+        "F1": 0.5909090909090909
+      },
+      "n_test_rows": 116,
+      "identity_hash": "d858db94d3a813ba3e3f613b5b5dc4536b33e4be281597a06e45ce603b1acbb0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9926530495334172,
+        "lMAE": 0.6726408493839916,
+        "NSE": 0.4268159573880258,
+        "R2": 0.4560345819486566,
+        "F1": 0.5853658536585366
+      },
+      "n_test_rows": 116,
+      "identity_hash": "07c04a57ec3ddc83d876cafc94f5569c8131ec24d856de44edba41665f3e2fea",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9929370762239508,
+        "lMAE": 0.6760828991769132,
+        "NSE": 0.41869236731698445,
+        "R2": 0.4509260787111786,
+        "F1": 0.5714285714285714
+      },
+      "n_test_rows": 116,
+      "identity_hash": "5e3bae28748007ef9adf2aa6262b06676ecf8fe2f432f9a4be2477d2a02a3758",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9910473700463014,
+        "lMAE": 0.6850150638045766,
+        "NSE": 0.40516268667583577,
+        "R2": 0.42573021300209146,
+        "F1": 0.6153846153846154
+      },
+      "n_test_rows": 116,
+      "identity_hash": "6e4633269720d47b896f05097056ed2a42d3b9d18bedca6df90fada4ee0396ba",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9929342793467295,
+        "lMAE": 0.6760794446445675,
+        "NSE": 0.41868318718875863,
+        "R2": 0.450964677097184,
+        "F1": 0.5714285714285714
+      },
+      "n_test_rows": 116,
+      "identity_hash": "d9e27126d91da149d47d2bc780fe111c1e0dc587d89cfc4fffa57d272558ae8e",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2019",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.991031257909501,
+        "lMAE": 0.6850245520948808,
+        "NSE": 0.4051306835994849,
+        "R2": 0.4256965404715731,
+        "F1": 0.6153846153846154
+      },
+      "n_test_rows": 116,
+      "identity_hash": "863f3892e3286fef28b53292339ab6babba770d1bfa97da6d2183b6bd8bf0ab0",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9567625808166285,
+        "lMAE": 0.6386189128341736,
+        "NSE": -0.5983316616141492,
+        "R2": 0.043640987457457744,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "70feaab63317bdbd971e33d6e506087cf93a0939c8b0ee8f9942c2e481e60be0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9541553715543124,
+        "lMAE": 0.6385787338536029,
+        "NSE": -0.8548628734544308,
+        "R2": 0.04618082990295876,
+        "F1": 0.2222222222222222
+      },
+      "n_test_rows": 124,
+      "identity_hash": "9828f4a12749b5de750b7684803e0419864a62298db4e9aa22a2444cb41da774"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9502381159439671,
+        "lMAE": 0.6312640215716873,
+        "NSE": -0.53578306069617,
+        "R2": 0.04523979107390458,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "30d0845475b31b246f2696e9bc969265fc1e31aecb2d9cb63e414fd35b3d99f7"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9751680885986169,
+        "lMAE": 0.6605331403218495,
+        "NSE": -0.44322523699310246,
+        "R2": 0.04146075171834976,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "fbc043088a38ec8bf31ba0b15b8076f93f34a715d24a0400fbdb69c9a804f3ff"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9767739998169611,
+        "lMAE": 0.6436877062857255,
+        "NSE": -1.07416123705215,
+        "R2": 0.039587909627131344,
+        "F1": 0.25
+      },
+      "n_test_rows": 124,
+      "identity_hash": "280f70be79ac2bc99ffaa26dc29c1adf6d945003bca0c7e257632d4126451bdf"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9738067034828741,
+        "lMAE": 0.6396174282836715,
+        "NSE": -0.9908288168628301,
+        "R2": 0.040854328074549286,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "bbb07bae6cb683344ca44073a8c1660a7b8c5e59675e40f3444327c1b267039c"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.951850110321509,
+        "lMAE": 0.6335773809054546,
+        "NSE": -0.6930485196441298,
+        "R2": 0.04827702147309725,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "afdacdc6e3d06a4ffde3158deb387dc31c480f4a8a002852636f7de3d8603adc",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9556342424069567,
+        "lMAE": 0.6302387023599988,
+        "NSE": -0.7447480579835057,
+        "R2": 0.04812911092748121,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "8bdf60ad9e33a7afface2c37c609dbd3e3a4ef13cd24d9e507e114677b540ae7",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9607405728799814,
+        "lMAE": 0.6371408623065841,
+        "NSE": -1.0332252915628488,
+        "R2": 0.043955642311067536,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "c2031f6c6b04c4e1578879851abfa09f03ff3475b8b8e35cefded62bee738438",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9518499511517449,
+        "lMAE": 0.6335808631956678,
+        "NSE": -0.6930740440540313,
+        "R2": 0.04827536911750415,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "2237c9e41c6031b18d3bc6c2889ba1c9ee712e88fb2fdf31c94bbf47f0c943cd",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9556370090341182,
+        "lMAE": 0.6302440525978913,
+        "NSE": -0.7449739749500401,
+        "R2": 0.04813092434579601,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "9074edb892f358cccdc9d69ac379c002a7d8896f5f4b0462f242c1e69d9edf10",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2020",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.960741556451716,
+        "lMAE": 0.6371405996210434,
+        "NSE": -1.0333967781781537,
+        "R2": 0.04395551159266232,
+        "F1": 0.4
+      },
+      "n_test_rows": 124,
+      "identity_hash": "99525877dc5d0243dba6e4f303e6498bcf804b31bf032518b1afaa63919cb6c4",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9469224867074847,
+        "lMAE": 0.6483084183840544,
+        "NSE": -0.11735043714965898,
+        "R2": 0.16804421200808045,
+        "F1": 0.2608695652173913
+      },
+      "n_test_rows": 134,
+      "identity_hash": "d550767db8fe312b2ce6f5b74bd40102d20c403ecf3d74abb7adad530688a2c9"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9409945745536689,
+        "lMAE": 0.6530195076875095,
+        "NSE": -0.1936211106039234,
+        "R2": 0.18319054804597817,
+        "F1": 0.25
+      },
+      "n_test_rows": 134,
+      "identity_hash": "1f22fd04aa1efd409ca178b27c96147e61b4785c26efcd8c3464f02a7e6a6a20"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9408918488263163,
+        "lMAE": 0.6633859767932486,
+        "NSE": 0.09824608908252586,
+        "R2": 0.15907617979518288,
+        "F1": 0.3
+      },
+      "n_test_rows": 134,
+      "identity_hash": "6bdba1c2521faffc0b65b8ec9c16b5e2c32f3796cf334564bcc76f5046969eee"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9658860129731062,
+        "lMAE": 0.6575386010747857,
+        "NSE": -0.40942582572319797,
+        "R2": 0.14455054486593044,
+        "F1": 0.3076923076923077
+      },
+      "n_test_rows": 134,
+      "identity_hash": "4b82de6a917b6c4f37f62bb9fac4831790f8237873d454dd59d6e6a24f390034"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9664922301550709,
+        "lMAE": 0.6585115031451769,
+        "NSE": -0.318212360030929,
+        "R2": 0.14386119031800343,
+        "F1": 0.3333333333333333
+      },
+      "n_test_rows": 134,
+      "identity_hash": "632c7d23062b4c79a291f1dac0af1cb62991c719e09a5b5003abd55e2a57bd55"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9635179987461023,
+        "lMAE": 0.6590877656256438,
+        "NSE": -0.075187144597473,
+        "R2": 0.16154678136582556,
+        "F1": 0.2608695652173913
+      },
+      "n_test_rows": 134,
+      "identity_hash": "4a589f96438b60090a7c8c4e0749a914cfb11b3ea399bd027ae14336a925f0c9"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9577158243874847,
+        "lMAE": 0.6550853513664964,
+        "NSE": -0.3907719816683599,
+        "R2": 0.1630769532294704,
+        "F1": 0.24
+      },
+      "n_test_rows": 134,
+      "identity_hash": "9f08a6cec164fe37a43bd95c03a303a2d9d656453f2a7c242ea947d8d1eafea9",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9557482107850044,
+        "lMAE": 0.6604401127136827,
+        "NSE": -0.44684508280407487,
+        "R2": 0.1694899566618958,
+        "F1": 0.38461538461538464
+      },
+      "n_test_rows": 134,
+      "identity_hash": "709c20ebbd1df1e14d0c45ddc12451287013656f9da8741a66ebb07780c6f24f",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9523595928997124,
+        "lMAE": 0.659615968042657,
+        "NSE": 0.013109542990890732,
+        "R2": 0.17754871592710808,
+        "F1": 0.2727272727272727
+      },
+      "n_test_rows": 134,
+      "identity_hash": "4bc79b68cee9d6034453611853d4c1abc6f4bfb6e8ede5d1769c88ea140145c0",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9577176255708842,
+        "lMAE": 0.6550846482318529,
+        "NSE": -0.3907186451681137,
+        "R2": 0.16306503875245051,
+        "F1": 0.24
+      },
+      "n_test_rows": 134,
+      "identity_hash": "bb9008fcd92a8a09cfb729d9940ac2caa0791b8e94ef4a4827cc85cccde313bb",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.955749190873536,
+        "lMAE": 0.6604460499645975,
+        "NSE": -0.44674134157088674,
+        "R2": 0.16945788342511678,
+        "F1": 0.38461538461538464
+      },
+      "n_test_rows": 134,
+      "identity_hash": "92403ea2839d61c65d263c307859f3b2357cf95eb71451466d24dc3d1efc32d8",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2021",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.952361704648355,
+        "lMAE": 0.6596147279032469,
+        "NSE": 0.013218158038981409,
+        "R2": 0.17755659893375805,
+        "F1": 0.2727272727272727
+      },
+      "n_test_rows": 134,
+      "identity_hash": "15c6d4d19847330fc2dae8af4f19248fb5fc01eda59d5491850e36a9441e29ed",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.7913020026415065,
+        "lMAE": 0.544214413450839,
+        "NSE": -0.0746312001385423,
+        "R2": 0.17041140307429062,
+        "F1": 0.8288288288288288
+      },
+      "n_test_rows": 162,
+      "identity_hash": "fb02deab8fda1d761e3642b84c734da17fa753bc081d2b5bb0ebe53896e65568"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8252171013909476,
+        "lMAE": 0.6004508992273078,
+        "NSE": 0.09391961508720559,
+        "R2": 0.16086301673260517,
+        "F1": 0.7920792079207921
+      },
+      "n_test_rows": 162,
+      "identity_hash": "99ed5513f53c580435e3c1a5fd445a7d1892cecdbdd92d801559075ddea9da6e"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.7929575881198545,
+        "lMAE": 0.5506994412524822,
+        "NSE": 0.04222212566546857,
+        "R2": 0.13793459934353064,
+        "F1": 0.8440366972477065
+      },
+      "n_test_rows": 162,
+      "identity_hash": "bd3ea3c9f96c57c0af8d5fbf39acd45ed726c126a9fba632530fd3a262ee1908"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.826357515324072,
+        "lMAE": 0.5553413121916698,
+        "NSE": -0.4487327241958179,
+        "R2": 0.14405996141193558,
+        "F1": 0.8205128205128205
+      },
+      "n_test_rows": 162,
+      "identity_hash": "3e7f42dd3425c9fe8bb8f506acfd6c3335a1a0cc6ab835be0f813a5524beca4c"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8262381548457063,
+        "lMAE": 0.5581377869905886,
+        "NSE": -0.5055664559097937,
+        "R2": 0.14395595227978755,
+        "F1": 0.8205128205128205
+      },
+      "n_test_rows": 162,
+      "identity_hash": "aba3ec7aef91ce2083680967b3b75395b0ca8b657c30ebaccbc5dadc64c7c93b"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.8261732314303639,
+        "lMAE": 0.5483042491251899,
+        "NSE": -0.12600491671957714,
+        "R2": 0.14392917325750007,
+        "F1": 0.8392857142857143
+      },
+      "n_test_rows": 162,
+      "identity_hash": "53b54089d1c62ce15dfda8b70550294365906246abc038f86758ba4309af7490"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.805129067685757,
+        "lMAE": 0.5477511804836591,
+        "NSE": -0.18352119448374826,
+        "R2": 0.13309474636079482,
+        "F1": 0.8288288288288288
+      },
+      "n_test_rows": 162,
+      "identity_hash": "f1222c638b3831a4e1e72ac2fc13ad816a72496e2ce40f370f290e3151633cc4",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8019803487306952,
+        "lMAE": 0.5529420976402918,
+        "NSE": 0.028284796907042775,
+        "R2": 0.12939015355465677,
+        "F1": 0.8518518518518519
+      },
+      "n_test_rows": 162,
+      "identity_hash": "c7693089499f2475b16bd7f1ad71a61965f1528200e4f84b8597fa1b4274b63d",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.8061283566347575,
+        "lMAE": 0.5508770341416612,
+        "NSE": 0.026801033426586796,
+        "R2": 0.1320571085541965,
+        "F1": 0.8440366972477065
+      },
+      "n_test_rows": 162,
+      "identity_hash": "f654617ef4f019d2b63e784f5e8c9faaed80e209b6ee4dd11cb077036c6f1961",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.8051226528528657,
+        "lMAE": 0.547751685168512,
+        "NSE": -0.18341891884263295,
+        "R2": 0.13309986660854173,
+        "F1": 0.8288288288288288
+      },
+      "n_test_rows": 162,
+      "identity_hash": "94f5e0e744a97bab9b115d22e7166c4ca769485843d3e596dfae1047673dd908",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8019821353209537,
+        "lMAE": 0.5529496840330153,
+        "NSE": 0.02837680021816469,
+        "R2": 0.12940005319010975,
+        "F1": 0.8518518518518519
+      },
+      "n_test_rows": 162,
+      "identity_hash": "426196413c32378ccb6f6c496b01fee59d76028085a6e5781461af2eda34ffcf",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2022",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.8061179681418353,
+        "lMAE": 0.5508705739191422,
+        "NSE": 0.0266962984568474,
+        "R2": 0.13204494417893178,
+        "F1": 0.8440366972477065
+      },
+      "n_test_rows": 162,
+      "identity_hash": "5e691f45460cc543c37d428d417885d1cf4ac4b1db9bd88f1ee11bc72d72ba8e",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9413595673404846,
+        "lMAE": 0.6860630778129618,
+        "NSE": -1.0869949705332642,
+        "R2": 0.004060141925673941,
+        "F1": 0.3157894736842105
+      },
+      "n_test_rows": 132,
+      "identity_hash": "87f16ae02da6363a3541043d6f5b1cac43458e00e813fb6a3191fc63001d82d3"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9498955950793754,
+        "lMAE": 0.6835699079375159,
+        "NSE": -0.8085353817236565,
+        "R2": 0.004163608126400566,
+        "F1": 0.23529411764705882
+      },
+      "n_test_rows": 132,
+      "identity_hash": "35335518571938b81b56e8430726c464fd85b5c1328f595e9620085ef65cab6c"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9289894095780192,
+        "lMAE": 0.6769514328102064,
+        "NSE": -0.8192282381881955,
+        "R2": 0.004332730151181902,
+        "F1": 0.23529411764705882
+      },
+      "n_test_rows": 132,
+      "identity_hash": "b7bffbecb45ba324160180d67b7ee42c582d076dbb684a097c24d895056fc5c3"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9487520575482599,
+        "lMAE": 0.6884659721876791,
+        "NSE": -1.2316057486946046,
+        "R2": 0.0037220549587987026,
+        "F1": 0.2222222222222222
+      },
+      "n_test_rows": 132,
+      "identity_hash": "2a1f8725b10e7d22534c8cc0d277f08261718e84b050e1aaa1ec6efb8ea5d9ac"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9597750607653662,
+        "lMAE": 0.6892810250170505,
+        "NSE": -0.9301322450450393,
+        "R2": 0.004033590177704358,
+        "F1": 0.23529411764705882
+      },
+      "n_test_rows": 132,
+      "identity_hash": "59a58108f56419192b52cd76a5cada3c7be4ca9be6d31104f50c71e6afd6d0e3"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9565228197577403,
+        "lMAE": 0.6914364954526716,
+        "NSE": -1.106239328832248,
+        "R2": 0.003927021328635737,
+        "F1": 0.2222222222222222
+      },
+      "n_test_rows": 132,
+      "identity_hash": "b1b0bdedecf050eaec1938705993f1c75b39e3a8cc6a167941ebba2110a6196a"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9448981252992563,
+        "lMAE": 0.6873241229276921,
+        "NSE": -1.2689613022336848,
+        "R2": 0.0035456083779573074,
+        "F1": 0.3157894736842105
+      },
+      "n_test_rows": 132,
+      "identity_hash": "7e3bde4f26355cd0c2ee57ef7e03fa175555fdb8961cdfcc0f6235899b104d65",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9449354278817788,
+        "lMAE": 0.6862883575761994,
+        "NSE": -1.037475968296548,
+        "R2": 0.0035122389004500513,
+        "F1": 0.2222222222222222
+      },
+      "n_test_rows": 132,
+      "identity_hash": "62e8be592b2daaa2c586d5524b22188cd2a09050fd2bc442ea861d93fd7b0ae5",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9397823495558988,
+        "lMAE": 0.6893880858469694,
+        "NSE": -1.3749630160619617,
+        "R2": 0.0030573119220461222,
+        "F1": 0.3157894736842105
+      },
+      "n_test_rows": 132,
+      "identity_hash": "8ea8056581f6f76f67d16f09fd72f98bf9db1494aeb43aa2ffb213a2d7b1c9dc",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.9448956443316551,
+        "lMAE": 0.6873197724800599,
+        "NSE": -1.2686328760859515,
+        "R2": 0.003545828544429589,
+        "F1": 0.3157894736842105
+      },
+      "n_test_rows": 132,
+      "identity_hash": "20c67abe224fe3a4b80ccaefce0adbc592bfb3b6c8401fc831f42ec5660cdc9f",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.9449323919530908,
+        "lMAE": 0.6862887930400579,
+        "NSE": -1.0374487284198066,
+        "R2": 0.003512162613708494,
+        "F1": 0.2222222222222222
+      },
+      "n_test_rows": 132,
+      "identity_hash": "c5c3e173c251c06a7e66c9486be73e021c135391fd5e96e3b592ab38cd73ce8d",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2023",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.93978622656945,
+        "lMAE": 0.6893911295361418,
+        "NSE": -1.3752696959571278,
+        "R2": 0.0030570416262293847,
+        "F1": 0.3157894736842105
+      },
+      "n_test_rows": 132,
+      "identity_hash": "58571bce8c3189f848810eced0a43a37b7d7a469421c6f5ddfcfa6689a558c29",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.734885298087581,
+        "lMAE": 0.5142647124317847,
+        "NSE": 0.2903527091788929,
+        "R2": 0.4502374854684147,
+        "F1": 0.7777777777777778
+      },
+      "n_test_rows": 149,
+      "identity_hash": "b8e309622dd5ad2e401ead02767e5fd0fe1df09c23ca89b8c68650a7c2424f77"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.7503067616357492,
+        "lMAE": 0.5341849796263727,
+        "NSE": 0.04148822248290518,
+        "R2": 0.4630962228092319,
+        "F1": 0.7555555555555555
+      },
+      "n_test_rows": 149,
+      "identity_hash": "e9bd9f441cb33cb3bd961bdf1f61081a9254701b937d85b06f12c50845ba7c43"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.7384643716353255,
+        "lMAE": 0.5221452495513712,
+        "NSE": 0.4364036565064704,
+        "R2": 0.45505735638382155,
+        "F1": 0.7816091954022989
+      },
+      "n_test_rows": 149,
+      "identity_hash": "6037502e5b2cb1923710703eeb15e4c9700cba86696e1cd2f69de3208b7621a4"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.7670111122556027,
+        "lMAE": 0.5400733135606196,
+        "NSE": -0.008875535256312128,
+        "R2": 0.4500026377400763,
+        "F1": 0.7777777777777778
+      },
+      "n_test_rows": 149,
+      "identity_hash": "aa6f0ccc85932dab08465fe1ea82dd4ff7e9aca329aa9f220d4a957282011b96"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.7748747116892599,
+        "lMAE": 0.5491157239330029,
+        "NSE": 0.08089735168620882,
+        "R2": 0.44432850083339326,
+        "F1": 0.7472527472527473
+      },
+      "n_test_rows": 149,
+      "identity_hash": "94672f96d69423cdb8d71918916cccf9f6a8bb3da42ffa1fc67263b2fb8245ef"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.7733357002689976,
+        "lMAE": 0.5522803798533693,
+        "NSE": 0.3017310588985246,
+        "R2": 0.44929085955933257,
+        "F1": 0.7586206896551724
+      },
+      "n_test_rows": 149,
+      "identity_hash": "a2bf16c61d2d5f6d4dbbab09f556aa1fedaa79790e2e166ce56c933ce3ed0e73"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.7484261568218472,
+        "lMAE": 0.5307588330552989,
+        "NSE": 0.2508932888029004,
+        "R2": 0.453902630642477,
+        "F1": 0.7777777777777778
+      },
+      "n_test_rows": 149,
+      "identity_hash": "4a9bbcab67c97e7f173d33cdc0d692fb2fcfd3a322fbb202dd2c290ff25540d4",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.7529907301289063,
+        "lMAE": 0.5348534698718735,
+        "NSE": 0.28227114102889683,
+        "R2": 0.4525515222850028,
+        "F1": 0.7640449438202247
+      },
+      "n_test_rows": 149,
+      "identity_hash": "fdd2efdb089251d86b38e9e5b75c44de167eb3a0fc048f3e11ad87e3cbec02f2",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.761420480073505,
+        "lMAE": 0.5356737686597365,
+        "NSE": 0.3766223040102832,
+        "R2": 0.4404141668153286,
+        "F1": 0.75
+      },
+      "n_test_rows": 149,
+      "identity_hash": "559b1c5d6f9ca54e2faa50c1766d9ed01f6e3bf7bf313ba394ea6fa61e2841c6",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.748426587629214,
+        "lMAE": 0.5307629562891077,
+        "NSE": 0.2509574717906341,
+        "R2": 0.4539189544697566,
+        "F1": 0.7777777777777778
+      },
+      "n_test_rows": 149,
+      "identity_hash": "e19a90cff67c6bcf6a9b3f4079c99a3d5e57c05933132dde0ce8e47e9444e8f7",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.7529835160151588,
+        "lMAE": 0.5348440964539368,
+        "NSE": 0.2823307086236362,
+        "R2": 0.4525959219502179,
+        "F1": 0.7640449438202247
+      },
+      "n_test_rows": 149,
+      "identity_hash": "e94d7988fceb72641d5c6d1b9c38374e7467a0085ffc6e08b5be9dd84a9eac9d",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2024",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.7614192363867303,
+        "lMAE": 0.5356708230114428,
+        "NSE": 0.3766162288374858,
+        "R2": 0.44042351169906757,
+        "F1": 0.75
+      },
+      "n_test_rows": 149,
+      "identity_hash": "3a21b3e93539fbd3b25034f7d4c08d9b7c942b06132601cbe9d548992ff8242b",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.6493538145548272,
+        "lMAE": 0.45032647976993045,
+        "NSE": -0.6464379179297739,
+        "R2": 0.08254031634632789,
+        "F1": 0.7755102040816326
+      },
+      "n_test_rows": 151,
+      "identity_hash": "6daae8b012d4b720a2aab719ca514e634af7203a3c76098536c06a4d2641bb3e"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.6341986978063118,
+        "lMAE": 0.44703677317299517,
+        "NSE": -0.2734110154502509,
+        "R2": 0.10296867754693667,
+        "F1": 0.7628865979381443
+      },
+      "n_test_rows": 151,
+      "identity_hash": "1335657b4f867b901f91fcf73a1acebbcc508a5b0c13904dc66056d9b12b4e70"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.6555136951917793,
+        "lMAE": 0.4690094318436119,
+        "NSE": -0.08968370807657422,
+        "R2": 0.10499882797506153,
+        "F1": 0.7446808510638298
+      },
+      "n_test_rows": 151,
+      "identity_hash": "68547d49e4c51a7f5abac6b5a1a876de729af09bd27bcd22d339aa02aa93223d"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.6736946054932058,
+        "lMAE": 0.4754341682548466,
+        "NSE": -0.26893613464811295,
+        "R2": 0.10783337189758545,
+        "F1": 0.7391304347826086
+      },
+      "n_test_rows": 151,
+      "identity_hash": "cd6f2d316051ffdb325870bc45e4e4dbc1b1f6797e78650d946c9684bf90b0e0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.6968390554925595,
+        "lMAE": 0.4971139058374832,
+        "NSE": -0.9091366882420313,
+        "R2": 0.09365895622822447,
+        "F1": 0.7184466019417476
+      },
+      "n_test_rows": 151,
+      "identity_hash": "ff16d1e71a0dc9b8e0d0f467d584be9e47caf87f56a2c1edd6f1cb679e7bcd58"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.6936359663908964,
+        "lMAE": 0.49362202210398093,
+        "NSE": -0.5844379359085832,
+        "R2": 0.10926030371942956,
+        "F1": 0.75
+      },
+      "n_test_rows": 151,
+      "identity_hash": "1d59975f110900b4c04e999dbf69e6bf176ecf3f338a54e53cd97b9d2c470322"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.6598234392625768,
+        "lMAE": 0.4631000781549896,
+        "NSE": -0.5638621866633946,
+        "R2": 0.09942153675001407,
+        "F1": 0.7676767676767676
+      },
+      "n_test_rows": 151,
+      "identity_hash": "d87fb88675f8ad3c6c9b5e4e359c8c3728a0136eb0063213c87acd333044c3be",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.6602084012529063,
+        "lMAE": 0.47151420505379243,
+        "NSE": -0.6928092489282791,
+        "R2": 0.10739322245293832,
+        "F1": 0.7755102040816326
+      },
+      "n_test_rows": 151,
+      "identity_hash": "a8f7b4154aed103cd7ad7e52c2ce2c002190e976589330f1f9f05ed0a02993f0",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.6621625222037673,
+        "lMAE": 0.4710750637457935,
+        "NSE": -0.35050438672757434,
+        "R2": 0.10488765901280821,
+        "F1": 0.7578947368421053
+      },
+      "n_test_rows": 151,
+      "identity_hash": "0bcaba06e241a48f6c9c2289ffe6cbabde386891442690ea2bfd2eb49600ae5c",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.6598124193723934,
+        "lMAE": 0.4631027645950461,
+        "NSE": -0.5638128542275544,
+        "R2": 0.09940501153385042,
+        "F1": 0.7676767676767676
+      },
+      "n_test_rows": 151,
+      "identity_hash": "c79a3480033d091c9612c5b34914f8cce0a94a6bffc36cc2bb90d1d7743b2709",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.6601944150113216,
+        "lMAE": 0.4715006816579099,
+        "NSE": -0.6925119125230559,
+        "R2": 0.10739750201844561,
+        "F1": 0.7755102040816326
+      },
+      "n_test_rows": 151,
+      "identity_hash": "2d1f3becd0e1d09ef04c7e7234a9a8fe3b27b1146e0bb138ed32585f631a0d7d",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "rolling_2025",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.6621690177118327,
+        "lMAE": 0.4710832862016061,
+        "NSE": -0.35050656458268103,
+        "R2": 0.1048803397360555,
+        "F1": 0.7578947368421053
+      },
+      "n_test_rows": 151,
+      "identity_hash": "792753d61c53bdf6d0860ec4f2233efc0cc220ec0e09cabd5ec8678dbc0f8bed",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "catboost",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.7659852856481589,
+        "lMAE": 0.5899581989178475,
+        "NSE": 0.01612921979548798,
+        "R2": 0.12094764701846579,
+        "F1": 0.72
+      },
+      "n_test_rows": 124,
+      "identity_hash": "ff353e7ca15254b630dd421a1f17a9e7c1f655291ad19dffe91661f3f9c8077e"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "catboost",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.7829318147393383,
+        "lMAE": 0.6041783869461747,
+        "NSE": 0.02866274100370736,
+        "R2": 0.11407993766077731,
+        "F1": 0.6611570247933884
+      },
+      "n_test_rows": 124,
+      "identity_hash": "a5db7ff65748d4603b081330962d739d8698d2de600d1abfa109adca80d473c6"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "catboost",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.790395888751308,
+        "lMAE": 0.6089930720033562,
+        "NSE": 0.03720060032521111,
+        "R2": 0.12272142481532947,
+        "F1": 0.7401574803149606
+      },
+      "n_test_rows": 124,
+      "identity_hash": "9e36764e3193e691c7587b7ece5a2c55fdb162e051333c287b40a62ae1f443f1"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.8766954399789687,
+        "lMAE": 0.6131904989870369,
+        "NSE": 0.01839992276740099,
+        "R2": 0.11319723414818107,
+        "F1": 0.8493150684931506
+      },
+      "n_test_rows": 124,
+      "identity_hash": "7a15b5b8a5268acd463f8a6c3bab01e5c017786f222794528e9e6c1f0b146469"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8633519081695729,
+        "lMAE": 0.6064213462233294,
+        "NSE": 0.07661363851579372,
+        "R2": 0.11519229218801427,
+        "F1": 0.8413793103448276
+      },
+      "n_test_rows": 124,
+      "identity_hash": "34a733cfda46fa3b7d2a2301dc990d1d5d799fb770aa7456f2fe4c18214e4238"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.8464471493331188,
+        "lMAE": 0.5926678891635915,
+        "NSE": 0.05846878994432425,
+        "R2": 0.10100507634565957,
+        "F1": 0.8493150684931506
+      },
+      "n_test_rows": 124,
+      "identity_hash": "7bd78d3b3e32f100b780ce6acadebead74076b873bf1621763c5edd275421343"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "matched_gru",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.894032030707886,
+        "lMAE": 0.6367649554216507,
+        "NSE": 0.017633477405721076,
+        "R2": 0.11312162378163951,
+        "F1": 0.8226950354609929
+      },
+      "n_test_rows": 124,
+      "identity_hash": "f724ff1f0758a866189e2c9ac567aac1982a019754c0b2298fe5321c69442aef"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "matched_gru",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.903074742819624,
+        "lMAE": 0.6309552344801412,
+        "NSE": -0.48000925951913564,
+        "R2": 0.12014036905251126,
+        "F1": 0.8356164383561644
+      },
+      "n_test_rows": 124,
+      "identity_hash": "12e2ba9a2229ce9d21376cb23461881f3d98e937f9319ffeac05f60669b2a100"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "matched_gru",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.9003022822966602,
+        "lMAE": 0.6327443313271554,
+        "NSE": -0.27408434906779355,
+        "R2": 0.12100770058609268,
+        "F1": 0.8413793103448276
+      },
+      "n_test_rows": 124,
+      "identity_hash": "4121ff2fbb4912169de169878ea8a85ec8d62bff2daa0a41ac641f14832b579c"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "connectome",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.8572182644079142,
+        "lMAE": 0.6122917513533681,
+        "NSE": 0.026083090866629743,
+        "R2": 0.07567375194351723,
+        "F1": 0.8251748251748252
+      },
+      "n_test_rows": 124,
+      "identity_hash": "e08b3cf8b53a0848d36a116466d85b747df2c35c228081acc89a6bbabd03d3fd",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "connectome",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8619638684780025,
+        "lMAE": 0.6026370286488693,
+        "NSE": -0.027067286866374163,
+        "R2": 0.07634362844735824,
+        "F1": 0.8435374149659864
+      },
+      "n_test_rows": 124,
+      "identity_hash": "8a859051ebc5d2a46625fb5707f78ee98a53ea701a03c7de494fc7e4f432a5b2",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "connectome",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.869400772533542,
+        "lMAE": 0.6141296712999491,
+        "NSE": -0.028379106657290043,
+        "R2": 0.10631481912169737,
+        "F1": 0.8356164383561644
+      },
+      "n_test_rows": 124,
+      "identity_hash": "24beefe29c41a0daac297ca1abd6f73b4ca9c233576ec58160ac9cbe6a83af61",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "rewired",
+      "seed": 0,
+      "point_scores": {
+        "lRMSE": 0.8572157347010854,
+        "lMAE": 0.6122839840780319,
+        "NSE": 0.026079580801224855,
+        "R2": 0.07567233430183253,
+        "F1": 0.8251748251748252
+      },
+      "n_test_rows": 124,
+      "identity_hash": "ca253d87034d81c838582bfb6b1509af6b58a2b212f9f4fbe05b4b5f8fe8c58c",
+      "pool_sha256": "d2ac5af5c544464a137571c4faf2bc21751c1eae2b66325fbed6d801907ebf97"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "rewired",
+      "seed": 1,
+      "point_scores": {
+        "lRMSE": 0.8619593570079808,
+        "lMAE": 0.6026478287761698,
+        "NSE": -0.027059255015662087,
+        "R2": 0.07632421873959085,
+        "F1": 0.8435374149659864
+      },
+      "n_test_rows": 124,
+      "identity_hash": "a06bddf1f8ddaaa9a9454caa84582168af5c6bf7d40e773644a4497935f6b454",
+      "pool_sha256": "ac4dd1cf08c0aaf5e9b95a3e78955b1d2f6c6dd71b02fb03d41222bd23deeb45"
+    },
+    {
+      "task": "algae",
+      "fold": "official_2026",
+      "model": "rewired",
+      "seed": 2,
+      "point_scores": {
+        "lRMSE": 0.8693852583718381,
+        "lMAE": 0.6141432608209779,
+        "NSE": -0.02833646731970285,
+        "R2": 0.10627919822824752,
+        "F1": 0.8356164383561644
+      },
+      "n_test_rows": 124,
+      "identity_hash": "d9eef55eabec50c69b9d4b5c70cc1a1e136f80542de384a42e1a4302aaaedeca",
+      "pool_sha256": "5c151c86f2a5c9a6a73815edb00f8713c0e64b11d638fb76015ede7f4f1663a0"
+    }
+  ],
+  "method": "Independent point equations and complete-index provenance checks, no metric-module reuse",
+  "limits": [
+    "Cluster uncertainty and between-seed variability are reported separately.",
+    "Historical2026 test exposure remains; this is exploratory reevaluation.",
+    "OfficialTestA/B labels and verified weakTestB matching are unavailable."
+  ],
+  "browser_qa": {
+    "pass": true,
+    "output": "REPORT BROWSER QA PASS 7 figures; 17 links\n",
+    "error": ""
+  }
+}

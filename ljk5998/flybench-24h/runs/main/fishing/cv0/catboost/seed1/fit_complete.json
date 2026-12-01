@@ -1,0 +1,37 @@
+{
+  "status": "fit_complete",
+  "identity_hash": "800721c1e8f13890fe3eb1460bc527f498c25c79831b0eb8f132843153d8d6f8",
+  "model": "catboost",
+  "checkpoint": "best.cbm",
+  "checkpoint_sha256": "2f8cc308677ba116f1b741c7088dde1d761e221b2e6293cabae2382c4d692201",
+  "trainable_parameters": null,
+  "selected_iteration": 186,
+  "tree_count": 187,
+  "best_validation_loss": 1.037088839187243,
+  "train_seconds": 10.044325399998343,
+  "validation_seconds": null,
+  "examples_seen": 800,
+  "unique_training_examples_seen": 800,
+  "selected_training_pool_size": 800,
+  "updates_completed": null,
+  "epochs_completed": null,
+  "full_dataset_passes": null,
+  "iterations_evaluated": 287,
+  "stop_reason": "early_stopping",
+  "test_prediction_used": false,
+  "reference_not_equal_optimizer_budget": true,
+  "task": "fishing",
+  "fold": "cv0",
+  "seed": 1,
+  "dataset_fingerprint": "4adb19b458606c90a7cc823dcc20d43ea37afa1c5f4a1b87255411a86a6b4d10",
+  "selected_counts": {
+    "train": 800,
+    "valid": 1475,
+    "test": 78518
+  },
+  "full_split_counts": {
+    "train": 238816,
+    "valid": 81691,
+    "test": 78518
+  }
+}

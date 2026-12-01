@@ -1,0 +1,6 @@
+# Files generated when reproducing the benchmark locally
+/flybench-24h/data/
+/flybench-24h/runs/reproduction/
+/flybench-24h/node_modules/
+/flybench-24h/.pytest_cache/
+/flybench-24h/catboost_info/

@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "task": "algae",
+  "fold": "rolling_2019",
+  "dataset_sha256": "e39ccb10234f038b9ee1dc62db402172ed48de30b233ae2242a9b0e23deb1668",
+  "dataset_fingerprint": "ad5d6a5489640272a98f9b4a95fc75e8990723d30195950dc691d22ff4f0ed59",
+  "source_sha": {
+    "raw_npz": "e39ccb10234f038b9ee1dc62db402172ed48de30b233ae2242a9b0e23deb1668",
+    "metadata": "d24f32e23005f1170dc2237bb70dbf5fae261e8c1f50a4b2d3ceb2041908a9ba",
+    "splits": "3d7281acd0fd020389e206a0cb394f4326c180cba8da546eeb8bffc7c89f3bc9"
+  },
+  "shape": [
+    2754,
+    56,
+    52
+  ],
+  "split_counts": {
+    "train": 618,
+    "valid": 117,
+    "test": 116
+  },
+  "selected_counts": {
+    "train": 618,
+    "valid": 117,
+    "test": 116
+  },
+  "split_id_hashes": {
+    "train": "8e4acfac0f4737e0db42165a63045a25cf38e1112a18f0dae8e1a519495dd291",
+    "valid": "112c7fe5994de6d2fbeef275d6c5b2ba1b18db5d000c9a6274bed3bcbab89fa4",
+    "test": "1ab00164b5ce9604e1018dc3012b6c850eb15a3e9d1281f66449ea09c1f310fa"
+  },
+  "selected_id_hashes": {
+    "train": "8e4acfac0f4737e0db42165a63045a25cf38e1112a18f0dae8e1a519495dd291",
+    "valid": "112c7fe5994de6d2fbeef275d6c5b2ba1b18db5d000c9a6274bed3bcbab89fa4",
+    "test": "1ab00164b5ce9604e1018dc3012b6c850eb15a3e9d1281f66449ea09c1f310fa"
+  },
+  "full_valid_count": 117,
+  "full_test_count": 116,
+  "full_test_kept": true,
+  "group_counts": {
+    "train": 4,
+    "valid": 4,
+    "test": 4
+  },
+  "group_disjoint": null,
+  "group_policy": "Stations intentionally recur across chronological folds",
+  "selection_seed": 20263135,
+  "selection_independent_of_model_and_init_seed": true,
+  "max_train_days": null,
+  "max_valid_days": null,
+  "max_train_examples": 800,
+  "training_strata": "station and base year",
+  "test_day_cap": null,
+  "record_count_summary": {
+    "train": null,
+    "valid": null,
+    "test": null
+  },
+  "transformer": {
+    "clip": [
+      -20.0,
+      20.0
+    ],
+    "fit_index_sha256": "7beb798c7aa853fa6cdacf1412c7e7865d7a00b5c3a8cc0a000368dc160cb013",
+    "fit_rows": 618,
+    "fit_sample_id_sha256": "8e4acfac0f4737e0db42165a63045a25cf38e1112a18f0dae8e1a519495dd291",
+    "fixed_age_policy": "Age channels are already capped365 days and divided by365",
+    "fixed_feature_divisors": {},
+    "mean": [
+      18.63447163276412,
+      8.103799864959782,
+      9.71180066617892,
+      1.6449953676384395,
+      5.530351367569389,
+      15.493261743018294,
+      1.94135543566595,
+      14.8880114386681,
+      9.954082876390258,
+      20.56089921100358,
+      7.053871945976192,
+      1.543351247254587,
+      69.84006924652358,
+      6.541400835206934,
+      15.48253653212431
+    ],
+    "median": [
+      19.399999618530273,
+      8.100000381469727,
+      9.699999809265137,
+      1.399999976158142,
+      4.5,
+      13.800000190734863,
+      2.238046169281006,
+      16.299999237060547,
+      11.0,
+      22.5,
+      0.8999999761581421,
+      1.2999999523162842,
+      71.5999984741211,
+      7.300000190734863,
+      15.3100004196167
+    ],
+    "policy": "train-window-only; repeated historical dates retain repeated window weight",
+    "schema_version": 1,
+    "std": [
+      5.920759256295076,
+      0.35799638972659,
+      1.818966002699099,
+      1.0274108692115322,
+      5.376130956373525,
+      10.208696256528409,
+      1.4962160004999443,
+      9.71650902371026,
+      10.168987167032805,
+      9.742482315938267,
+      14.520314633976263,
+      0.8430680262250818,
+      15.777327219013019,
+      3.9673170021464217,
+      6.848861183841312
+    ],
+    "task": "algae",
+    "value_features": 15
+  },
+  "transformer_sha256": "5aefa5d796670f7cbd207c68894d11a618c9461337748f36b7e82f0bbff447a4",
+  "transformer_fit_sample_id_sha256": "8e4acfac0f4737e0db42165a63045a25cf38e1112a18f0dae8e1a519495dd291",
+  "preprocessor_cache_identity": "40ab729a0e02ec4af02a612d5815f8c77792e154b2c805ec0c6c6d42c561a900",
+  "mmap_X": false,
+  "fingerprint_policy": "SHA256 verified once per path/size/mtime_ns; DATAIO_VERIFY_HASH=1 forces verification"
+}

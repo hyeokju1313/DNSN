@@ -1,0 +1,21 @@
+{
+  "model": "gru",
+  "seed": 1,
+  "input_features": 52,
+  "embedding": 32,
+  "outputs": 1,
+  "head": "55->64->1",
+  "brain_parameter_target": 5620,
+  "graph_neurons": 139255,
+  "graph_edges": 15091983,
+  "graph_sha256": "bb9d7c99137438c9830b0e5428a62775847991c9b65b30a3dc7112cfdd5fee38",
+  "microsteps": 1,
+  "same_trainable_budget_is_not_same_state_compute_or_fixed_prior": true,
+  "hidden": 128,
+  "core": "GRU",
+  "layers": 1,
+  "common_head_initialization_seed": 810,
+  "trainable_parameters": 74648,
+  "parameter_budget_difference": 69028,
+  "parameter_budget_relative_difference": 12.282562277580071
+}

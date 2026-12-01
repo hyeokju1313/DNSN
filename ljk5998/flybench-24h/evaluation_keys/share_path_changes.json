@@ -1,0 +1,66 @@
+{
+  "runs/main/official_2026_lock.json": {
+    "training_run_sha256": "bf9b62ba0be124e2cf32850169df4788677093c909f64747642fbbd424762780",
+    "shared_file_sha256": "2dd67931c120a53d6e0333ca0586c03bab907acc9321dec2dd028f5c2102ee0d"
+  },
+  "runs/main/algae/official_2026/catboost/seed0/metrics.json": {
+    "training_run_sha256": "b1b720ea431a0b8aa391a06bb4710bfc284aa43300e35b5f463610a5707941af",
+    "shared_file_sha256": "4027ebe9e2d0845997f1555f61892f9558f6b822ac6d94a8b415663e855e2dbb"
+  },
+  "runs/main/algae/official_2026/catboost/seed1/metrics.json": {
+    "training_run_sha256": "569906e0d8d46e37a2a7473708f76aefdea149463ca260a2eeb9f1512a3dcebe",
+    "shared_file_sha256": "6f97c6f3b5265bc3f7c02b58b84c628eede9435bd4d8c7b8420562fec90fa840"
+  },
+  "runs/main/algae/official_2026/catboost/seed2/metrics.json": {
+    "training_run_sha256": "c93a2b168762f56f21a389999ace27da96b441d8c058e9e8b2ebfb642c77548b",
+    "shared_file_sha256": "15e1d07bdece3e26878ef4023840f572d07d48806d9c0790d108f0294967d879"
+  },
+  "runs/main/algae/official_2026/connectome/seed0/metrics.json": {
+    "training_run_sha256": "f40a0724823ccfd3fa8a957e68347caaf7e9657d4446ea9ed6cb1b9a04261d9a",
+    "shared_file_sha256": "6db0a3ab1550693d360ac810886c99079e6a13c89274ddedf69948fdae899154"
+  },
+  "runs/main/algae/official_2026/connectome/seed1/metrics.json": {
+    "training_run_sha256": "8ed51b9383ad4907f0bc807677a55e2abdc15acb172ca80a65a70e052c76acf3",
+    "shared_file_sha256": "37e19dafe08484caf46f10ba4efb5f93096d58e1f558b01a8672ff9d2afd9f4c"
+  },
+  "runs/main/algae/official_2026/connectome/seed2/metrics.json": {
+    "training_run_sha256": "7963b54ad9df223fec13afc27b8a31b78ea6a2ccb27fc1283e3ab2242da11e1b",
+    "shared_file_sha256": "8a4eed35ffddd04b3a7fc8e581344623ad251e343ac5936e9f4d0b254884be64"
+  },
+  "runs/main/algae/official_2026/gru/seed0/metrics.json": {
+    "training_run_sha256": "6409557af385e7695a9ebbd3c99b7d690c6555b72078f292fa4dc2f89580def5",
+    "shared_file_sha256": "52915370b1b7db9604e1feeb6ce9f25fb4fede5d963ba0a34358b6fa45e99747"
+  },
+  "runs/main/algae/official_2026/gru/seed1/metrics.json": {
+    "training_run_sha256": "b2700a04a41d0a85e7e56944da9ccef93cebcf3b4e5b81a72448a1d6243c6468",
+    "shared_file_sha256": "351fdec76d0824fb8f8cceeceb3b79a832a78981d809c6cd071be8bcfc2c5502"
+  },
+  "runs/main/algae/official_2026/gru/seed2/metrics.json": {
+    "training_run_sha256": "1f0300db499a5a6376729913bfc7e5f8b05582686909292b1ff0d4bcb3a74278",
+    "shared_file_sha256": "0cb0f242e5c3e783f3c90d1dc74700f5a0836e4e2487ce682daddd18e059222d"
+  },
+  "runs/main/algae/official_2026/matched_gru/seed0/metrics.json": {
+    "training_run_sha256": "ecc2c634fa3fd2c40319f2228fc3aecd3020b2426408f00f45c2c33ea3951634",
+    "shared_file_sha256": "5c831e950b2296b13d0a3ae08aff76e6f8ca8324e025bee3797fcb743a5d4329"
+  },
+  "runs/main/algae/official_2026/matched_gru/seed1/metrics.json": {
+    "training_run_sha256": "7f80209eb87ce726af692f13e25a742569127c19a38628397954d1691592e3d1",
+    "shared_file_sha256": "4261854a26a88d6f6f6a1067ffea90fca5336846359183139bcd3ef9519fbd34"
+  },
+  "runs/main/algae/official_2026/matched_gru/seed2/metrics.json": {
+    "training_run_sha256": "8b4ca184a532a3ca23d6bf03e3759c88764f40bdda1030bb556f4d4688398c0b",
+    "shared_file_sha256": "bbb997b8ca01d2deedfdd84f8d98db188614682d93efcf30ab7561ee77364568"
+  },
+  "runs/main/algae/official_2026/rewired/seed0/metrics.json": {
+    "training_run_sha256": "bc92b1635a484f2740f74b23ca536da6c690bb75f4b0e64b7eb98f3387898f10",
+    "shared_file_sha256": "6fa2354464ef69738297714b0b5bc99ec42ab8e47cf51f7286b7a5abd26bac5d"
+  },
+  "runs/main/algae/official_2026/rewired/seed1/metrics.json": {
+    "training_run_sha256": "d3d36db47a5e73843b0758dc9ac2c2e66503c966def6066471ebc850db54dc6a",
+    "shared_file_sha256": "f11d77f8991fd9fdabf630bb3dd34876716bfda923e46fa42f7a22c6bad052a3"
+  },
+  "runs/main/algae/official_2026/rewired/seed2/metrics.json": {
+    "training_run_sha256": "b04d674a2cb858f89bfb5b2f9a3ed183fcd8558f8f1dd287e4012eaa1bd2bb1e",
+    "shared_file_sha256": "c36e65572a2feceb8917266fbc2fb457d869ec1cdf044c053c643bb7f13508e2"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "FlyWire FAFB",
+  "materialization": 783,
+  "annotation_release": "v2.1.0",
+  "files": [
+    {
+      "name": "annotations_v783_v2.1.0.tsv",
+      "url": "https://raw.githubusercontent.com/flyconnectome/flywire_annotations/v2.1.0/supplemental_files/Supplemental_file1_neuron_annotations.tsv",
+      "bytes": 27015208,
+      "sha256": "30be6c73975a70c56d930e27911f36455d3886e15abf383b78edd2a5d679e0b6",
+      "expected_md5": null
+    },
+    {
+      "name": "proofread_connections_783.feather",
+      "url": "https://zenodo.org/api/records/10676866/files/proofread_connections_783.feather/content",
+      "bytes": 852022274,
+      "sha256": "24f960ae3e7d4f8cd30db3b62e99fb5179cc3d1e76d8c155bfb441e9737d3faf",
+      "expected_md5": "f48f972d262323a102aed49af1396b8a"
+    }
+  ],
+  "license": "Source data: CC BY-NC 4.0; see https://home.flywire.ai/guidelines"
+}

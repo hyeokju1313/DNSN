@@ -1,0 +1,39 @@
+{
+  "pass": true,
+  "images": [
+    {
+      "src": "fishing_comparison.png",
+      "loaded": true
+    },
+    {
+      "src": "fishing_confusion.png",
+      "loaded": true
+    },
+    {
+      "src": "algae_comparison.png",
+      "loaded": true
+    },
+    {
+      "src": "algae_year_station.png",
+      "loaded": true
+    },
+    {
+      "src": "algae_predictions.png",
+      "loaded": true
+    },
+    {
+      "src": "learning.png",
+      "loaded": true
+    },
+    {
+      "src": "resources.png",
+      "loaded": true
+    }
+  ],
+  "localLinks": 17,
+  "mobile": {
+    "viewport": 360,
+    "body": 360
+  },
+  "errors": []
+}

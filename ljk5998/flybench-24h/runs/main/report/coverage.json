@@ -1,0 +1,40 @@
+{
+  "expected_cases": 195,
+  "completed_cases": 195,
+  "missing_cases": [],
+  "models": [
+    "catboost",
+    "gru",
+    "matched_gru",
+    "connectome",
+    "rewired"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "folds": {
+    "fishing": [
+      "cv0",
+      "cv1",
+      "cv2",
+      "cv3",
+      "cv4"
+    ],
+    "algae": [
+      "rolling_2019",
+      "rolling_2020",
+      "rolling_2021",
+      "rolling_2022",
+      "rolling_2023",
+      "rolling_2024",
+      "rolling_2025",
+      "official_2026"
+    ]
+  },
+  "all_complete": true,
+  "case_count_unit": "completed evaluations with predictions.npz and metrics.json; fitting progress is reported separately",
+  "official_2026_scored_only_after_completed_prediction_file": true,
+  "features_X_loaded": false
+}

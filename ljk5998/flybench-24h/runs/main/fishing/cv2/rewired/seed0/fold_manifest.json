@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "task": "fishing",
+  "fold": "cv2",
+  "dataset_sha256": "0d856273d793d86b164f4d8985e3dc3558ec0c6528072f48bd19df9a4764bc3a",
+  "dataset_fingerprint": "4adb19b458606c90a7cc823dcc20d43ea37afa1c5f4a1b87255411a86a6b4d10",
+  "source_sha": {
+    "raw_npz": "0d856273d793d86b164f4d8985e3dc3558ec0c6528072f48bd19df9a4764bc3a",
+    "metadata": "ba4d16d906f3fdb10b32e2f0916432d45a9722ba035f9f9bfd6a454073f93789",
+    "raw_X_npy": "fa2c5b22941e5ba20aa4aa876bfedfad42bcf677fd8b23e7775e1121b96cbebe"
+  },
+  "shape": [
+    399025,
+    24,
+    30
+  ],
+  "split_counts": {
+    "train": 240873,
+    "valid": 78938,
+    "test": 79214
+  },
+  "selected_counts": {
+    "train": 800,
+    "valid": 1474,
+    "test": 79214
+  },
+  "split_id_hashes": {
+    "train": "932110e9421b448a0552795ef39709b930e60c236202db11037f2273e034c37b",
+    "valid": "dcf7d28fe7e2f339bac29eb8fd8694043340aa81f0c0b81789eded20dedadd64",
+    "test": "91b6a37b6bd6e94cb752e1e6d7ea2a83d76dfc12424ca3ea904389b23502c2c5"
+  },
+  "selected_id_hashes": {
+    "train": "2757a578d6d124af471a68f4a57316e9483cae900443146f9c4260c35a46c059",
+    "valid": "547c2482bbf69eff1f7ad71ab19dc5d9389a4f6ee16e12ec20112e9b903ddbdb",
+    "test": "91b6a37b6bd6e94cb752e1e6d7ea2a83d76dfc12424ca3ea904389b23502c2c5"
+  },
+  "full_valid_count": 78938,
+  "full_test_count": 79214,
+  "full_test_kept": true,
+  "group_counts": {
+    "train": 4423,
+    "valid": 1474,
+    "test": 1475
+  },
+  "group_disjoint": {
+    "train_valid": true,
+    "train_test": true,
+    "valid_test": true
+  },
+  "group_policy": "Disjoint vessels",
+  "selection_seed": 20261118,
+  "selection_independent_of_model_and_init_seed": true,
+  "max_train_days": 1,
+  "max_valid_days": 1,
+  "max_train_examples": 800,
+  "training_strata": "gear after one day per vessel",
+  "test_day_cap": null,
+  "record_count_summary": {
+    "train": {
+      "sum": 6111,
+      "min": 1,
+      "median": 5.0,
+      "max": 24
+    },
+    "valid": {
+      "sum": 11175,
+      "min": 1,
+      "median": 5.0,
+      "max": 24
+    },
+    "test": {
+      "sum": 788807,
+      "min": 1,
+      "median": 7.0,
+      "max": 24
+    }
+  },
+  "transformer": {
+    "clip": [
+      -20.0,
+      20.0
+    ],
+    "fit_index_sha256": "7eebaabe7273867713d191d1a5f8af5d709dde863fa6e4cda9224610f2fa53b4",
+    "fit_rows": 800,
+    "fit_sample_id_sha256": "2757a578d6d124af471a68f4a57316e9483cae900443146f9c4260c35a46c059",
+    "fixed_age_policy": "Raw hours_since_geometry is capped at24 by preparation; divide by24 to get0..1 for every model family",
+    "fixed_feature_divisors": {
+      "25": 24.0
+    },
+    "mean": [
+      1.6304034759796953,
+      0.2928463596750673,
+      0.04418498663968227,
+      0.2543022496212014,
+      0.0555636802210779,
+      0.00026054184232483145,
+      0.24001533952323673,
+      0.9026936287698603,
+      0.8589643106463457,
+      0.3908245482317443,
+      3.3661816355586054,
+      1.1582431028969586,
+      35.206080768505736,
+      128.0144271938006,
+      0.0008391632194798748,
+      0.0011022926339791473,
+      0.002595144090719567,
+      0.003421204944910651,
+      0.3900405328075431,
+      1.0035297213616505,
+      -0.00010977569514328304,
+      5.291754811374005e-06,
+      -0.0011618405647656161,
+      -0.0016424936121277045
+    ],
+    "median": [
+      0.12186317890882492,
+      0.01564735174179077,
+      0.010208689607679844,
+      0.02399362064898014,
+      0.007651937659829855,
+      0.0,
+      0.27297940850257874,
+      0.8406990766525269,
+      0.8326233625411987,
+      0.14736787974834442,
+      3.4011974334716797,
+      1.0986123085021973,
+      35.05107498168945,
+      128.0783233642578,
+      7.856742013245821e-05,
+      7.935309258755296e-05,
+      0.00019666666048578918,
+      0.00019166666606906801,
+      0.3689320385456085,
+      0.005435522645711899,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "policy": "train-window-only; repeated historical dates retain repeated window weight",
+    "schema_version": 1,
+    "std": [
+      7.127947215766944,
+      1.3055802847641986,
+      0.16319190772215147,
+      0.9705719136560467,
+      0.20065774851638404,
+      0.3506637024131628,
+      0.434176161449682,
+      0.5414096294494606,
+      0.4889073599596997,
+      4.459242472559272,
+      0.6328593137694024,
+      0.32741120184502864,
+      0.7175070637421584,
+      0.6940292088174477,
+      0.003368610223022481,
+      0.004860954382419133,
+      0.010368830545092918,
+      0.01524424050268074,
+      0.2188829861176487,
+      6.063239725190269,
+      0.007816859918410886,
+      0.011294255357470528,
+      0.20390764221232305,
+      0.22012556612297807
+    ],
+    "task": "fishing",
+    "value_features": 24
+  },
+  "transformer_sha256": "aeccfc2a0a905d723cc471743e2a3ca3148e20a4d0ffe85f3e81d7b09e35fc4a",
+  "transformer_fit_sample_id_sha256": "2757a578d6d124af471a68f4a57316e9483cae900443146f9c4260c35a46c059",
+  "preprocessor_cache_identity": "28e562158be19334f2dab39a9dcbb7cdcfc35ab9519904054313a92866cc7707",
+  "mmap_X": true,
+  "fingerprint_policy": "SHA256 verified once per path/size/mtime_ns; DATAIO_VERIFY_HASH=1 forces verification"
+}

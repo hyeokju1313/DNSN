@@ -1,0 +1,16 @@
+{
+  "completed_cases": 195,
+  "expected_cases": 195,
+  "full_scope_seed_rows": 63,
+  "prediction_fold_indices_checked": true,
+  "duplicate_global_OOF_rows_rejected": true,
+  "vessel_label_fold_conflicts_rejected": true,
+  "X_never_accessed": true,
+  "worker_manifest_declared_hashes_checked_when_present": true,
+  "cases_with_fold_manifests": 195,
+  "shared_fold_selection_scaler_checked_when_present": true,
+  "testB_evaluated": false,
+  "official2026_has_prediction_files": true,
+  "seed_sd_and_paired_bootstrap_separate": true,
+  "warnings": []
+}

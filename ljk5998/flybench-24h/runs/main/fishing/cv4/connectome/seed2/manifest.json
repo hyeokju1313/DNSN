@@ -1,0 +1,93 @@
+{
+  "identity": {
+    "task": "fishing",
+    "fold": "cv4",
+    "model": "connectome",
+    "seed": 2,
+    "config": {
+      "protocol": "METRICS_24h_nonlinear_800_1000_v1",
+      "tasks": [
+        "fishing",
+        "algae"
+      ],
+      "models": [
+        "catboost",
+        "gru",
+        "matched_gru",
+        "connectome",
+        "rewired"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "batch_size": 1,
+      "eval_graph_batch": 128,
+      "eval_other_batch": 512,
+      "checkpoint_tokens": 0,
+      "max_epochs": 5,
+      "max_train_batches_per_epoch": 200,
+      "ensure_full_train_pass": true,
+      "min_epochs": 5,
+      "patience": 8,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "gradient_clip": 1.0,
+      "cpu_threads": 4,
+      "device": "cuda",
+      "graph_path": "../wholebrain-resource-check/data/graph.npz",
+      "control_cache": "data/controls",
+      "max_train_days": 1,
+      "max_valid_days": 1,
+      "selection_seed": 20261116,
+      "catboost_iterations": 3000,
+      "catboost_depth": 6,
+      "catboost_learning_rate": 0.05,
+      "catboost_early_stopping": 100,
+      "phase_lock_path": "runs/main/official_2026_lock.json",
+      "bootstrap_repeats": 5000,
+      "bootstrap_seed": 20261116,
+      "bootstrap_confidence": 0.9,
+      "min_gpu_free_mib": 1800,
+      "epoch_definition": "Five validation rounds of 200 batch-one updates. Shared stratified training pool of at most 800 rows. Eligible checkpoints have seen the entire selected pool.",
+      "fishing_primary": "vessel accuracy=microF1; external1103v2 weighted mock reported separately",
+      "algae_target": "log10(cells+1) minus causal ly_k0; inverse add ly_k0 and lowerclip0",
+      "test_b": "not evaluated: no verified accident-match labels or hourly anomaly task in available sources",
+      "prior_test_exposure": "2026 targets were evaluated in older projects; this restarted final assessment is exploratory despite new freeze/once-only inference guard",
+      "max_train_examples": 800
+    },
+    "config_sha256": "e86aaba95f6d58f9dbe4075a5d097c09022bf33e1539875e81981f99e8cda2c4",
+    "source_hashes": {
+      "runner.py": "02ef6dc38988e8ad41e6dc4c7e52c371f412e1efc1bc6cab801667946b1aaec4",
+      "train_case.py": "d742b6e0e8b3f07ab81967e78bb67801bb45637cd6dd503713433c116d8e0f1f",
+      "models.py": "de0e66ae49e8ca35fbf6bc1238108767c5c954d14148dbc6ac06c2c4386f73bc",
+      "neurocore.py": "98765336c27a752708e8c4b9022960c5c74b9e266ec60fe246836a536225730f",
+      "readout_modes.py": "306102d2cf2add37f45f280f4bf5b522c5ab20941c66d5cf57adb5b6f72cd7c9",
+      "controls.py": "9c653eba24bb20458905f503885e554f71203fd7a771648d5d2e3ed6be37cf30",
+      "dataio.py": "f97875334fa5c8db4795ab1cb959c32ba78ca399f1da85957488b63d581c8afe",
+      "prepare_algae.py": "481e63028bf43c21b8166bd56fbc729f907e57b06fd1c904d45acefaad760503",
+      "prepare_fishing.py": "579ef0ebcffdb4e116b5b2c42d6f9bb7dfd6fa86615546efff4d456e2bf1ba3f",
+      "metrics.py": "5cb26c621a97739ae9131fe44c69445018df7b04bc38859b9a388274f50b9ad3",
+      "common.py": "2583c759c146ff2bbfd0cc4d3fb84b6a76621db4c3e383fc066020fcfaf27894"
+    },
+    "fold_manifest_sha256": "31d38ef7d5846e335a9fc8d2e3073d012cdc1cc0f647c0caaf8dd04504a94bda",
+    "dataset_fingerprint": "4adb19b458606c90a7cc823dcc20d43ea37afa1c5f4a1b87255411a86a6b4d10",
+    "transformer_sha256": "dccefe3de32de56881205a1546c4415fd2a75dcecf244fcc834f61af892bd522",
+    "graph_sha256": "bb9d7c99137438c9830b0e5428a62775847991c9b65b30a3dc7112cfdd5fee38"
+  },
+  "identity_hash": "52ea1739ced138088b1b4973f6f435ad879c17490efaf93cffaa246dc26cf2fc",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.5.4",
+    "torch": "2.9.1+cu128",
+    "torch_cuda": "12.8"
+  },
+  "phase_policy": "fit reads train/valid only; evaluate after fit_complete and official phase lock",
+  "training_stream": {
+    "seed": 2,
+    "permutation": "NumPy default_rng(SeedSequence([seed, complete_pass, 91000])).permutation(selected_train), continuous cursor; last partial batch kept",
+    "selected_training_pool_size": 800,
+    "selected_global_indices_sha256": "6e70a7161336b79eb2950e8478b538084e7b08f9488ed592bdea85f08cb29a30"
+  }
+}

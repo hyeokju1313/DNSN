@@ -1,0 +1,1202 @@
+[
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 0,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": -0.030792186652197462,
+        "ci_low": -0.0373033098209441,
+        "ci_high": -0.024281063483450938,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 0,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": -0.00040694519804668206,
+        "ci_low": -0.0009495387954422396,
+        "ci_high": 0.00013564839934887551,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 0,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": 0.0005425935973955576,
+        "ci_low": 0.0,
+        "ci_high": 0.0012208355941399907,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 0,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 1,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": -0.03391209983722193,
+        "ci_low": -0.04028757460661969,
+        "ci_high": -0.027129679869777545,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 1,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": -0.00013564839934887551,
+        "ci_low": -0.0010851871947911151,
+        "ci_high": 0.0008138903960933086,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 1,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": 0.0014921323928377417,
+        "ci_low": 0.0005425935973955021,
+        "ci_high": 0.002577319587628857,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 1,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 2,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": -0.033369506239826374,
+        "ci_low": -0.03960933260987526,
+        "ci_high": -0.02685838307107974,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 2,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": -0.0005425935973955576,
+        "ci_low": -0.0032555615843732344,
+        "ci_high": 0.0018990775908844237,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 2,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": 0.0005425935973955576,
+        "ci_low": -0.0014921323928377417,
+        "ci_high": 0.002577319587628857,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "fishing_oof",
+    "fitted_seed": 2,
+    "metric": "accuracy_micro_f1",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7372
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "vessel",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": 0.07776134503243604,
+        "ci_low": 0.05102479706052643,
+        "ci_high": 0.10386337837742989,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": 0.0782245756735086,
+        "ci_low": 0.05277688189145257,
+        "ci_high": 0.10361733623328351,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": 0.022307582483721444,
+        "ci_low": 0.01674967943033112,
+        "ci_high": 0.027907359115278085,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": 0.022608476697765223,
+        "ci_low": 0.01714987701748902,
+        "ci_high": 0.028022135535286097,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": -0.013678270830325023,
+        "ci_low": -0.01825089336321517,
+        "ci_high": -0.009436744747304604,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": -0.013832645469119997,
+        "ci_low": -0.018214185162282678,
+        "ci_high": -0.009564243629657354,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": -2.662927915508817e-06,
+        "ci_low": -5.2421478957676015e-06,
+        "ci_high": -3.9221243952058946e-07,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": -2.8491712974476613e-06,
+        "ci_low": -5.62054886887875e-06,
+        "ci_high": -4.0585349969646245e-07,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": 0.08659956261938795,
+        "ci_low": 0.06529709504274839,
+        "ci_high": 0.10626787501396627,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": 0.0864260840349157,
+        "ci_low": 0.06403810910920815,
+        "ci_high": 0.10633206387389571,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": 0.020470324968618447,
+        "ci_low": 0.010846539489274231,
+        "ci_high": 0.03189740640928185,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": 0.021942670107499396,
+        "ci_low": 0.011179787955693854,
+        "ci_high": 0.034786040691085374,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": -0.01869426491351911,
+        "ci_low": -0.024404529551927324,
+        "ci_high": -0.013319119617707376,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": -0.01921236112979552,
+        "ci_low": -0.025300774523639952,
+        "ci_high": -0.013346910966768655,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": -2.653664615825946e-06,
+        "ci_low": -6.084680734486092e-06,
+        "ci_high": 2.4810148802068e-07,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": -3.0714078984583892e-06,
+        "ci_low": -6.693172676652814e-06,
+        "ci_high": 2.0308937698221285e-07,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": 0.0791467783963391,
+        "ci_low": 0.05786658651105869,
+        "ci_high": 0.09941363292045832,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": 0.07945187489299899,
+        "ci_low": 0.05862339156438278,
+        "ci_high": 0.09937061047139817,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": 0.028363173924880414,
+        "ci_low": 0.02489538840304361,
+        "ci_high": 0.03191275759730874,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": 0.02882573765219487,
+        "ci_low": 0.024997324224671706,
+        "ci_high": 0.03253844858800122,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": -0.016101453274688482,
+        "ci_low": -0.020200997035281998,
+        "ci_high": -0.012664206089410213,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": -0.016495032320053227,
+        "ci_low": -0.021042937058286422,
+        "ci_high": -0.012661122617762866,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_pooled",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": -2.1889087128412754e-06,
+        "ci_low": -6.9940939160240134e-06,
+        "ci_high": 2.3439921947809866e-06,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_backtest_yearly",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": -2.03949635768641e-06,
+        "ci_low": -7.020941311797204e-06,
+        "ci_high": 2.4965680727240257e-06,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 7
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "year",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": "Few independent units; seven years do not provide high-precision inference"
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": 0.11071015433080988,
+        "ci_low": 0.005994132515347619,
+        "ci_high": 0.22582944168936384,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": 0.017336590728917134,
+        "ci_low": -0.0041411045863493055,
+        "ci_high": 0.036243237198244495,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": -0.036813766299971684,
+        "ci_low": -0.05894354638497142,
+        "ci_high": -0.011149307887418818,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 0,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": -2.5297068287910562e-06,
+        "ci_low": -2.176343833670824e-05,
+        "ci_high": 1.4319307149934794e-05,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 719,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": 0.08042009343023471,
+        "ci_low": -0.012641826970787886,
+        "ci_high": 0.18183911855281207,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": 0.039722834650051,
+        "ci_low": 0.01882351205199538,
+        "ci_high": 0.05839876563123091,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": -0.041110874341621195,
+        "ci_low": -0.07531941590166545,
+        "ci_high": -0.007342482616295044,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 1,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": -4.5114700220061366e-06,
+        "ci_low": -3.55089818016352e-05,
+        "ci_high": 2.6948060828935205e-05,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 720,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "catboost",
+        "model_b": "gru",
+        "difference_b_minus_a": 0.05605126058181076,
+        "ci_low": -0.019310254920646912,
+        "ci_high": 0.13502642395197043,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "gru",
+        "model_b": "matched_gru",
+        "difference_b_minus_a": 0.053855132963541275,
+        "ci_low": 0.017549921779565804,
+        "ci_high": 0.08392136286646515,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "matched_gru",
+        "model_b": "connectome",
+        "difference_b_minus_a": -0.030901509763118007,
+        "ci_low": -0.05458136553291502,
+        "ci_high": -0.0005943414373317664,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  },
+  {
+    "scope": "algae_2026",
+    "fitted_seed": 2,
+    "metric": "lRMSE",
+    "status": "defined",
+    "pairs": [
+      {
+        "model_a": "connectome",
+        "model_b": "rewired",
+        "difference_b_minus_a": -1.5514161704088814e-05,
+        "ci_low": -3.510876945223007e-05,
+        "ci_high": 6.96922063456174e-06,
+        "valid_replicates": 5000,
+        "undefined_replicates": 0,
+        "n_clusters": 10
+      }
+    ],
+    "confidence": 0.9,
+    "n_bootstrap": 5000,
+    "sampling_unit": "calendar14day_all_stations",
+    "seed": 721,
+    "same_draws_for_all_models": true,
+    "conditional_on_fitted_seed": true,
+    "small_cluster_warning": null
+  }
+]

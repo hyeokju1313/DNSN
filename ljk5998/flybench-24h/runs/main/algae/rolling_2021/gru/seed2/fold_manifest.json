@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "task": "algae",
+  "fold": "rolling_2021",
+  "dataset_sha256": "e39ccb10234f038b9ee1dc62db402172ed48de30b233ae2242a9b0e23deb1668",
+  "dataset_fingerprint": "ad5d6a5489640272a98f9b4a95fc75e8990723d30195950dc691d22ff4f0ed59",
+  "source_sha": {
+    "raw_npz": "e39ccb10234f038b9ee1dc62db402172ed48de30b233ae2242a9b0e23deb1668",
+    "metadata": "d24f32e23005f1170dc2237bb70dbf5fae261e8c1f50a4b2d3ceb2041908a9ba",
+    "splits": "3d7281acd0fd020389e206a0cb394f4326c180cba8da546eeb8bffc7c89f3bc9"
+  },
+  "shape": [
+    2754,
+    56,
+    52
+  ],
+  "split_counts": {
+    "train": 1028,
+    "valid": 124,
+    "test": 134
+  },
+  "selected_counts": {
+    "train": 800,
+    "valid": 124,
+    "test": 134
+  },
+  "split_id_hashes": {
+    "train": "2575cbdf60ed8778a51630656bc80ee025788c2630e216d64facd634ea7afd24",
+    "valid": "eaed4b07e9d49a99fef91d73d1d696b6772535e2ccf11d48d08148dce985f8fd",
+    "test": "a929bf11914ce4cf7eb2c8605156fa311a64200b5186c8bc261a96d7ce3d1d86"
+  },
+  "selected_id_hashes": {
+    "train": "a4d077fb39261f0e753b2904b6247523fd74e0c4746dacd7bfb68abf71bc331d",
+    "valid": "eaed4b07e9d49a99fef91d73d1d696b6772535e2ccf11d48d08148dce985f8fd",
+    "test": "a929bf11914ce4cf7eb2c8605156fa311a64200b5186c8bc261a96d7ce3d1d86"
+  },
+  "full_valid_count": 124,
+  "full_test_count": 134,
+  "full_test_kept": true,
+  "group_counts": {
+    "train": 4,
+    "valid": 5,
+    "test": 5
+  },
+  "group_disjoint": null,
+  "group_policy": "Stations intentionally recur across chronological folds",
+  "selection_seed": 20263137,
+  "selection_independent_of_model_and_init_seed": true,
+  "max_train_days": null,
+  "max_valid_days": null,
+  "max_train_examples": 800,
+  "training_strata": "station and base year",
+  "test_day_cap": null,
+  "record_count_summary": {
+    "train": null,
+    "valid": null,
+    "test": null
+  },
+  "transformer": {
+    "clip": [
+      -20.0,
+      20.0
+    ],
+    "fit_index_sha256": "a0a02bf35eaf4c7ffba93c2376fa2b9b92f881ad5f6bb4b49f935b1f326da436",
+    "fit_rows": 800,
+    "fit_sample_id_sha256": "a4d077fb39261f0e753b2904b6247523fd74e0c4746dacd7bfb68abf71bc331d",
+    "fixed_age_policy": "Age channels are already capped365 days and divided by365",
+    "fixed_feature_divisors": {},
+    "mean": [
+      17.78775650470917,
+      8.110009032668811,
+      9.935787857015217,
+      1.6322544598522861,
+      5.929895146183138,
+      16.56976329065327,
+      1.9252575406378933,
+      15.308774555491484,
+      10.298859377083469,
+      21.074354914757922,
+      7.4280200946444115,
+      1.5043124996014272,
+      69.19733303930079,
+      6.587370540142126,
+      15.609289310649038
+    ],
+    "median": [
+      18.799999237060547,
+      8.100000381469727,
+      9.899999618530273,
+      1.399999976158142,
+      4.300000190734863,
+      13.899999618530273,
+      2.15836238861084,
+      16.700000762939453,
+      11.199999809265137,
+      22.799999237060547,
+      1.0,
+      1.2999999523162842,
+      70.80000305175781,
+      7.5,
+      15.369999885559082
+    ],
+    "policy": "train-window-only; repeated historical dates retain repeated window weight",
+    "schema_version": 1,
+    "std": [
+      6.994542123337481,
+      0.46503773052770414,
+      2.1590948233042524,
+      1.0504587934668546,
+      7.337364012343586,
+      12.049690858238849,
+      1.505908957759816,
+      9.702292921243895,
+      10.183018394844282,
+      9.667872613183327,
+      15.944446585230402,
+      0.8463296112488594,
+      15.965671222211679,
+      3.957824517374783,
+      6.751866789095632
+    ],
+    "task": "algae",
+    "value_features": 15
+  },
+  "transformer_sha256": "0652ad8e428fec73b81dfba6b28bb673eced2602e485d10b5b8ca687ff653079",
+  "transformer_fit_sample_id_sha256": "a4d077fb39261f0e753b2904b6247523fd74e0c4746dacd7bfb68abf71bc331d",
+  "preprocessor_cache_identity": "64cf37bbba357198a0d1ffa58ab5c254bcef02a06ba2612cb3755a22d5966668",
+  "mmap_X": false,
+  "fingerprint_policy": "SHA256 verified once per path/size/mtime_ns; DATAIO_VERIFY_HASH=1 forces verification"
+}

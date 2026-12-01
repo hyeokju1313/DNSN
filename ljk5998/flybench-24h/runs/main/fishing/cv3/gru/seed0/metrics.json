@@ -1,0 +1,290 @@
+{
+  "status": "evaluated",
+  "task": "fishing",
+  "fold": "cv3",
+  "model": "gru",
+  "seed": 0,
+  "identity_hash": "086887b1d318671a49a708a9a0d807463d9a316538ab0afefa3981aea0e34c71",
+  "evaluation_identity_hash": "44a8c38e4d3eec61bf8233cf760d1588c40a851dedf96d975555a05976d9278b",
+  "primary_name": "acc",
+  "primary_metric": 0.4972862957937585,
+  "test_metrics": {
+    "n": 1474,
+    "micro_f1": 0.4972862957937585,
+    "acc": 0.4972862957937585,
+    "accuracy": 0.4972862957937585,
+    "macro_f1": 0.20437924669101765,
+    "f1_by_class": [
+      0.6672768878718536,
+      0.003898635477582846,
+      0.0,
+      0.14634146341463414
+    ],
+    "recall_by_class": [
+      0.9986301369863013,
+      0.001984126984126984,
+      0.0,
+      0.0967741935483871
+    ],
+    "balanced_accuracy": 0.2743471143797038,
+    "confusion_matrix": [
+      [
+        729,
+        1,
+        0,
+        0
+      ],
+      [
+        503,
+        1,
+        0,
+        0
+      ],
+      [
+        200,
+        2,
+        0,
+        7
+      ],
+      [
+        23,
+        5,
+        0,
+        3
+      ]
+    ],
+    "vessel_day": {
+      "n": 78938,
+      "micro_f1": 0.4608806911753528,
+      "acc": 0.4608806911753528,
+      "accuracy": 0.4608806911753528,
+      "macro_f1": 0.23778576959226694,
+      "f1_by_class": [
+        0.6347595783897926,
+        0.0038036204832006763,
+        0.0,
+        0.3125798794960745
+      ],
+      "recall_by_class": [
+        0.9817331377487476,
+        0.0019144862795149968,
+        0.0,
+        0.363019508057676
+      ],
+      "balanced_accuracy": 0.3366667830214847,
+      "confusion_matrix": [
+        [
+          35471,
+          61,
+          0,
+          599
+        ],
+        [
+          27440,
+          54,
+          0,
+          712
+        ],
+        [
+          11242,
+          49,
+          0,
+          952
+        ],
+        [
+          1478,
+          24,
+          0,
+          856
+        ]
+      ]
+    },
+    "aggregation": "mean daily log(probability + 1e-9), then argmax",
+    "mock": {
+      "score": 0.5384449690026009,
+      "se": 0.022375327966858805,
+      "empty_bins": 0,
+      "covered_testA_weight": 1.0,
+      "missing_testA_weight": 0.0,
+      "n_vessels": 1474,
+      "bins": [
+        {
+          "bin": 0,
+          "records_gt": 0,
+          "records_le": 1,
+          "testa_count": 17.0,
+          "testa_weight": 0.17,
+          "n_vessels": 36,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "bin": 1,
+          "records_gt": 1,
+          "records_le": 2,
+          "testa_count": 10.0,
+          "testa_weight": 0.1,
+          "n_vessels": 16,
+          "accuracy": 0.5
+        },
+        {
+          "bin": 2,
+          "records_gt": 2,
+          "records_le": 5,
+          "testa_count": 9.0,
+          "testa_weight": 0.09,
+          "n_vessels": 49,
+          "accuracy": 0.5714285714285714
+        },
+        {
+          "bin": 3,
+          "records_gt": 5,
+          "records_le": 10,
+          "testa_count": 6.0,
+          "testa_weight": 0.06,
+          "n_vessels": 43,
+          "accuracy": 0.4883720930232558
+        },
+        {
+          "bin": 4,
+          "records_gt": 10,
+          "records_le": 20,
+          "testa_count": 4.0,
+          "testa_weight": 0.04,
+          "n_vessels": 58,
+          "accuracy": 0.43103448275862066
+        },
+        {
+          "bin": 5,
+          "records_gt": 20,
+          "records_le": 40,
+          "testa_count": 7.0,
+          "testa_weight": 0.07,
+          "n_vessels": 66,
+          "accuracy": 0.5757575757575758
+        },
+        {
+          "bin": 6,
+          "records_gt": 40,
+          "records_le": 80,
+          "testa_count": 15.0,
+          "testa_weight": 0.15,
+          "n_vessels": 107,
+          "accuracy": 0.5233644859813084
+        },
+        {
+          "bin": 7,
+          "records_gt": 80,
+          "records_le": 160,
+          "testa_count": 8.0,
+          "testa_weight": 0.08,
+          "n_vessels": 165,
+          "accuracy": 0.5515151515151515
+        },
+        {
+          "bin": 8,
+          "records_gt": 160,
+          "records_le": 320,
+          "testa_count": 5.0,
+          "testa_weight": 0.05,
+          "n_vessels": 260,
+          "accuracy": 0.5346153846153846
+        },
+        {
+          "bin": 9,
+          "records_gt": 320,
+          "records_le": 640,
+          "testa_count": 11.0,
+          "testa_weight": 0.11,
+          "n_vessels": 264,
+          "accuracy": 0.48484848484848486
+        },
+        {
+          "bin": 10,
+          "records_gt": 640,
+          "records_le": null,
+          "testa_count": 8.0,
+          "testa_weight": 0.08,
+          "n_vessels": 410,
+          "accuracy": 0.4268292682926829
+        }
+      ]
+    },
+    "predicted_class_counts": [
+      1455,
+      9,
+      0,
+      10
+    ]
+  },
+  "n_test": 78938,
+  "n_test_groups": 1474,
+  "data_fingerprint": "4adb19b458606c90a7cc823dcc20d43ea37afa1c5f4a1b87255411a86a6b4d10",
+  "prediction_sha256": "d4977b3a1fb2784b900ce91790cb79899b8ed9f374f457bd7ec9b1bd2c878e8c",
+  "fit": {
+    "status": "fit_complete",
+    "identity_hash": "086887b1d318671a49a708a9a0d807463d9a316538ab0afefa3981aea0e34c71",
+    "model": "gru",
+    "trainable_parameters": 74139,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "939291432ed5e05bbf4737419f05facfe089ef3bb68b4413af288aef3bee4a69",
+    "epochs_completed": 5,
+    "validation_rounds_completed": 5,
+    "selected_round": 4,
+    "selected_updates": 800,
+    "selected_examples_seen": 800,
+    "selected_checkpoint_full_dataset_passes": 1.0,
+    "selected_checkpoint_saw_full_train_pool": true,
+    "best_validation_loss": 1.4274734942506788,
+    "updates_completed": 1000,
+    "examples_seen": 1000,
+    "unique_training_examples_seen": 800,
+    "selected_training_pool_size": 800,
+    "full_dataset_passes": 1.25,
+    "complete_training_passes": 1,
+    "max_rounds_configured": 5,
+    "max_rounds_effective": 5,
+    "ensure_full_train_pass": true,
+    "minimum_training_examples_before_early_stopping": 800,
+    "full_training_pool_covered": true,
+    "train_seconds": 3.834861699899193,
+    "validation_seconds": 0.33715370000572875,
+    "fit_process_seconds_this_attempt": 4.460605700005544,
+    "stop_reason": "update_budget_exhausted",
+    "peak_allocated_gib": 0.13376951217651367,
+    "peak_reserved_gib": 0.1484375,
+    "selection_criterion": "mean unweighted validation cross-entropy",
+    "scheduler": "ReduceLROnPlateau(validation_loss), patience2 factor0.5 threshold0; no test score used",
+    "epoch_definition": "Five validation rounds of 200 batch-one updates. Shared stratified training pool of at most 800 rows. Eligible checkpoints have seen the entire selected pool.",
+    "test_prediction_used": false,
+    "task": "fishing",
+    "fold": "cv3",
+    "seed": 0,
+    "dataset_fingerprint": "4adb19b458606c90a7cc823dcc20d43ea37afa1c5f4a1b87255411a86a6b4d10",
+    "selected_counts": {
+      "train": 800,
+      "valid": 1473,
+      "test": 78938
+    },
+    "full_split_counts": {
+      "train": 239423,
+      "valid": 80664,
+      "test": 78938
+    }
+  },
+  "phase_lock": null,
+  "evaluation_seconds": 2.016177699988475,
+  "evaluation_seconds_this_attempt": 2.016177699988475,
+  "new_prediction_inference_this_attempt": true,
+  "evaluation_peak_allocated_gib": 0.12408447265625,
+  "trainable_parameters": 74139,
+  "train_seconds": 3.834861699899193,
+  "validation_seconds": 0.33715370000572875,
+  "updates_completed": 1000,
+  "examples_seen": 1000,
+  "full_dataset_passes": 1.25,
+  "selected_round": 4,
+  "best_validation_loss": 1.4274734942506788,
+  "peak_allocated_gib": 0.13376951217651367,
+  "test_cache_policy": "Completed predictions are identity-checked and reused; interrupted partial inference resumes at its saved row cursor.",
+  "prior_test_exposure": "2026 targets were evaluated in older projects; this restarted final assessment is exploratory despite new freeze/once-only inference guard"
+}

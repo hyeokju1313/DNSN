@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "task": "fishing",
+  "fold": "cv0",
+  "dataset_sha256": "0d856273d793d86b164f4d8985e3dc3558ec0c6528072f48bd19df9a4764bc3a",
+  "dataset_fingerprint": "4adb19b458606c90a7cc823dcc20d43ea37afa1c5f4a1b87255411a86a6b4d10",
+  "source_sha": {
+    "raw_npz": "0d856273d793d86b164f4d8985e3dc3558ec0c6528072f48bd19df9a4764bc3a",
+    "metadata": "ba4d16d906f3fdb10b32e2f0916432d45a9722ba035f9f9bfd6a454073f93789",
+    "raw_X_npy": "fa2c5b22941e5ba20aa4aa876bfedfad42bcf677fd8b23e7775e1121b96cbebe"
+  },
+  "shape": [
+    399025,
+    24,
+    30
+  ],
+  "split_counts": {
+    "train": 238816,
+    "valid": 81691,
+    "test": 78518
+  },
+  "selected_counts": {
+    "train": 800,
+    "valid": 1475,
+    "test": 78518
+  },
+  "split_id_hashes": {
+    "train": "c4ca88b22f2ac717ff70e6d99af2df9400c0800f60368d765b9c1bd3a61109ec",
+    "valid": "01a6b00f2268b95b842afa03d24ab81dee22c802a178d1782b3eadd95f187b51",
+    "test": "b4f1ac4b2d551f12d61c1c33152fdaf44a294c26dbbd4bcde7c93503e0205082"
+  },
+  "selected_id_hashes": {
+    "train": "c9cd251381f0a137a960dc4ebf3465f19e58b20828a8e90c46cffab67401cb92",
+    "valid": "b076783121ea01fe685498c7cc7219564558d5a44401530bcdb0d956302cb07e",
+    "test": "b4f1ac4b2d551f12d61c1c33152fdaf44a294c26dbbd4bcde7c93503e0205082"
+  },
+  "full_valid_count": 81691,
+  "full_test_count": 78518,
+  "full_test_kept": true,
+  "group_counts": {
+    "train": 4422,
+    "valid": 1475,
+    "test": 1475
+  },
+  "group_disjoint": {
+    "train_valid": true,
+    "train_test": true,
+    "valid_test": true
+  },
+  "group_policy": "Disjoint vessels",
+  "selection_seed": 20261116,
+  "selection_independent_of_model_and_init_seed": true,
+  "max_train_days": 1,
+  "max_valid_days": 1,
+  "max_train_examples": 800,
+  "training_strata": "gear after one day per vessel",
+  "test_day_cap": null,
+  "record_count_summary": {
+    "train": {
+      "sum": 5971,
+      "min": 1,
+      "median": 5.0,
+      "max": 24
+    },
+    "valid": {
+      "sum": 11105,
+      "min": 1,
+      "median": 5.0,
+      "max": 24
+    },
+    "test": {
+      "sum": 753846,
+      "min": 1,
+      "median": 7.0,
+      "max": 24
+    }
+  },
+  "transformer": {
+    "clip": [
+      -20.0,
+      20.0
+    ],
+    "fit_index_sha256": "d3a186b7b9e9b1389f1a6778a7d1e8be920537dddac62b0fdaa7d1fb80be30fd",
+    "fit_rows": 800,
+    "fit_sample_id_sha256": "c9cd251381f0a137a960dc4ebf3465f19e58b20828a8e90c46cffab67401cb92",
+    "fixed_age_policy": "Raw hours_since_geometry is capped at24 by preparation; divide by24 to get0..1 for every model family",
+    "fixed_feature_divisors": {
+      "25": 24.0
+    },
+    "mean": [
+      1.609485327672969,
+      0.3150559913226622,
+      0.046590487556494156,
+      0.25912957212114934,
+      0.055063590120606895,
+      0.004802956560094268,
+      0.26082724751600533,
+      0.8379577819894014,
+      0.8067242110662968,
+      0.30626917370379014,
+      3.505959327661743,
+      1.1560592192287247,
+      35.20823670009772,
+      128.00379334847133,
+      0.0008695274239247718,
+      0.0011334675025642886,
+      0.0027646825597689843,
+      0.00362641728332339,
+      0.3444392704072622,
+      0.8738311471360657,
+      -4.09992202798648e-05,
+      0.000144101471588615,
+      0.0029366956002037153,
+      0.0035507251658681966
+    ],
+    "median": [
+      0.21123065054416656,
+      0.01871783845126629,
+      0.012616750784218311,
+      0.03873804211616516,
+      0.009358919225633144,
+      0.0,
+      0.2975098490715027,
+      0.769507884979248,
+      0.7781080007553101,
+      0.15443922579288483,
+      3.5835189819335938,
+      1.0986123085021973,
+      35.0683479309082,
+      128.06922912597656,
+      9.105972276302055e-05,
+      0.00010812158870976418,
+      0.00032333334092982113,
+      0.00033666667877696455,
+      0.3125,
+      0.006387358531355858,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "policy": "train-window-only; repeated historical dates retain repeated window weight",
+    "schema_version": 1,
+    "std": [
+      6.142199376396563,
+      1.4060388406998503,
+      0.1582675587651968,
+      0.8983631890474642,
+      0.18057523390628316,
+      0.34913436192838204,
+      0.42664578400724884,
+      0.5315499902694449,
+      0.46917271304590624,
+      3.3827163278526484,
+      0.6090798946648768,
+      0.31823705891244314,
+      0.742962189441761,
+      0.7289192142142565,
+      0.0035016257732153728,
+      0.004836033214202958,
+      0.010810201653293439,
+      0.015628776361419218,
+      0.22497048459964128,
+      4.924999252547144,
+      0.008503645531107464,
+      0.012055420707066788,
+      0.2085779703537331,
+      0.21693032095723172
+    ],
+    "task": "fishing",
+    "value_features": 24
+  },
+  "transformer_sha256": "a68e9e4eca6a90c141c27f3b1b3984f71c588582ce9217ffd8f9a436c6d91803",
+  "transformer_fit_sample_id_sha256": "c9cd251381f0a137a960dc4ebf3465f19e58b20828a8e90c46cffab67401cb92",
+  "preprocessor_cache_identity": "7c7bddf280ecf41bdd6926fcaaccdbc3f21a56d0430445a10c010bf24a779744",
+  "mmap_X": true,
+  "fingerprint_policy": "SHA256 verified once per path/size/mtime_ns; DATAIO_VERIFY_HASH=1 forces verification"
+}

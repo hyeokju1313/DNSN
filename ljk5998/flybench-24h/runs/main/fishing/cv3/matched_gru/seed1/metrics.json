@@ -1,0 +1,290 @@
+{
+  "status": "evaluated",
+  "task": "fishing",
+  "fold": "cv3",
+  "model": "matched_gru",
+  "seed": 1,
+  "identity_hash": "4ad12918f6560aa1a41098e40010c669d462ac83c5d24de70b2e4d5c51b793c5",
+  "evaluation_identity_hash": "072ad9a3bd69174b41babd66b1565fc7230427002e451186514f5cc8bbb7f236",
+  "primary_name": "acc",
+  "primary_metric": 0.49525101763907736,
+  "test_metrics": {
+    "n": 1474,
+    "micro_f1": 0.49525101763907736,
+    "acc": 0.49525101763907736,
+    "accuracy": 0.49525101763907736,
+    "macro_f1": 0.16575840145322435,
+    "f1_by_class": [
+      0.6630336058128974,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_by_class": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "balanced_accuracy": 0.25,
+    "confusion_matrix": [
+      [
+        730,
+        0,
+        0,
+        0
+      ],
+      [
+        504,
+        0,
+        0,
+        0
+      ],
+      [
+        207,
+        0,
+        0,
+        2
+      ],
+      [
+        31,
+        0,
+        0,
+        0
+      ]
+    ],
+    "vessel_day": {
+      "n": 78938,
+      "micro_f1": 0.4590184701917961,
+      "acc": 0.4590184701917961,
+      "accuracy": 0.4590184701917961,
+      "macro_f1": 0.21923465509793985,
+      "f1_by_class": [
+        0.633341331413794,
+        0.0006373711979037569,
+        0.0,
+        0.24295991778006165
+      ],
+      "recall_by_class": [
+        0.9862444991835266,
+        0.0003190810465858328,
+        0.0,
+        0.2506361323155216
+      ],
+      "balanced_accuracy": 0.3092999281364085,
+      "confusion_matrix": [
+        [
+          35634,
+          9,
+          0,
+          488
+        ],
+        [
+          27660,
+          9,
+          0,
+          537
+        ],
+        [
+          11341,
+          11,
+          0,
+          891
+        ],
+        [
+          1761,
+          6,
+          0,
+          591
+        ]
+      ]
+    },
+    "aggregation": "mean daily log(probability + 1e-9), then argmax",
+    "mock": {
+      "score": 0.5381493296825712,
+      "se": 0.022374223664767386,
+      "empty_bins": 0,
+      "covered_testA_weight": 1.0,
+      "missing_testA_weight": 0.0,
+      "n_vessels": 1474,
+      "bins": [
+        {
+          "bin": 0,
+          "records_gt": 0,
+          "records_le": 1,
+          "testa_count": 17.0,
+          "testa_weight": 0.17,
+          "n_vessels": 36,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "bin": 1,
+          "records_gt": 1,
+          "records_le": 2,
+          "testa_count": 10.0,
+          "testa_weight": 0.1,
+          "n_vessels": 16,
+          "accuracy": 0.5
+        },
+        {
+          "bin": 2,
+          "records_gt": 2,
+          "records_le": 5,
+          "testa_count": 9.0,
+          "testa_weight": 0.09,
+          "n_vessels": 49,
+          "accuracy": 0.5714285714285714
+        },
+        {
+          "bin": 3,
+          "records_gt": 5,
+          "records_le": 10,
+          "testa_count": 6.0,
+          "testa_weight": 0.06,
+          "n_vessels": 43,
+          "accuracy": 0.4883720930232558
+        },
+        {
+          "bin": 4,
+          "records_gt": 10,
+          "records_le": 20,
+          "testa_count": 4.0,
+          "testa_weight": 0.04,
+          "n_vessels": 58,
+          "accuracy": 0.43103448275862066
+        },
+        {
+          "bin": 5,
+          "records_gt": 20,
+          "records_le": 40,
+          "testa_count": 7.0,
+          "testa_weight": 0.07,
+          "n_vessels": 66,
+          "accuracy": 0.5757575757575758
+        },
+        {
+          "bin": 6,
+          "records_gt": 40,
+          "records_le": 80,
+          "testa_count": 15.0,
+          "testa_weight": 0.15,
+          "n_vessels": 107,
+          "accuracy": 0.5233644859813084
+        },
+        {
+          "bin": 7,
+          "records_gt": 80,
+          "records_le": 160,
+          "testa_count": 8.0,
+          "testa_weight": 0.08,
+          "n_vessels": 165,
+          "accuracy": 0.5575757575757576
+        },
+        {
+          "bin": 8,
+          "records_gt": 160,
+          "records_le": 320,
+          "testa_count": 5.0,
+          "testa_weight": 0.05,
+          "n_vessels": 260,
+          "accuracy": 0.5346153846153846
+        },
+        {
+          "bin": 9,
+          "records_gt": 320,
+          "records_le": 640,
+          "testa_count": 11.0,
+          "testa_weight": 0.11,
+          "n_vessels": 264,
+          "accuracy": 0.48484848484848486
+        },
+        {
+          "bin": 10,
+          "records_gt": 640,
+          "records_le": null,
+          "testa_count": 8.0,
+          "testa_weight": 0.08,
+          "n_vessels": 410,
+          "accuracy": 0.4170731707317073
+        }
+      ]
+    },
+    "predicted_class_counts": [
+      1472,
+      0,
+      0,
+      2
+    ]
+  },
+  "n_test": 78938,
+  "n_test_groups": 1474,
+  "data_fingerprint": "4adb19b458606c90a7cc823dcc20d43ea37afa1c5f4a1b87255411a86a6b4d10",
+  "prediction_sha256": "df7566bbef63c5d076c11c8311a373a4091c4aed7707b92431c87396f3603a1d",
+  "fit": {
+    "status": "fit_complete",
+    "identity_hash": "4ad12918f6560aa1a41098e40010c669d462ac83c5d24de70b2e4d5c51b793c5",
+    "model": "matched_gru",
+    "trainable_parameters": 5051,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "1fd2a5087cc3b346d8dd6f834b6650b5071e3f5bce4a234ee7cc9d7d02aa26d8",
+    "epochs_completed": 5,
+    "validation_rounds_completed": 5,
+    "selected_round": 5,
+    "selected_updates": 1000,
+    "selected_examples_seen": 1000,
+    "selected_checkpoint_full_dataset_passes": 1.25,
+    "selected_checkpoint_saw_full_train_pool": true,
+    "best_validation_loss": 1.1857274528757213,
+    "updates_completed": 1000,
+    "examples_seen": 1000,
+    "unique_training_examples_seen": 800,
+    "selected_training_pool_size": 800,
+    "full_dataset_passes": 1.25,
+    "complete_training_passes": 1,
+    "max_rounds_configured": 5,
+    "max_rounds_effective": 5,
+    "ensure_full_train_pass": true,
+    "minimum_training_examples_before_early_stopping": 800,
+    "full_training_pool_covered": true,
+    "train_seconds": 3.6412974999984726,
+    "validation_seconds": 0.07594159999280237,
+    "fit_process_seconds_this_attempt": 3.965893699991284,
+    "stop_reason": "update_budget_exhausted",
+    "peak_allocated_gib": 0.03223133087158203,
+    "peak_reserved_gib": 0.041015625,
+    "selection_criterion": "mean unweighted validation cross-entropy",
+    "scheduler": "ReduceLROnPlateau(validation_loss), patience2 factor0.5 threshold0; no test score used",
+    "epoch_definition": "Five validation rounds of 200 batch-one updates. Shared stratified training pool of at most 800 rows. Eligible checkpoints have seen the entire selected pool.",
+    "test_prediction_used": false,
+    "task": "fishing",
+    "fold": "cv3",
+    "seed": 1,
+    "dataset_fingerprint": "4adb19b458606c90a7cc823dcc20d43ea37afa1c5f4a1b87255411a86a6b4d10",
+    "selected_counts": {
+      "train": 800,
+      "valid": 1473,
+      "test": 78938
+    },
+    "full_split_counts": {
+      "train": 239423,
+      "valid": 80664,
+      "test": 78938
+    }
+  },
+  "phase_lock": null,
+  "evaluation_seconds": 1.3280965999874752,
+  "evaluation_seconds_this_attempt": 1.3280965999874752,
+  "new_prediction_inference_this_attempt": true,
+  "evaluation_peak_allocated_gib": 0.023314476013183594,
+  "trainable_parameters": 5051,
+  "train_seconds": 3.6412974999984726,
+  "validation_seconds": 0.07594159999280237,
+  "updates_completed": 1000,
+  "examples_seen": 1000,
+  "full_dataset_passes": 1.25,
+  "selected_round": 5,
+  "best_validation_loss": 1.1857274528757213,
+  "peak_allocated_gib": 0.03223133087158203,
+  "test_cache_policy": "Completed predictions are identity-checked and reused; interrupted partial inference resumes at its saved row cursor.",
+  "prior_test_exposure": "2026 targets were evaluated in older projects; this restarted final assessment is exploratory despite new freeze/once-only inference guard"
+}

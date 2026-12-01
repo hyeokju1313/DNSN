@@ -1,0 +1,37 @@
+{
+  "status": "fit_complete",
+  "identity_hash": "8db1a6e5a917dfdb63be4269f56b1c6a39f5d8c1f012f0668c31c645ddb4ca1b",
+  "model": "catboost",
+  "checkpoint": "best.cbm",
+  "checkpoint_sha256": "8b2bc8a6d7029f78f7f4efe01e31a2200aa2ed0ce1a7f2f08c9a208a7944b1c4",
+  "trainable_parameters": null,
+  "selected_iteration": 176,
+  "tree_count": 177,
+  "best_validation_loss": 0.4227758119903909,
+  "train_seconds": 2.534622599981958,
+  "validation_seconds": null,
+  "examples_seen": 800,
+  "unique_training_examples_seen": 800,
+  "selected_training_pool_size": 800,
+  "updates_completed": null,
+  "epochs_completed": null,
+  "full_dataset_passes": null,
+  "iterations_evaluated": 277,
+  "stop_reason": "early_stopping",
+  "test_prediction_used": false,
+  "reference_not_equal_optimizer_budget": true,
+  "task": "algae",
+  "fold": "rolling_2025",
+  "seed": 1,
+  "dataset_fingerprint": "ad5d6a5489640272a98f9b4a95fc75e8990723d30195950dc691d22ff4f0ed59",
+  "selected_counts": {
+    "train": 800,
+    "valid": 149,
+    "test": 151
+  },
+  "full_split_counts": {
+    "train": 2022,
+    "valid": 149,
+    "test": 151
+  }
+}

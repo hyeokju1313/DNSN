@@ -1,0 +1,37 @@
+{
+  "status": "fit_complete",
+  "identity_hash": "9e36764e3193e691c7587b7ece5a2c55fdb162e051333c287b40a62ae1f443f1",
+  "model": "catboost",
+  "checkpoint": "best.cbm",
+  "checkpoint_sha256": "761738b1fd3bd829851d924018e6b9f0372b2fe7f39217fb0a32550e0567a44e",
+  "trainable_parameters": null,
+  "selected_iteration": 204,
+  "tree_count": 205,
+  "best_validation_loss": 0.6101840305341686,
+  "train_seconds": 2.8073282999685034,
+  "validation_seconds": null,
+  "examples_seen": 800,
+  "unique_training_examples_seen": 800,
+  "selected_training_pool_size": 800,
+  "updates_completed": null,
+  "epochs_completed": null,
+  "full_dataset_passes": null,
+  "iterations_evaluated": 305,
+  "stop_reason": "early_stopping",
+  "test_prediction_used": false,
+  "reference_not_equal_optimizer_budget": true,
+  "task": "algae",
+  "fold": "official_2026",
+  "seed": 2,
+  "dataset_fingerprint": "ad5d6a5489640272a98f9b4a95fc75e8990723d30195950dc691d22ff4f0ed59",
+  "selected_counts": {
+    "train": 800,
+    "valid": 256,
+    "test": 124
+  },
+  "full_split_counts": {
+    "train": 2310,
+    "valid": 256,
+    "test": 124
+  }
+}
