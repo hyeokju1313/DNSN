@@ -71,7 +71,8 @@
 | flybench-s3-vessel-full-a3, -a4 (hyeokju1313), -b3, -b4 (hyeokju1127) | 시드 0 남은 것(1e-4 포함), 시드 1 (`s3_a3`·`s3_a4`·`s3_b3`·`s3_b4`) | 올라가지 않음. 10-24 할당량 초기화 뒤 자동으로 띄우려던 배경 스크립트가 실행되지 않았다(11-16 두 계정 커널 목록으로 확인) |
 | flybench-s4-algae2026-full-a6 (hyeokju1313) | 녹조 2026 전체 회로 ②③④ 27 run (`s4_a6_algae2026.txt`) | 완료(11-16, 1시간 44분) |
 | flybench-s4-vessel-full-a5 (hyeokju1313), -b5 (hyeokju1127) | 어선 전체 회로 시드 0 남은 13 run (`s4_a5_vessel.txt`, `s4_b5_vessel.txt`) | 완료(11-16, 5.5시간·8.8시간). a2 체크포인트 이어받기 확인. 시드 0 학습률 3개 × fold 5개가 다 참 |
-| flybench-s5-vessel-full-a7, -a8 (hyeokju1313), -b6, -b7 (hyeokju1127) | 어선 전체 회로 시드 1 전부(30 run) + 시드 2 학습률 1e-3(10 run) (`s5_*.txt`). b6은 b2의 시드 1 fold0 체크포인트를 이어받음 | 11-30 실행. 계정마다 2개 동시, 커널당 상한 11.5시간. 남는 시드 2 run은 12-05 09시(KST) 할당량 초기화 뒤 이어 돌린다 |
+| flybench-s5-vessel-full-a7, -a8 (hyeokju1313), -b6, -b7 (hyeokju1127) | 어선 전체 회로 시드 1 전부(30 run) + 시드 2 학습률 1e-3(10 run) (`s5_*.txt`). b6은 b2의 시드 1 fold0 체크포인트를 이어받음 | 완료(12-01 확인, 커널당 약 11.3시간). 계정마다 2개 동시. 시드 1 30 run 전부 끝. 시드 2는 1e-3 run 5개 끝, 4개는 체크포인트(a7·a8·b7), 1개(b6 재배선 fold1)는 시작 못 함. 남은 시드 2의 25 run은 12-05 09시(KST) 할당량 초기화 뒤 이어 돌린다 |
+| flybench-s6-vessel-full-a9 (hyeokju1313), -b8 (hyeokju1127) | s5에서 체크포인트로 멈춘 시드 2 학습률 1e-3 run 4개 이어 돌리기(`s6_a9.txt`: a7 재배선 fold2·a8 재배선 fold3, `s6_b8.txt`: b7 커넥톰·재배선 fold4). 남은 할당량(acct_a 6h, acct_b 4h)에 맞춰 상한 5.0h·3.3h | 완료(12-01, 1.32h·0.74h). 체크포인트 4개 모두 복원해 이어서 조기 종료까지 끝남(최적 epoch 6~8). 시드 2 학습률 1e-3은 재배선 fold1만 남음 |
 
 - 어선은 최대 20 epoch에서 일부 run이 아직 좋아지는 중이었다. 검증 손실로 고른 run 중 상한에 걸린 것은 모델마다 15개 중 0~2개로 고르게 퍼져 있어, 같은 예산 조건으로 보고 상한을 유지했다.
 - 1단계 집계: `reports/algae_default.md`, `reports/vessel_days5_test20.md`.

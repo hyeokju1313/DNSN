@@ -51,6 +51,20 @@ def line(ax, xs, ys, key, label_end=True, fmt="{:.0f}%"):
                     fontsize=9, color=INK2)
 
 
+def end_labels(ax, x, items, gap, fmt="{:.0f}%"):
+    """끝점 라벨을 겹치지 않게 위아래로 벌린다. items: 끝점 y 값 목록(데이터 단위), gap: 최소 간격."""
+    order = sorted(range(len(items)), key=lambda i: items[i])
+    pos = [items[i] for i in order]
+    for _ in range(10):
+        for j in range(1, len(pos)):
+            if pos[j] - pos[j - 1] < gap:
+                mid = (pos[j] + pos[j - 1]) / 2
+                pos[j - 1], pos[j] = mid - gap / 2, mid + gap / 2
+    for i, p in zip(order, pos):
+        ax.annotate(fmt.format(items[i]), (x, p), xytext=(8, 0), textcoords="offset points", va="center",
+                    fontsize=9, color=INK2)
+
+
 def header(fig, title, sub):
     fig.text(0.02, 0.975, title, fontsize=14, color=INK, weight="bold", va="top")
     fig.text(0.02, 0.925, sub, fontsize=9.5, color=INK2, va="top")
@@ -72,9 +86,12 @@ def fig_recovery():
     xs = np.arange(3)
     for ax, (title, f, col) in zip(axes.flat, panels):
         df = pd.read_csv(REP / f)
+        ends = []
         for key in ("②", "③", "④"):
             ys = [pct(df[(df["모델"] == M[key][0]) & (df["크기"] == sz)][col].iloc[0]) for sz in SIZES]
-            line(ax, xs, ys, key)
+            line(ax, xs, ys, key, label_end=False)
+            ends.append(ys[-1])
+        end_labels(ax, xs[-1], ends, gap=5)
         tb = df[df["모델"].str.startswith("①ᵇ")]
         tb_v = {r["크기"]: pct(r[col]) for _, r in tb.iterrows()}
         ref = [tb_v.get(sz, tb_v["free"]) for sz in SIZES]
@@ -88,7 +105,7 @@ def fig_recovery():
         ax.set_ylabel("회수율 (%)")
     axes[0, 0].legend(loc="lower left", fontsize=9, handlelength=3)
     header(fig, "커넥톰(③)은 같은 크기 GRU(②)보다 낮거나 같고, 배선을 섞은 망(④)과 비슷하다",
-           "회수율: 단순 기준선 0%, 대회 제출 모델 100%. 시드 3개 평균. 어선 full의 ③④는 시드 1개(시드 1·2 실행 중).")
+           "회수율: 단순 기준선 0%, 대회 제출 모델 100%. 시드 3개 평균. 어선 full의 ③④는 시드 2개(0·1).")
     fig.tight_layout(rect=(0, 0, 1, 0.9))
     save(fig, "fig1_recovery_by_size.png")
 
@@ -108,7 +125,7 @@ def fig_underfit():
         ax.set_ylabel(f"학습 손실 ({unit}, 낮을수록 잘 맞춤)")
     axes[0].legend(loc="upper left", fontsize=9)
     header(fig, "커넥톰은 학습 데이터부터 GRU보다 덜 맞춘다: 과적합보다 덜 학습된 쪽이다",
-           "검증 손실로 고른 run의 최적 epoch 기준 평균. 어선은 모든 크기, 녹조는 k10000·full에서 커넥톰이 GRU보다 높다(녹조 k1500은 차이 작음). 큰 회로에서는 재배선도 같아 배선보다 구조의 문제다. 어선 full ③④는 시드 1개.")
+           "검증 손실로 고른 run의 최적 epoch 기준 평균. 녹조 k1500만 커넥톰과 GRU의 차이가 작다. 큰 회로에서는 재배선도 같아 배선보다 구조의 문제다. 어선 full ③④는 시드 2개.")
     fig.tight_layout(rect=(0, 0, 1, 0.86))
     save(fig, "fig2_underfit_train_loss.png")
 

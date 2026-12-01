@@ -1,0 +1,17 @@
+
+$ /usr/bin/python3 -W ignore -u train.py --task vessel --model rewire --sizes full --folds 4 --seeds 2 --lrs 1e-3 --max_days 5 --max_days_test 20 --out /kaggle/working/out/results
+[1/1] 시작 (경과 0m00s)
+[vessel rewire full lr0.001 fold4 seed2] 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 24,745 검증 2,755 시험 23,987 | cuda | 준비 64s
+  체크포인트에서 이어서: epoch 8 배치 87
+    ep8 배치 114/194 손실 0.9985 0.25배치/s 이 epoch 남은 5m20s
+    ep8 배치 152/194 손실 0.9996 0.25배치/s 이 epoch 남은 2m46s
+    ep8 배치 190/194 손실 1.0031 0.25배치/s 이 epoch 남은 0m15s
+  ep8 학습 1.0057 검증 1.1691 (최고 ep6) 7m32s/epoch, 이 run 최대 남은 7m32s
+    ep9 배치 38/194 손실 1.0623 0.26배치/s 이 epoch 남은 10m09s
+    ep9 배치 76/194 손실 1.0454 0.26배치/s 이 epoch 남은 7m42s
+    ep9 배치 114/194 손실 1.0471 0.25배치/s 이 epoch 남은 5m13s
+    ep9 배치 152/194 손실 1.0703 0.25배치/s 이 epoch 남은 2m44s
+    ep9 배치 190/194 손실 1.1551 0.25배치/s 이 epoch 남은 0m15s
+  ep9 학습 1.1574 검증 1.0473 (최고 ep6) 13m09s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3846 (같은 시험셋 ① CatBoost 0.5082), 2h23m
+끝 (25m52s)

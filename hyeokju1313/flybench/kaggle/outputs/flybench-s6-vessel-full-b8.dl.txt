@@ -1,0 +1,20 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.3), please consider upgrading to the latest version (2.2.5)
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/__pycache__/fblib.cpython-313.pyc
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/__pycache__/kernel_main.cpython-313.pyc
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/__pycache__/tasks.cpython-313.pyc
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/bench_speed.py
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/fblib.py
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/kernel_main.py
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/report.py
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/selftest.py
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/tasks.py
+Output file downloaded to flybench-s6-vessel-full-b8/flybench/train.py
+Output file downloaded to flybench-s6-vessel-full-b8/out/env.txt
+Output file downloaded to flybench-s6-vessel-full-b8/out/gpu0.log
+Output file downloaded to flybench-s6-vessel-full-b8/out/gpu1.log
+Output file downloaded to flybench-s6-vessel-full-b8/out/nvidia_smi_trace.csv
+Output file downloaded to flybench-s6-vessel-full-b8/out/results/vessel/days5_test20/conn/full/lr0.001/fold4_seed2.json
+Output file downloaded to flybench-s6-vessel-full-b8/out/results/vessel/days5_test20/conn/full/lr0.001/fold4_seed2_pred.npz
+Output file downloaded to flybench-s6-vessel-full-b8/out/results/vessel/days5_test20/rewire/full/lr0.001/fold4_seed2.json
+Output file downloaded to flybench-s6-vessel-full-b8/out/results/vessel/days5_test20/rewire/full/lr0.001/fold4_seed2_pred.npz
+Kernel log downloaded to flybench-s6-vessel-full-b8/flybench-s6-vessel-full-b8.log 

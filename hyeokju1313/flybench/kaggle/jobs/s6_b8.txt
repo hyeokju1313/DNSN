@@ -1,0 +1,3 @@
+# 2026-12-01 어선 전체 회로 시드 2 학습률 1e-3 이어 돌리기: b7 커넥톰 fold4(epoch 9), 재배선 fold4(epoch 8) 체크포인트
+--task vessel --model conn --sizes full --folds 4 --seeds 2 --lrs 1e-3 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 4 --seeds 2 --lrs 1e-3 --max_days 5 --max_days_test 20

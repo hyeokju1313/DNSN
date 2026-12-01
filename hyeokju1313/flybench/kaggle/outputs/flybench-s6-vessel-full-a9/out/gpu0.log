@@ -1,0 +1,39 @@
+
+$ /usr/bin/python3 -W ignore -u train.py --task vessel --model rewire --sizes full --folds 2 --seeds 2 --lrs 1e-3 --max_days 5 --max_days_test 20 --out /kaggle/working/out/results
+[1/1] 시작 (경과 0m00s)
+[vessel rewire full lr0.001 fold2 seed2] 파라미터 26,917,448 {'neurons': 165122, 'edges': 24539704, 'input_neurons': 33024} | 학습 24,749 검증 2,746 시험 24,072 | cuda | 준비 66s
+  체크포인트에서 이어서: epoch 5 배치 155
+    ep5 배치 190/194 손실 1.1459 0.21배치/s 이 epoch 남은 0m18s
+  ep5 학습 1.1442 검증 1.0431 * (최고 ep5) 3m34s/epoch, 이 run 최대 남은 10m42s
+    ep6 배치 38/194 손실 1.0223 0.24배치/s 이 epoch 남은 10m46s
+    ep6 배치 76/194 손실 1.0147 0.24배치/s 이 epoch 남은 8m10s
+    ep6 배치 114/194 손실 1.0145 0.24배치/s 이 epoch 남은 5m31s
+    ep6 배치 152/194 손실 1.0100 0.24배치/s 이 epoch 남은 2m54s
+    ep6 배치 190/194 손실 1.0106 0.24배치/s 이 epoch 남은 0m16s
+  ep6 학습 1.0106 검증 1.0566 (최고 ep5) 13m54s/epoch, 이 run 최대 남은 27m49s
+    ep7 배치 38/194 손실 0.9977 0.24배치/s 이 epoch 남은 10m47s
+    ep7 배치 76/194 손실 1.0033 0.24배치/s 이 epoch 남은 8m09s
+    ep7 배치 114/194 손실 1.0043 0.24배치/s 이 epoch 남은 5m31s
+    ep7 배치 152/194 손실 1.0073 0.24배치/s 이 epoch 남은 2m54s
+    ep7 배치 190/194 손실 1.0038 0.24배치/s 이 epoch 남은 0m16s
+  ep7 학습 1.0040 검증 1.0263 * (최고 ep7) 13m54s/epoch, 이 run 최대 남은 41m44s
+    ep8 배치 38/194 손실 0.9882 0.24배치/s 이 epoch 남은 10m46s
+    ep8 배치 76/194 손실 0.9803 0.24배치/s 이 epoch 남은 8m09s
+    ep8 배치 114/194 손실 0.9847 0.24배치/s 이 epoch 남은 5m32s
+    ep8 배치 152/194 손실 0.9895 0.24배치/s 이 epoch 남은 2m54s
+    ep8 배치 190/194 손실 0.9953 0.24배치/s 이 epoch 남은 0m16s
+  ep8 학습 0.9962 검증 1.0838 (최고 ep7) 13m55s/epoch, 이 run 최대 남은 27m51s
+    ep9 배치 38/194 손실 1.0066 0.24배치/s 이 epoch 남은 10m45s
+    ep9 배치 76/194 손실 1.0054 0.24배치/s 이 epoch 남은 8m08s
+    ep9 배치 114/194 손실 1.0010 0.24배치/s 이 epoch 남은 5m31s
+    ep9 배치 152/194 손실 0.9943 0.24배치/s 이 epoch 남은 2m54s
+    ep9 배치 190/194 손실 0.9935 0.24배치/s 이 epoch 남은 0m16s
+  ep9 학습 0.9934 검증 1.0320 (최고 ep7) 13m54s/epoch, 이 run 최대 남은 13m54s
+    ep10 배치 38/194 손실 1.0057 0.24배치/s 이 epoch 남은 10m46s
+    ep10 배치 76/194 손실 1.0188 0.24배치/s 이 epoch 남은 8m10s
+    ep10 배치 114/194 손실 1.0662 0.24배치/s 이 epoch 남은 5m32s
+    ep10 배치 152/194 손실 1.1188 0.24배치/s 이 epoch 남은 2m54s
+    ep10 배치 190/194 손실 1.1161 0.24배치/s 이 epoch 남은 0m16s
+  ep10 학습 1.1139 검증 1.1015 (최고 ep7) 13m57s/epoch, 이 run 최대 남은 0m00s
+  → 시험 macro_f1 0.3568 (같은 시험셋 ① CatBoost 0.4901), 2h43m
+끝 (1h18m)

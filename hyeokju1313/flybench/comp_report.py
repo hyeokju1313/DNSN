@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import glob
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
@@ -52,14 +53,25 @@ def ci_str(r):
 
 class Runs:
     def __init__(self, roots):
-        self.best = select(load_runs(roots))
+        rows = load_runs(roots)
+        self.best = select(rows)
+        # 학습률 후보(gru_free는 은닉 크기도)를 다 돌리지 않은 (fold, 시드)는 검증 손실 선택이 달라지므로 집계에서 뺀다.
+        # 후보 전체는 같은 (과제, 설정, 모델, 크기)에서 한 번이라도 돌린 조합의 합집합으로 본다.
+        tried = defaultdict(set)
+        for r in rows:
+            size = "free" if r["model"] == "gru_free" else r["size"]
+            tried[(r["task"], r["setting"], r["model"], size, r["fold"], r["seed"])].add((r["size"], r["config"].get("lr")))
+        cands = defaultdict(set)
+        for k, v in tried.items():
+            cands[k[:4]] |= v
+        self.incomplete = {k for k, v in tried.items() if v != cands[k[:4]]}
 
     def gather(self, task, setting, model, size, folds):
         """시드 → (idx, pred, runs). 모든 fold가 있는 시드만."""
         out = {}
         for s in sorted({k[5] for k in self.best if k[:4] == (task, setting, model, size)}):
             parts = {k[4]: self.best[k] for k in self.best if k[:4] == (task, setting, model, size) and k[5] == s}
-            if set(parts) != set(folds):
+            if set(parts) != set(folds) or any((task, setting, model, size, f, s) in self.incomplete for f in folds):
                 continue
             ip = []
             for f in folds:

@@ -69,7 +69,7 @@
 |---|---|---|
 | 문제 정의(10) | 주제 변경 이유와 성공 기준 정리 | 이 문서 1절 |
 | 데이터·평가 신뢰성(15) | Part1 체크리스트 충족 | 이 문서 2절 |
-| 실험 설계와 비교(20) | baseline 3단계, 대조군, 시드 3개, 신뢰구간. 어선 full 시드 1, 2는 Kaggle에서 실행 중 | `flybench/reports/comp_summary.md` |
+| 실험 설계와 비교(20) | baseline 3단계, 대조군, 시드 3개, 신뢰구간. 어선 full ③④는 시드 2개(0, 1)까지 반영했고, 시드 2는 12-05 이후 이어서 실행 | `flybench/reports/comp_summary.md` |
 | 오류 분석과 개선 논리(20) | 오류 분석 완료. 개선 실험 1(업종 보정)은 대회 지표를 올리지 못함. 개선 실험 2(학습률 상한 확장)에서 k1500 커넥톰이 유의하게 좋아져 GRU와의 차이가 유의하지 않게 됨. 개선 실험 3(학습 길이 연장)은 보류 | `error_analysis_notes.md`, `calibration.md`, `opt_experiments.md` |
 | Prototype·Demo(15) | 시연 화면 완성. 녹화 영상은 남음 | `flybench/demo/` |
 | 발표 구성(10) | 팀 취합 | `final/` |
