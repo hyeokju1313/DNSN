@@ -17,5 +17,9 @@ hyeokju1313/flybench/bundle/vessel.npz
 hyeokju1313/flybench/kaggle/upload/
 *.ckpt.pt
 
+# data: 어선 원본 조각을 합친 zip과 푼 파일(푸는 방법은 data/README.md)
+data/vessel/*.zip
+data/vessel/raw/
+
 # trash/regqa: 임베딩·특징 캐시
 trash/regqa/data/derived/
