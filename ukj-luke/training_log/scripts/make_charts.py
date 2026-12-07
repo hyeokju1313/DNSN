@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""학습로그_통합.md 수치로 차트 생성 -> ../charts/*.png
+"""학습로그_통합.md 수치로 차트 생성 -> ../../{fishing_gpu,algae,fly_connectome}/charts/*.png
 
 수치는 모두 aix/학습로그_통합.md(실행 2026-11-16)의 표에서 옮겨 적은 값임.
 실행: /usr/bin/python3 make_charts.py
@@ -11,8 +11,15 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(os.path.dirname(HERE), "charts")
-os.makedirs(OUT, exist_ok=True)
+UKJ = os.path.dirname(os.path.dirname(HERE))      # ukj-luke/
+DEST = {"01": "fishing_gpu", "02": "fishing_gpu", "03": "fishing_gpu", "04": "fishing_gpu",
+        "05": "algae", "06": "algae", "07": "algae", "08": "fly_connectome"}
+
+
+def chart_path(name):
+    d = os.path.join(UKJ, DEST[name[:2]], "charts")
+    os.makedirs(d, exist_ok=True)
+    return os.path.join(d, name)
 
 # ---- 스타일 (dataviz 기준 팔레트, 라이트 모드 검증 통과) ----
 SURFACE = "#fcfcfb"
@@ -92,7 +99,7 @@ def chart_fishing_testA():
     legend_types(fig, [ax], ["전체 학습", "출력층만 학습", "점검 실험", "학습 없음"])
     fig.text(0.01, 0.005, "x축은 0.45에서 시작함. 출처: 학습로그_통합.md 2.1·4.2절", fontsize=8, color=MUTED)
     fig.tight_layout(rect=(0, 0.08, 1, 1))
-    fig.savefig(os.path.join(OUT, "01_어선_TestA_정확도.png"), dpi=150)
+    fig.savefig(chart_path("01_어선_TestA_정확도.png"), dpi=150)
     plt.close(fig)
 
 
@@ -129,7 +136,7 @@ def chart_fishing_memorization():
     fig.legend(handles=hs, loc="lower center", bbox_to_anchor=(0.5, 0.035), ncol=3, frameon=False, fontsize=9)
     fig.text(0.01, 0.005, "출처: 학습로그_통합.md 1절·2.7절·4.4절", fontsize=8, color=MUTED)
     fig.tight_layout(rect=(0, 0.09, 1, 1))
-    fig.savefig(os.path.join(OUT, "02_어선_암기점검.png"), dpi=150)
+    fig.savefig(chart_path("02_어선_암기점검.png"), dpi=150)
     plt.close(fig)
 
 
@@ -166,7 +173,7 @@ def chart_fishing_bins():
     clean(a2, "y")
     fig.text(0.01, 0.005, "② GRU는 절대 위치 없이 시간대 행동만 사용. 출처: 학습로그_통합.md 2.3절", fontsize=8, color=MUTED)
     fig.tight_layout(rect=(0, 0.02, 1, 1))
-    fig.savefig(os.path.join(OUT, "03_어선_기록수구간별.png"), dpi=150)
+    fig.savefig(chart_path("03_어선_기록수구간별.png"), dpi=150)
     plt.close(fig)
 
 
@@ -196,7 +203,7 @@ def chart_fishing_testB():
     legend_types(fig, [a1, a2], ["전체 학습", "출력층만 학습", "학습 없음"])
     fig.text(0.01, 0.005, "같은 표본(사고 63척 + 미사고 1,000척) 비교. 적중률 구간은 모두 무작위 기준과 겹침. 출처: 4.5절", fontsize=8, color=MUTED)
     fig.tight_layout(rect=(0, 0.1, 1, 1))
-    fig.savefig(os.path.join(OUT, "04_어선_TestB.png"), dpi=150)
+    fig.savefig(chart_path("04_어선_TestB.png"), dpi=150)
     plt.close(fig)
 
 
@@ -225,7 +232,7 @@ def chart_algae_2026():
     legend_types(fig, [ax], ["전체 학습", "출력층만 학습", "학습 없음"])
     fig.text(0.01, 0.005, "x축은 0.6에서 시작함. 출처: 학습로그_통합.md 3절·4.4절", fontsize=8, color=MUTED)
     fig.tight_layout(rect=(0, 0.08, 1, 1))
-    fig.savefig(os.path.join(OUT, "05_녹조_2026_lRMSE.png"), dpi=150)
+    fig.savefig(chart_path("05_녹조_2026_lRMSE.png"), dpi=150)
     plt.close(fig)
 
 
@@ -253,7 +260,7 @@ def chart_algae_years():
     clean(ax, "y")
     fig.text(0.01, 0.005, "② GRU는 ①과 거의 겹쳐 생략(표 참고). 출처: 2.1절·4.3절", fontsize=8, color=MUTED)
     fig.tight_layout(rect=(0, 0.03, 1, 1))
-    fig.savefig(os.path.join(OUT, "06_녹조_연도별.png"), dpi=150)
+    fig.savefig(chart_path("06_녹조_연도별.png"), dpi=150)
     plt.close(fig)
 
 
@@ -275,7 +282,7 @@ def chart_algae_features():
     legend_types(fig, [ax], ["전체 학습", "점검 실험", "학습 없음"])
     fig.text(0.01, 0.005, "출처: 학습로그_통합.md 1절·2절", fontsize=8, color=MUTED)
     fig.tight_layout(rect=(0, 0.1, 1, 1))
-    fig.savefig(os.path.join(OUT, "07_녹조_정보원점검.png"), dpi=150)
+    fig.savefig(chart_path("07_녹조_정보원점검.png"), dpi=150)
     plt.close(fig)
 
 
@@ -299,7 +306,7 @@ def chart_signal():
     fig.suptitle("실제 초파리 배선(③)은 입력 신호가 출력 뉴런까지 거의 전달되지 않음", x=0.01, ha="left", fontsize=12, fontweight="bold")
     fig.text(0.01, 0.005, "값이 작을수록 입력이 바뀌어도 출력 뉴런 상태가 거의 변하지 않음. 출처: 4.3절(어선)·4.2절(녹조)", fontsize=8, color=MUTED)
     fig.tight_layout(rect=(0, 0.03, 1, 0.93))
-    fig.savefig(os.path.join(OUT, "08_커넥톰_신호전달.png"), dpi=150)
+    fig.savefig(chart_path("08_커넥톰_신호전달.png"), dpi=150)
     plt.close(fig)
 
 
