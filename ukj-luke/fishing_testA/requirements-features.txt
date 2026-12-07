@@ -1,0 +1,7 @@
+# 전처리·특징 추출 (01_전처리/preprocess.py, 03_조업형태_특징/extract_features.py, 04_희소학습/build_sparse_features.py)
+# 실제 사용: Python 3.9.6 (macOS 시스템 Python). extract_features.py가 pandas 2.x 동작을 기준으로 작성됨
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.6.1
+pyarrow==21.0.0
+openpyxl==3.1.5   # preprocess.py의 사고현황 xlsx 읽기

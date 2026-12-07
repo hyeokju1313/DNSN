@@ -1,0 +1,8 @@
+# 학습·평가·차트 (04_희소학습: train_testA.py, train_round2.py, make_figures.py, diagnose_propagation.py)
+# 실제 사용: Python 3.14.6
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+pyarrow==24.0.0
+scipy==1.17.1
+matplotlib==3.11.2

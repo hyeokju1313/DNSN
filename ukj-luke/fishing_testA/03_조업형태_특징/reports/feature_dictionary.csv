@@ -1,0 +1,62 @@
+﻿feature,설명,그룹
+n_rows,전체 시간(행) 수,선박
+n_days,데이터가 있는 날 수,선박
+moving_ratio,이동 시간 비율 (최장 조각 0.5km 이상),선박
+stationary_ratio,정지 시간 비율 (최장 조각 50m 미만),선박
+raw_pts_per_hour_med,시간당 원본 점 수 중앙값 (수신 빈도),선박
+n_parts_med,시간당 조각 수 중앙값 (수신국 중복 정도),선박
+active_days_ratio,첫날~마지막날 중 데이터가 있는 날 비율,선박
+moving_hours,이동 시간 수,선박
+moving_hours_per_day,활동일당 이동 시간,선박
+night_moving_ratio,이동 시간 중 야간(19~04시) 비율,선박
+mv_path_km_max_part_p50,이동 시간의 1시간 이동거리 (최장 조각) — 50분위,형태
+mv_path_km_max_part_p90,이동 시간의 1시간 이동거리 (최장 조각) — 90분위,형태
+mv_mp_straightness_p25,이동 시간의 직선성 = 직선거리/경로 — 25분위,형태
+mv_mp_straightness_p50,이동 시간의 직선성 = 직선거리/경로 — 50분위,형태
+mv_mp_rg_km_p50,이동 시간의 1시간 회전반경 — 50분위,형태
+mv_mp_rg_km_p90,이동 시간의 1시간 회전반경 — 90분위,형태
+mv_turn_mean_deg_p50,이동 시간의 평균 회전각 — 50분위,형태
+mv_turn_gt30_frac_p50,이동 시간의 30도 초과 회전 비율 — 50분위,형태
+mv_turn_gt90_frac_p50,이동 시간의 90도 초과 회전 비율 (급선회) — 50분위,형태
+mv_turn_gt150_frac_p50,이동 시간의 150도 초과 회전 비율 (되돌아가기·왕복) — 50분위,형태
+mv_turn_gt150_frac_p90,이동 시간의 150도 초과 회전 비율 (되돌아가기·왕복) — 90분위,형태
+mv_turn_per_km_p50,이동 시간의 km당 누적 회전각 (굴곡도) — 50분위,형태
+mv_step_mean_km_p50,이동 시간의 점 간격 평균 — 50분위,형태
+mv_straight_run_max_steps_p50,이동 시간의 30도 미만 회전이 이어진 최장 직선 구간 (스텝 수) — 50분위,형태
+mv_straight_run_max_steps_p90,이동 시간의 30도 미만 회전이 이어진 최장 직선 구간 (스텝 수) — 90분위,형태
+mv_mp_bbox_diag_km_p50,이동 시간의 1시간 범위 대각선 — 50분위,형태
+mv_n_parts_p50,이동 시간의 조각 수 — 50분위,형태
+mv_mp_share_pts_p50,이동 시간의 최장 조각의 점 비중 — 50분위,형태
+mv_hour_00_04,이동 시간 중 00~04시 비율,시간대
+mv_hour_04_08,이동 시간 중 04~08시 비율,시간대
+mv_hour_08_12,이동 시간 중 08~12시 비율,시간대
+mv_hour_12_16,이동 시간 중 12~16시 비율,시간대
+mv_hour_16_20,이동 시간 중 16~20시 비율,시간대
+mv_hour_20_24,이동 시간 중 20~24시 비율,시간대
+mv_month_01,이동 시간 중 1월 비율 (성어기),계절
+mv_month_02,이동 시간 중 2월 비율 (성어기),계절
+mv_month_03,이동 시간 중 3월 비율 (성어기),계절
+mv_month_04,이동 시간 중 4월 비율 (성어기),계절
+mv_month_05,이동 시간 중 5월 비율 (성어기),계절
+mv_month_06,이동 시간 중 6월 비율 (성어기),계절
+home_lon,모항 경도 (정지 위치 중앙값),선박
+home_lat,모항 위도,선박
+home_dist_p50_km,이동 시 모항에서 떨어진 거리 중앙값,선박
+home_dist_p90_km,모항 거리 90분위,선박
+home_dist_max_km,모항 거리 최대,선박
+op_lon_med,이동 시 중심 경도 중앙값 (조업 해역),선박
+op_lat_med,이동 시 중심 위도 중앙값,선박
+op_extent_km,조업 해역 범위 (중심점 5~95분위 대각선),선박
+grid_cells,이동 시 방문한 1km 격자 수,선박
+grid_top_share,가장 많이 간 격자의 비중,선박
+grid_revisit,격자 재방문율 (1 - 고유격자/방문),선박
+grid_entropy,격자 방문 분포 엔트로피,선박
+grid_multi_day_share,3일 이상 다른 날 방문한 격자 비율 (같은 어장 반복),선박
+n_trips,출항 수 (이동을 포함한 연속 구간),선박
+trips_per_active_day,활동일당 출항 수,선박
+trip_len_h_p50,출항 1회 시간 중앙값,선박
+trip_len_h_p90,출항 1회 시간 90분위,선박
+trip_multiday_frac,24시간 이상 출항 비율,선박
+depart_hour_cos,출항 시각 (원형 평균 cos),선박
+depart_hour_sin,출항 시각 (원형 평균 sin),선박
+low_data,"24행 미만 (데이터 부족 플래그, 특징 아님)",선박

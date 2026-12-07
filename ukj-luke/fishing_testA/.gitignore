@@ -1,0 +1,13 @@
+# 대회 원본·가공 데이터는 올리지 않음 (대회 데이터, 선박 ID 포함, 용량 큼)
+문제 데이터*/
+**/data/
+*.parquet
+*.npz
+*.csv
+!03_조업형태_특징/reports/*.csv
+!04_희소학습/reports/*.csv
+*.xlsx
+# 기타
+__pycache__/
+*.pyc
+.DS_Store

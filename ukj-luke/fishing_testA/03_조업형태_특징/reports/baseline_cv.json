@@ -1,0 +1,160 @@
+{
+  "n_train": 7372,
+  "n_features": 60,
+  "cv_all_features": {
+    "accuracy": 0.5751,
+    "macro_f1": 0.5421,
+    "per_class_f1": {
+      "연안복합": 0.6728,
+      "자망": 0.5022,
+      "통발": 0.3206,
+      "채낚기연승낚시": 0.6727
+    }
+  },
+  "cv_all_features_n_rows>=24": {
+    "n": 6269,
+    "accuracy": 0.5856,
+    "macro_f1": 0.5633
+  },
+  "cv_all_features_low_data": {
+    "n": 1103,
+    "accuracy": 0.5159
+  },
+  "classification_report": {
+    "연안복합": {
+      "precision": 0.6295058486512294,
+      "recall": 0.7224657534246576,
+      "f1-score": 0.6727898966704937,
+      "support": 3650.0
+    },
+    "자망": {
+      "precision": 0.5263157894736842,
+      "recall": 0.4801587301587302,
+      "f1-score": 0.5021788752853289,
+      "support": 2520.0
+    },
+    "통발": {
+      "precision": 0.39633286318758815,
+      "recall": 0.26915708812260536,
+      "f1-score": 0.32059326868225896,
+      "support": 1044.0
+    },
+    "채낚기연승낚시": {
+      "precision": 0.64,
+      "recall": 0.7088607594936709,
+      "f1-score": 0.6726726726726727,
+      "support": 158.0
+    },
+    "accuracy": 0.5751492132392838,
+    "macro avg": {
+      "precision": 0.5480386253281254,
+      "recall": 0.545160582799916,
+      "f1-score": 0.5420586783276886,
+      "support": 7372.0
+    },
+    "weighted avg": {
+      "precision": 0.5614356546688162,
+      "recall": 0.5751492132392838,
+      "f1-score": 0.5645897372969197,
+      "support": 7372.0
+    }
+  },
+  "year_transfer_2026_to_2025": {
+    "n_vessels": 6842,
+    "accuracy": 0.5737,
+    "macro_f1": 0.5367,
+    "per_class_f1": {
+      "연안복합": 0.6699,
+      "자망": 0.5053,
+      "통발": 0.3329,
+      "채낚기연승낚시": 0.6387
+    }
+  },
+  "year_transfer_testA_sample_vessels": {
+    "n": 91,
+    "accuracy": 0.6044
+  },
+  "cv_without_location": {
+    "accuracy": 0.5232,
+    "macro_f1": 0.4856,
+    "year_transfer_accuracy": 0.5212,
+    "year_transfer_macro_f1": 0.4903
+  },
+  "top15_features": [
+    [
+      "home_lat",
+      0.0219,
+      0.0031
+    ],
+    [
+      "op_lon_med",
+      0.0096,
+      0.0028
+    ],
+    [
+      "mv_n_parts_p50",
+      0.0037,
+      0.0022
+    ],
+    [
+      "moving_hours",
+      0.0026,
+      0.0017
+    ],
+    [
+      "mv_path_km_max_part_p50",
+      0.0019,
+      0.0044
+    ],
+    [
+      "op_lat_med",
+      0.0017,
+      0.0058
+    ],
+    [
+      "stationary_ratio",
+      0.0004,
+      0.0038
+    ],
+    [
+      "home_lon",
+      0.0002,
+      0.0051
+    ],
+    [
+      "mv_mp_bbox_diag_km_p50",
+      -0.0003,
+      0.0019
+    ],
+    [
+      "raw_pts_per_hour_med",
+      -0.0006,
+      0.0052
+    ],
+    [
+      "grid_revisit",
+      -0.0006,
+      0.006
+    ],
+    [
+      "n_parts_med",
+      -0.0008,
+      0.0071
+    ],
+    [
+      "mv_month_01",
+      -0.0011,
+      0.0051
+    ],
+    [
+      "trip_multiday_frac",
+      -0.0013,
+      0.0011
+    ],
+    [
+      "grid_entropy",
+      -0.0014,
+      0.0022
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+시간 행 3,887,065, 선박 7,372 (3s)
+./03_조업형태_특징/scripts/extract_features.py:233: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  F["grid_multi_day_share"] = cd.groupby(key).apply(lambda s: (s.days >= 3).mean())
+rep 0: 선박 7,372, k 중앙값 14, 1~2시간 29.7% (4s)
+./03_조업형태_특징/scripts/extract_features.py:233: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  F["grid_multi_day_share"] = cd.groupby(key).apply(lambda s: (s.days >= 3).mean())
+rep 1: 선박 7,372, k 중앙값 13, 1~2시간 30.1% (6s)
+./03_조업형태_특징/scripts/extract_features.py:233: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  F["grid_multi_day_share"] = cd.groupby(key).apply(lambda s: (s.days >= 3).mean())
+rep 2: 선박 7,372, k 중앙값 14, 1~2시간 29.4% (7s)
+./03_조업형태_특징/scripts/extract_features.py:233: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  F["grid_multi_day_share"] = cd.groupby(key).apply(lambda s: (s.days >= 3).mean())
+rep 3: 선박 7,372, k 중앙값 14, 1~2시간 30.0% (8s)
+./03_조업형태_특징/scripts/extract_features.py:233: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  F["grid_multi_day_share"] = cd.groupby(key).apply(lambda s: (s.days >= 3).mean())
+rep 4: 선박 7,372, k 중앙값 15, 1~2시간 29.1% (10s)
+./03_조업형태_특징/scripts/extract_features.py:233: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  F["grid_multi_day_share"] = cd.groupby(key).apply(lambda s: (s.days >= 3).mean())
+rep 5: 선박 7,372, k 중앙값 15, 1~2시간 29.9% (11s)
+./03_조업형태_특징/scripts/extract_features.py:233: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  F["grid_multi_day_share"] = cd.groupby(key).apply(lambda s: (s.days >= 3).mean())
+rep 6: 선박 7,372, k 중앙값 15, 1~2시간 28.8% (13s)
+./03_조업형태_특징/scripts/extract_features.py:233: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  F["grid_multi_day_share"] = cd.groupby(key).apply(lambda s: (s.days >= 3).mean())
+rep 7: 선박 7,372, k 중앙값 14, 1~2시간 29.5% (14s)
+./03_조업형태_특징/scripts/extract_features.py:233: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  F["grid_multi_day_share"] = cd.groupby(key).apply(lambda s: (s.days >= 3).mean())
+rep 8: 선박 7,372, k 중앙값 14, 1~2시간 29.6% (16s)
+완료: (66348, 63) (16s)

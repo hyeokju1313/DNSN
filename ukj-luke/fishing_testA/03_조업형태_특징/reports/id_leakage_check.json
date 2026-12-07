@@ -1,0 +1,56 @@
+{
+ "전체 특징": {
+  "n_features": 60,
+  "reidentification": {
+   "top1": 0.3739,
+   "top10": 0.5627,
+   "random_top1": 0.00014,
+   "n": 6842
+  },
+  "memorization": {
+   "seen_accuracy": 0.66,
+   "seen_macro_f1": 0.6412,
+   "unseen_accuracy": 0.5737,
+   "unseen_macro_f1": 0.5367,
+   "gain_from_seeing_vessel_acc": 0.0864,
+   "train_in_sample_accuracy": 0.9916,
+   "n": 6842
+  }
+ },
+ "위치 제외": {
+  "n_features": 56,
+  "reidentification": {
+   "top1": 0.3293,
+   "top10": 0.5091,
+   "random_top1": 0.00014,
+   "n": 6842
+  },
+  "memorization": {
+   "seen_accuracy": 0.5899,
+   "seen_macro_f1": 0.5782,
+   "unseen_accuracy": 0.5212,
+   "unseen_macro_f1": 0.4903,
+   "gain_from_seeing_vessel_acc": 0.0687,
+   "train_in_sample_accuracy": 0.9832,
+   "n": 6842
+  }
+ },
+ "위치·수신특성 제외": {
+  "n_features": 52,
+  "reidentification": {
+   "top1": 0.3047,
+   "top10": 0.4806,
+   "random_top1": 0.00014,
+   "n": 6842
+  },
+  "memorization": {
+   "seen_accuracy": 0.5858,
+   "seen_macro_f1": 0.5636,
+   "unseen_accuracy": 0.5247,
+   "unseen_macro_f1": 0.4882,
+   "gain_from_seeing_vessel_acc": 0.0611,
+   "train_in_sample_accuracy": 0.9712,
+   "n": 6842
+  }
+ }
+}
