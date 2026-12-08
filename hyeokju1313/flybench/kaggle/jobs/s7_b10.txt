@@ -1,0 +1,6 @@
+# 2026-12-07 어선 전체 회로 시드 2 남은 21 run 중 5개(12-05 할당량 초기화 뒤, 체크포인트 없음)
+--task vessel --model conn --sizes full --folds 3 --seeds 2 --lrs 1e-4 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 2 --seeds 2 --lrs 1e-4 --max_days 5 --max_days_test 20
+--task vessel --model conn --sizes full --folds 4 --seeds 2 --lrs 1e-4 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 3 --seeds 2 --lrs 1e-4 --max_days 5 --max_days_test 20
+--task vessel --model rewire --sizes full --folds 4 --seeds 2 --lrs 1e-4 --max_days 5 --max_days_test 20
